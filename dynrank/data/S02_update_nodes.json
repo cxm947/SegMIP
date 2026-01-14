@@ -1,0 +1,1106 @@
+{
+    "nodes": {
+        "20001": {
+            "node_id": 20001,
+            "description": "ddos(39101139160)",
+            "node_type": "OR",
+            "children": [],
+            "parents": [
+                20002
+            ],
+            "host_name": "39101139160",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.4977920426535939,
+            "riskValue2": 0.4977920426535939
+        },
+        "20002": {
+            "node_id": 20002,
+            "description": "RULE 7 (Endpoint Denial of Service - T1499)",
+            "node_type": "AND",
+            "children": [
+                20001
+            ],
+            "parents": [
+                20006
+            ],
+            "host_name": "39101139160",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.3396659073092315,
+            "riskValue2": 0.3396659073092315
+        },
+        "20006": {
+            "node_id": 20006,
+            "description": "RULE 0 (Discover an Exploitable Vulnerable Point that Can be Attacked)",
+            "node_type": "AND",
+            "children": [
+                20002,
+                20341,
+                20344,
+                20347,
+                20350,
+                20353,
+                20356,
+                20359,
+                20362,
+                20365,
+                20368,
+                20371
+            ],
+            "parents": [10],
+            "host_name": "39101139160",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.14838313680535387,
+            "riskValue2": 0.14838313680535387
+        },
+        "20284": {
+            "node_id": 20284,
+            "description": "execCode(39101139160,admin)",
+            "node_type": "OR",
+            "children": [],
+            "parents": [
+                20285,
+                20376,
+                20378,
+                20380,
+                20382,
+                20384,
+                20386
+            ],
+            "host_name": "39101139160",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.3656774871006504,
+            "riskValue2": 0.3656774871006504
+        },
+        "20285": {
+            "node_id": 20285,
+            "description": "RULE 4 (Account Manipulation with XSS - T1098)",
+            "node_type": "AND",
+            "children": [
+                20284
+            ],
+            "parents": [
+                20341,
+                20344,
+                20347,
+                20350,
+                20353,
+                20356,
+                20359,
+                20362,
+                20365,
+                20368,
+                20371
+            ],
+            "host_name": "39101139160",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.033504604028740004,
+            "riskValue2": 0.033504604028740004
+        },
+        "20341": {
+            "node_id": 20341,
+            "description": "RULE 6 (Browser Session Hijacking - T1185)",
+            "node_type": "AND",
+            "children": [
+                20285,
+                20376,
+                20378,
+                20380,
+                20382,
+                20384,
+                20386
+            ],
+            "parents": [
+                20006
+            ],
+            "host_name": "39101139160",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.09966800563714706,
+            "riskValue2": 0.09966800563714706
+        },
+        "20344": {
+            "node_id": 20344,
+            "description": "RULE 6 (Browser Session Hijacking - T1185)",
+            "node_type": "AND",
+            "children": [
+                20285,
+                20376,
+                20378,
+                20380,
+                20382,
+                20384,
+                20386
+            ],
+            "parents": [
+                20006
+            ],
+            "host_name": "39101139160",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.5887020031822252,
+            "riskValue2": 0.5887020031822252
+        },
+        "20347": {
+            "node_id": 20347,
+            "description": "RULE 6 (Browser Session Hijacking - T1185)",
+            "node_type": "AND",
+            "children": [
+                20285,
+                20376,
+                20378,
+                20380,
+                20382,
+                20384,
+                20386
+            ],
+            "parents": [
+                20006
+            ],
+            "host_name": "39101139160",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.28345332607174945,
+            "riskValue2": 0.28345332607174945
+        },
+        "20350": {
+            "node_id": 20350,
+            "description": "RULE 6 (Browser Session Hijacking - T1185)",
+            "node_type": "AND",
+            "children": [
+                20285,
+                20376,
+                20378,
+                20380,
+                20382,
+                20384,
+                20386
+            ],
+            "parents": [
+                20006
+            ],
+            "host_name": "39101139160",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.7133360472060969,
+            "riskValue2": 0.7133360472060969
+        },
+        "20353": {
+            "node_id": 20353,
+            "description": "RULE 6 (Browser Session Hijacking - T1185)",
+            "node_type": "AND",
+            "children": [
+                20285,
+                20376,
+                20378,
+                20380,
+                20382,
+                20384,
+                20386
+            ],
+            "parents": [
+                20006
+            ],
+            "host_name": "39101139160",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.6418644528929169,
+            "riskValue2": 0.6418644528929169
+        },
+        "20356": {
+            "node_id": 20356,
+            "description": "RULE 6 (Browser Session Hijacking - T1185)",
+            "node_type": "AND",
+            "children": [
+                20285,
+                20376,
+                20378,
+                20380,
+                20382,
+                20384,
+                20386
+            ],
+            "parents": [
+                20006
+            ],
+            "host_name": "39101139160",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.8169788374668961,
+            "riskValue2": 0.8169788374668961
+        },
+        "20359": {
+            "node_id": 20359,
+            "description": "RULE 6 (Browser Session Hijacking - T1185)",
+            "node_type": "AND",
+            "children": [
+                20285,
+                20376,
+                20378,
+                20380,
+                20382,
+                20384,
+                20386
+            ],
+            "parents": [
+                20006
+            ],
+            "host_name": "39101139160",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.9462760959257545,
+            "riskValue2": 0.9462760959257545
+        },
+        "20362": {
+            "node_id": 20362,
+            "description": "RULE 6 (Browser Session Hijacking - T1185)",
+            "node_type": "AND",
+            "children": [
+                20285,
+                20376,
+                20378,
+                20380,
+                20382,
+                20384,
+                20386
+            ],
+            "parents": [
+                20006
+            ],
+            "host_name": "39101139160",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.2310368373330972,
+            "riskValue2": 0.2310368373330972
+        },
+        "20365": {
+            "node_id": 20365,
+            "description": "RULE 6 (Browser Session Hijacking - T1185)",
+            "node_type": "AND",
+            "children": [
+                20285,
+                20376,
+                20378,
+                20380,
+                20382,
+                20384,
+                20386
+            ],
+            "parents": [
+                20006
+            ],
+            "host_name": "39101139160",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.4178339749769099,
+            "riskValue2": 0.4178339749769099
+        },
+        "20368": {
+            "node_id": 20368,
+            "description": "RULE 6 (Browser Session Hijacking - T1185)",
+            "node_type": "AND",
+            "children": [
+                20285,
+                20376,
+                20378,
+                20380,
+                20382,
+                20384,
+                20386
+            ],
+            "parents": [
+                20006
+            ],
+            "host_name": "39101139160",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.631925281918477,
+            "riskValue2": 0.631925281918477
+        },
+        "20371": {
+            "node_id": 20371,
+            "description": "RULE 6 (Browser Session Hijacking - T1185)",
+            "node_type": "AND",
+            "children": [
+                20285,
+                20376,
+                20378,
+                20380,
+                20382,
+                20384,
+                20386
+            ],
+            "parents": [
+                20006
+            ],
+            "host_name": "39101139160",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.6502629348810349,
+            "riskValue2": 0.6502629348810349
+        },
+        "20376": {
+            "node_id": 20376,
+            "description": "RULE 4 (Account Manipulation with XSS - T1098)",
+            "node_type": "AND",
+            "children": [
+                20284
+            ],
+            "parents": [
+                20341,
+                20344,
+                20347,
+                20350,
+                20353,
+                20356,
+                20359,
+                20362,
+                20365,
+                20368,
+                20371
+            ],
+            "host_name": "39101139160",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.37516257596929625,
+            "riskValue2": 0.37516257596929625
+        },
+        "20378": {
+            "node_id": 20378,
+            "description": "RULE 4 (Account Manipulation with XSS - T1098)",
+            "node_type": "AND",
+            "children": [
+                20284
+            ],
+            "parents": [
+                20341,
+                20344,
+                20347,
+                20350,
+                20353,
+                20356,
+                20359,
+                20362,
+                20365,
+                20368,
+                20371
+            ],
+            "host_name": "39101139160",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.26510410555187514,
+            "riskValue2": 0.26510410555187514
+        },
+        "20380": {
+            "node_id": 20380,
+            "description": "RULE 4 (Account Manipulation with XSS - T1098)",
+            "node_type": "AND",
+            "children": [
+                20284
+            ],
+            "parents": [
+                20341,
+                20344,
+                20347,
+                20350,
+                20353,
+                20356,
+                20359,
+                20362,
+                20365,
+                20368,
+                20371
+            ],
+            "host_name": "39101139160",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.8417679179862297,
+            "riskValue2": 0.8417679179862297
+        },
+        "20382": {
+            "node_id": 20382,
+            "description": "RULE 4 (Account Manipulation with XSS - T1098)",
+            "node_type": "AND",
+            "children": [
+                20284
+            ],
+            "parents": [
+                20341,
+                20344,
+                20347,
+                20350,
+                20353,
+                20356,
+                20359,
+                20362,
+                20365,
+                20368,
+                20371
+            ],
+            "host_name": "39101139160",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.9149084575232831,
+            "riskValue2": 0.9149084575232831
+        },
+        "20384": {
+            "node_id": 20384,
+            "description": "RULE 4 (Account Manipulation with XSS - T1098)",
+            "node_type": "AND",
+            "children": [
+                20284
+            ],
+            "parents": [
+                20341,
+                20344,
+                20347,
+                20350,
+                20353,
+                20356,
+                20359,
+                20362,
+                20365,
+                20368,
+                20371
+            ],
+            "host_name": "39101139160",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.7278552484467569,
+            "riskValue2": 0.7278552484467569
+        },
+        "20386": {
+            "node_id": 20386,
+            "description": "RULE 4 (Account Manipulation with XSS - T1098)",
+            "node_type": "AND",
+            "children": [
+                20284
+            ],
+            "parents": [
+                20341,
+                20344,
+                20347,
+                20350,
+                20353,
+                20356,
+                20359,
+                20362,
+                20365,
+                20368,
+                20371
+            ],
+            "host_name": "39101139160",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.7381047665615564,
+            "riskValue2": 0.7381047665615564
+        }
+    },
+    "edges": [
+        {
+            "source": 20006,
+            "destination": 20002,
+            "type": "and_to_and",
+            "original_path": "6 -> 5 -> 2"
+        },
+        {
+            "source": 20006,
+            "destination": 20341,
+            "type": "and_to_and",
+            "original_path": "6 -> 5 -> 341"
+        },
+        {
+            "source": 20006,
+            "destination": 20344,
+            "type": "and_to_and",
+            "original_path": "6 -> 5 -> 344"
+        },
+        {
+            "source": 20006,
+            "destination": 20347,
+            "type": "and_to_and",
+            "original_path": "6 -> 5 -> 347"
+        },
+        {
+            "source": 20006,
+            "destination": 20350,
+            "type": "and_to_and",
+            "original_path": "6 -> 5 -> 350"
+        },
+        {
+            "source": 20006,
+            "destination": 20353,
+            "type": "and_to_and",
+            "original_path": "6 -> 5 -> 353"
+        },
+        {
+            "source": 20006,
+            "destination": 20356,
+            "type": "and_to_and",
+            "original_path": "6 -> 5 -> 356"
+        },
+        {
+            "source": 20006,
+            "destination": 20359,
+            "type": "and_to_and",
+            "original_path": "6 -> 5 -> 359"
+        },
+        {
+            "source": 20006,
+            "destination": 20362,
+            "type": "and_to_and",
+            "original_path": "6 -> 5 -> 362"
+        },
+        {
+            "source": 20006,
+            "destination": 20365,
+            "type": "and_to_and",
+            "original_path": "6 -> 5 -> 365"
+        },
+        {
+            "source": 20006,
+            "destination": 20368,
+            "type": "and_to_and",
+            "original_path": "6 -> 5 -> 368"
+        },
+        {
+            "source": 20006,
+            "destination": 20371,
+            "type": "and_to_and",
+            "original_path": "6 -> 5 -> 371"
+        },
+        {
+            "source": 20341,
+            "destination": 20285,
+            "type": "and_to_and",
+            "original_path": "341 -> 286 -> 285"
+        },
+        {
+            "source": 20341,
+            "destination": 20376,
+            "type": "and_to_and",
+            "original_path": "341 -> 286 -> 376"
+        },
+        {
+            "source": 20341,
+            "destination": 20378,
+            "type": "and_to_and",
+            "original_path": "341 -> 286 -> 378"
+        },
+        {
+            "source": 20341,
+            "destination": 20380,
+            "type": "and_to_and",
+            "original_path": "341 -> 286 -> 380"
+        },
+        {
+            "source": 20341,
+            "destination": 20382,
+            "type": "and_to_and",
+            "original_path": "341 -> 286 -> 382"
+        },
+        {
+            "source": 20341,
+            "destination": 20384,
+            "type": "and_to_and",
+            "original_path": "341 -> 286 -> 384"
+        },
+        {
+            "source": 20341,
+            "destination": 20386,
+            "type": "and_to_and",
+            "original_path": "341 -> 286 -> 386"
+        },
+        {
+            "source": 20344,
+            "destination": 20285,
+            "type": "and_to_and",
+            "original_path": "344 -> 286 -> 285"
+        },
+        {
+            "source": 20344,
+            "destination": 20376,
+            "type": "and_to_and",
+            "original_path": "344 -> 286 -> 376"
+        },
+        {
+            "source": 20344,
+            "destination": 20378,
+            "type": "and_to_and",
+            "original_path": "344 -> 286 -> 378"
+        },
+        {
+            "source": 20344,
+            "destination": 20380,
+            "type": "and_to_and",
+            "original_path": "344 -> 286 -> 380"
+        },
+        {
+            "source": 20344,
+            "destination": 20382,
+            "type": "and_to_and",
+            "original_path": "344 -> 286 -> 382"
+        },
+        {
+            "source": 20344,
+            "destination": 20384,
+            "type": "and_to_and",
+            "original_path": "344 -> 286 -> 384"
+        },
+        {
+            "source": 20344,
+            "destination": 20386,
+            "type": "and_to_and",
+            "original_path": "344 -> 286 -> 386"
+        },
+        {
+            "source": 20347,
+            "destination": 20285,
+            "type": "and_to_and",
+            "original_path": "347 -> 286 -> 285"
+        },
+        {
+            "source": 20347,
+            "destination": 20376,
+            "type": "and_to_and",
+            "original_path": "347 -> 286 -> 376"
+        },
+        {
+            "source": 20347,
+            "destination": 20378,
+            "type": "and_to_and",
+            "original_path": "347 -> 286 -> 378"
+        },
+        {
+            "source": 20347,
+            "destination": 20380,
+            "type": "and_to_and",
+            "original_path": "347 -> 286 -> 380"
+        },
+        {
+            "source": 20347,
+            "destination": 20382,
+            "type": "and_to_and",
+            "original_path": "347 -> 286 -> 382"
+        },
+        {
+            "source": 20347,
+            "destination": 20384,
+            "type": "and_to_and",
+            "original_path": "347 -> 286 -> 384"
+        },
+        {
+            "source": 20347,
+            "destination": 20386,
+            "type": "and_to_and",
+            "original_path": "347 -> 286 -> 386"
+        },
+        {
+            "source": 20350,
+            "destination": 20285,
+            "type": "and_to_and",
+            "original_path": "350 -> 286 -> 285"
+        },
+        {
+            "source": 20350,
+            "destination": 20376,
+            "type": "and_to_and",
+            "original_path": "350 -> 286 -> 376"
+        },
+        {
+            "source": 20350,
+            "destination": 20378,
+            "type": "and_to_and",
+            "original_path": "350 -> 286 -> 378"
+        },
+        {
+            "source": 20350,
+            "destination": 20380,
+            "type": "and_to_and",
+            "original_path": "350 -> 286 -> 380"
+        },
+        {
+            "source": 20350,
+            "destination": 20382,
+            "type": "and_to_and",
+            "original_path": "350 -> 286 -> 382"
+        },
+        {
+            "source": 20350,
+            "destination": 20384,
+            "type": "and_to_and",
+            "original_path": "350 -> 286 -> 384"
+        },
+        {
+            "source": 20350,
+            "destination": 20386,
+            "type": "and_to_and",
+            "original_path": "350 -> 286 -> 386"
+        },
+        {
+            "source": 20353,
+            "destination": 20285,
+            "type": "and_to_and",
+            "original_path": "353 -> 286 -> 285"
+        },
+        {
+            "source": 20353,
+            "destination": 20376,
+            "type": "and_to_and",
+            "original_path": "353 -> 286 -> 376"
+        },
+        {
+            "source": 20353,
+            "destination": 20378,
+            "type": "and_to_and",
+            "original_path": "353 -> 286 -> 378"
+        },
+        {
+            "source": 20353,
+            "destination": 20380,
+            "type": "and_to_and",
+            "original_path": "353 -> 286 -> 380"
+        },
+        {
+            "source": 20353,
+            "destination": 20382,
+            "type": "and_to_and",
+            "original_path": "353 -> 286 -> 382"
+        },
+        {
+            "source": 20353,
+            "destination": 20384,
+            "type": "and_to_and",
+            "original_path": "353 -> 286 -> 384"
+        },
+        {
+            "source": 20353,
+            "destination": 20386,
+            "type": "and_to_and",
+            "original_path": "353 -> 286 -> 386"
+        },
+        {
+            "source": 20356,
+            "destination": 20285,
+            "type": "and_to_and",
+            "original_path": "356 -> 286 -> 285"
+        },
+        {
+            "source": 20356,
+            "destination": 20376,
+            "type": "and_to_and",
+            "original_path": "356 -> 286 -> 376"
+        },
+        {
+            "source": 20356,
+            "destination": 20378,
+            "type": "and_to_and",
+            "original_path": "356 -> 286 -> 378"
+        },
+        {
+            "source": 20356,
+            "destination": 20380,
+            "type": "and_to_and",
+            "original_path": "356 -> 286 -> 380"
+        },
+        {
+            "source": 20356,
+            "destination": 20382,
+            "type": "and_to_and",
+            "original_path": "356 -> 286 -> 382"
+        },
+        {
+            "source": 20356,
+            "destination": 20384,
+            "type": "and_to_and",
+            "original_path": "356 -> 286 -> 384"
+        },
+        {
+            "source": 20356,
+            "destination": 20386,
+            "type": "and_to_and",
+            "original_path": "356 -> 286 -> 386"
+        },
+        {
+            "source": 20359,
+            "destination": 20285,
+            "type": "and_to_and",
+            "original_path": "359 -> 286 -> 285"
+        },
+        {
+            "source": 20359,
+            "destination": 20376,
+            "type": "and_to_and",
+            "original_path": "359 -> 286 -> 376"
+        },
+        {
+            "source": 20359,
+            "destination": 20378,
+            "type": "and_to_and",
+            "original_path": "359 -> 286 -> 378"
+        },
+        {
+            "source": 20359,
+            "destination": 20380,
+            "type": "and_to_and",
+            "original_path": "359 -> 286 -> 380"
+        },
+        {
+            "source": 20359,
+            "destination": 20382,
+            "type": "and_to_and",
+            "original_path": "359 -> 286 -> 382"
+        },
+        {
+            "source": 20359,
+            "destination": 20384,
+            "type": "and_to_and",
+            "original_path": "359 -> 286 -> 384"
+        },
+        {
+            "source": 20359,
+            "destination": 20386,
+            "type": "and_to_and",
+            "original_path": "359 -> 286 -> 386"
+        },
+        {
+            "source": 20362,
+            "destination": 20285,
+            "type": "and_to_and",
+            "original_path": "362 -> 286 -> 285"
+        },
+        {
+            "source": 20362,
+            "destination": 20376,
+            "type": "and_to_and",
+            "original_path": "362 -> 286 -> 376"
+        },
+        {
+            "source": 20362,
+            "destination": 20378,
+            "type": "and_to_and",
+            "original_path": "362 -> 286 -> 378"
+        },
+        {
+            "source": 20362,
+            "destination": 20380,
+            "type": "and_to_and",
+            "original_path": "362 -> 286 -> 380"
+        },
+        {
+            "source": 20362,
+            "destination": 20382,
+            "type": "and_to_and",
+            "original_path": "362 -> 286 -> 382"
+        },
+        {
+            "source": 20362,
+            "destination": 20384,
+            "type": "and_to_and",
+            "original_path": "362 -> 286 -> 384"
+        },
+        {
+            "source": 20362,
+            "destination": 20386,
+            "type": "and_to_and",
+            "original_path": "362 -> 286 -> 386"
+        },
+        {
+            "source": 20365,
+            "destination": 20285,
+            "type": "and_to_and",
+            "original_path": "365 -> 286 -> 285"
+        },
+        {
+            "source": 20365,
+            "destination": 20376,
+            "type": "and_to_and",
+            "original_path": "365 -> 286 -> 376"
+        },
+        {
+            "source": 20365,
+            "destination": 20378,
+            "type": "and_to_and",
+            "original_path": "365 -> 286 -> 378"
+        },
+        {
+            "source": 20365,
+            "destination": 20380,
+            "type": "and_to_and",
+            "original_path": "365 -> 286 -> 380"
+        },
+        {
+            "source": 20365,
+            "destination": 20382,
+            "type": "and_to_and",
+            "original_path": "365 -> 286 -> 382"
+        },
+        {
+            "source": 20365,
+            "destination": 20384,
+            "type": "and_to_and",
+            "original_path": "365 -> 286 -> 384"
+        },
+        {
+            "source": 20365,
+            "destination": 20386,
+            "type": "and_to_and",
+            "original_path": "365 -> 286 -> 386"
+        },
+        {
+            "source": 20368,
+            "destination": 20285,
+            "type": "and_to_and",
+            "original_path": "368 -> 286 -> 285"
+        },
+        {
+            "source": 20368,
+            "destination": 20376,
+            "type": "and_to_and",
+            "original_path": "368 -> 286 -> 376"
+        },
+        {
+            "source": 20368,
+            "destination": 20378,
+            "type": "and_to_and",
+            "original_path": "368 -> 286 -> 378"
+        },
+        {
+            "source": 20368,
+            "destination": 20380,
+            "type": "and_to_and",
+            "original_path": "368 -> 286 -> 380"
+        },
+        {
+            "source": 20368,
+            "destination": 20382,
+            "type": "and_to_and",
+            "original_path": "368 -> 286 -> 382"
+        },
+        {
+            "source": 20368,
+            "destination": 20384,
+            "type": "and_to_and",
+            "original_path": "368 -> 286 -> 384"
+        },
+        {
+            "source": 20368,
+            "destination": 20386,
+            "type": "and_to_and",
+            "original_path": "368 -> 286 -> 386"
+        },
+        {
+            "source": 20371,
+            "destination": 20285,
+            "type": "and_to_and",
+            "original_path": "371 -> 286 -> 285"
+        },
+        {
+            "source": 20371,
+            "destination": 20376,
+            "type": "and_to_and",
+            "original_path": "371 -> 286 -> 376"
+        },
+        {
+            "source": 20371,
+            "destination": 20378,
+            "type": "and_to_and",
+            "original_path": "371 -> 286 -> 378"
+        },
+        {
+            "source": 20371,
+            "destination": 20380,
+            "type": "and_to_and",
+            "original_path": "371 -> 286 -> 380"
+        },
+        {
+            "source": 20371,
+            "destination": 20382,
+            "type": "and_to_and",
+            "original_path": "371 -> 286 -> 382"
+        },
+        {
+            "source": 20371,
+            "destination": 20384,
+            "type": "and_to_and",
+            "original_path": "371 -> 286 -> 384"
+        },
+        {
+            "source": 20371,
+            "destination": 20386,
+            "type": "and_to_and",
+            "original_path": "371 -> 286 -> 386"
+        },
+        {
+            "source": 20002,
+            "destination": 20001,
+            "type": "and_to_leaf_or"
+        },
+        {
+            "source": 20285,
+            "destination": 20284,
+            "type": "and_to_leaf_or"
+        },
+        {
+            "source": 20376,
+            "destination": 20284,
+            "type": "and_to_leaf_or"
+        },
+        {
+            "source": 20378,
+            "destination": 20284,
+            "type": "and_to_leaf_or"
+        },
+        {
+            "source": 20380,
+            "destination": 20284,
+            "type": "and_to_leaf_or"
+        },
+        {
+            "source": 20382,
+            "destination": 20284,
+            "type": "and_to_leaf_or"
+        },
+        {
+            "source": 20384,
+            "destination": 20284,
+            "type": "and_to_leaf_or"
+        },
+        {
+            "source": 20386,
+            "destination": 20284,
+            "type": "and_to_leaf_or"
+        },
+        {
+            "source": 10,
+            "destination": 20006,
+            "type": "attacker_to_and"
+        }
+    ]
+}

@@ -1,0 +1,266 @@
+{
+    "nodes": {
+        "2": {
+            "node_id": 2,
+            "description": "RULE 0 (Insecure Operations Leading to Attack Vector Injection)",
+            "node_type": "AND",
+            "children": [
+                14
+            ],
+            "parents": [
+                5
+            ],
+            "host_name": "webServer",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 1.0,
+            "riskValue2": 1.0,
+            "init_rank_common": 0.043540245509748124,
+            "init_rank_expert": 0.043540245509748124
+        },
+        "7": {
+            "node_id": 7,
+            "description": "RULE 11 (Impair Defenses - Disable or Modify Tools - T1562.001)",
+            "node_type": "AND",
+            "children": [
+                32
+            ],
+            "parents": [
+                12
+            ],
+            "host_name": "pc_server",
+            "description1": null,
+            "network_zone": "internal",
+            "depth": 2,
+            "riskValue": 0.4344608463555769,
+            "riskValue2": 0.4344608463555769,
+            "init_rank_common": 0.06681425650398487,
+            "init_rank_expert": 0.06681425650398487
+        },
+        "12": {
+            "node_id": 12,
+            "description": "RULE 17 (Exploit Public-Facing Application - T1190)",
+            "node_type": "AND",
+            "children": [
+                7,
+                24,
+                21,
+                32
+            ],
+            "parents": [
+                14
+            ],
+            "host_name": "webServer",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.6377632,
+            "riskValue2": 0.6377632,
+            "init_rank_common": 0.14764666029514656,
+            "init_rank_expert": 0.14764666029514656
+        },
+        "14": {
+            "node_id": 14,
+            "description": "RULE 8 (Exploitation for Client Execution internet - T1203)",
+            "node_type": "AND",
+            "children": [
+                12
+            ],
+            "parents": [
+                2
+            ],
+            "host_name": "webServer",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.45793827400000003,
+            "riskValue2": 0.45793827400000003,
+            "init_rank_common": 0.09934039544179514,
+            "init_rank_expert": 0.09934039544179514
+        },
+        "21": {
+            "node_id": 21,
+            "description": "RULE 26 (Remote Services - Windows Remote Management - T1021.006)",
+            "node_type": "AND",
+            "children": [
+                20
+            ],
+            "parents": [
+                12,
+                24
+            ],
+            "host_name": "pc_1",
+            "description1": null,
+            "network_zone": "internal",
+            "depth": 2,
+            "riskValue": 0.4022631085210197,
+            "riskValue2": 0.4022631085210197,
+            "init_rank_common": 0.10888858133907128,
+            "init_rank_expert": 0.10888858133907128
+        },
+        "24": {
+            "node_id": 24,
+            "description": "RULE 6 (OS Credential Dumping LSASS Memory - T1003.001)",
+            "node_type": "AND",
+            "children": [
+                21,
+                32
+            ],
+            "parents": [
+                12
+            ],
+            "host_name": "webServer",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.429824,
+            "riskValue2": 0.429824,
+            "init_rank_common": 0.07889571719838491,
+            "init_rank_expert": 0.07889571719838491
+        },
+        "32": {
+            "node_id": 32,
+            "description": "RULE 28 (Remote Services - Windows Remote Management - T1021.006)",
+            "node_type": "AND",
+            "children": [
+                31
+            ],
+            "parents": [
+                7,
+                12,
+                24
+            ],
+            "host_name": "pc_server",
+            "description1": null,
+            "network_zone": "internal",
+            "depth": 2,
+            "riskValue": 0.4022631085210197,
+            "riskValue2": 0.4022631085210197,
+            "init_rank_common": 0.1290278190639517,
+            "init_rank_expert": 0.1290278190639517
+        },
+        "5": {
+            "node_id": 5,
+            "description": "attackerLocated(internet)",
+            "node_type": "LEAF",
+            "children": [
+                2
+            ],
+            "parents": [],
+            "host_name": "internet",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "init_rank_common": 0.021924563730029815,
+            "init_rank_expert": 0.021924563730029815
+        },
+        "20": {
+            "node_id": 20,
+            "description": "execCode(pc_1,system)",
+            "node_type": "OR",
+            "children": [],
+            "parents": [
+                21
+            ],
+            "host_name": "pc_1",
+            "description1": null,
+            "network_zone": "internal",
+            "depth": 2,
+            "riskValue": 0.4022631085210197,
+            "riskValue2": 0.4022631085210197,
+            "init_rank_common": 0.14916043398266704,
+            "init_rank_expert": 0.14916043398266704
+        },
+        "31": {
+            "node_id": 31,
+            "description": "execCode(pc_server,system)",
+            "node_type": "OR",
+            "children": [],
+            "parents": [
+                32
+            ],
+            "host_name": "pc_server",
+            "description1": null,
+            "network_zone": "internal",
+            "depth": 2,
+            "riskValue": 0.4022631085210197,
+            "riskValue2": 0.4022631085210197,
+            "init_rank_common": 0.15476132693522057,
+            "init_rank_expert": 0.15476132693522057
+        }
+    },
+    "edges": [
+        {
+            "source": 2,
+            "destination": 14,
+            "type": "and_to_and",
+            "original_path": "2 -> 1 -> 14"
+        },
+        {
+            "source": 7,
+            "destination": 32,
+            "type": "and_to_and",
+            "original_path": "7 -> 6 -> 32"
+        },
+        {
+            "source": 12,
+            "destination": 7,
+            "type": "and_to_and",
+            "original_path": "12 -> 11 -> 7"
+        },
+        {
+            "source": 12,
+            "destination": 24,
+            "type": "and_to_and",
+            "original_path": "12 -> 11 -> 24"
+        },
+        {
+            "source": 12,
+            "destination": 21,
+            "type": "and_to_and",
+            "original_path": "12 -> 11 -> 21"
+        },
+        {
+            "source": 12,
+            "destination": 32,
+            "type": "and_to_and",
+            "original_path": "12 -> 11 -> 32"
+        },
+        {
+            "source": 14,
+            "destination": 12,
+            "type": "and_to_and",
+            "original_path": "14 -> 13 -> 12"
+        },
+        {
+            "source": 24,
+            "destination": 21,
+            "type": "and_to_and",
+            "original_path": "24 -> 23 -> 21"
+        },
+        {
+            "source": 24,
+            "destination": 32,
+            "type": "and_to_and",
+            "original_path": "24 -> 23 -> 32"
+        },
+        {
+            "source": 5,
+            "destination": 2,
+            "type": "attacker_to_and"
+        },
+        {
+            "source": 21,
+            "destination": 20,
+            "type": "and_to_leaf_or"
+        },
+        {
+            "source": 32,
+            "destination": 31,
+            "type": "and_to_leaf_or"
+        }
+    ]
+}

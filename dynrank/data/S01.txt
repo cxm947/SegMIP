@@ -1,0 +1,783 @@
+1,"ddos(39101139160)","OR",0
+2,"RULE 7 (Endpoint Denial of Service - T1499)","AND",0
+3,"ttpExists(39101139160,cve_2020_28500,lodash_4_17_11,remoteExploit,endpointDenialofService,impact)","LEAF",1
+2,3,-1
+4,"networkServiceInfo(39101139160,lodash_4_17_11,tcp,443,user)","LEAF",1
+2,4,-1
+5,"exposedSurface(39101139160,user,tcp,443)","OR",0
+6,"RULE 0 (Discover an Exploitable Vulnerable Point that Can be Attacked)","AND",0
+7,"hacl(internet,39101139160,tcp,443)","LEAF",1
+6,7,-1
+8,"attackerLocated(internet)","LEAF",1
+6,8,-1
+5,6,-1
+2,5,-1
+1,2,-1
+9,"execCode(11620576157,admin)","OR",0
+10,"RULE 4 (Account Manipulation with XSS - T1098)","AND",0
+11,"execCode(11620576157,user)","OR",0
+12,"RULE 3 (Command and Scripting Interpreter - T1059)","AND",0
+13,"attackVectorInjection(11620576157)","OR",0
+14,"RULE 2 (Impair Defenses - T1562)","AND",0
+15,"exposedSurface(11620576157,_,tcp,443)","OR",0
+16,"RULE 0 (Discover an Exploitable Vulnerable Point that Can be Attacked)","AND",0
+17,"hacl(internet,11620576157,tcp,443)","LEAF",1
+16,17,-1
+16,8,-1
+15,16,-1
+14,15,-1
+18,"networkServiceInfo(11620576157,x0000029,tcp,443,user)","LEAF",1
+14,18,-1
+19,"ttpExists(11620576157,x0000003,x0000029,remoteExploit,impairDefenses,defenseEvasion)","LEAF",1
+14,19,-1
+13,14,-1
+12,13,-1
+20,"networkServiceInfo(11620576157,x0000029,_,443,user)","LEAF",1
+12,20,-1
+21,"ttpExists(11620576157,x0000003,x0000029,local,commandandScriptingInterpreter,execution)","LEAF",1
+12,21,-1
+11,12,-1
+10,11,-1
+22,"hasAccount(11620576157,admin,passwd,admin)","LEAF",1
+10,22,-1
+23,"ttpExists(11620576157,x0000003,x0000029,local,accountManipulation,privilegeEscalation)","LEAF",1
+10,23,-1
+9,10,-1
+24,"execCode(11620576182,admin)","OR",0
+25,"RULE 4 (Account Manipulation with XSS - T1098)","AND",0
+26,"execCode(11620576182,user)","OR",0
+27,"RULE 3 (Command and Scripting Interpreter - T1059)","AND",0
+28,"attackVectorInjection(11620576182)","OR",0
+29,"RULE 2 (Impair Defenses - T1562)","AND",0
+30,"exposedSurface(11620576182,_,tcp,443)","OR",0
+31,"RULE 0 (Discover an Exploitable Vulnerable Point that Can be Attacked)","AND",0
+32,"hacl(internet,11620576182,tcp,443)","LEAF",1
+31,32,-1
+31,8,-1
+30,31,-1
+29,30,-1
+33,"networkServiceInfo(11620576182,x0000004,tcp,443,user)","LEAF",1
+29,33,-1
+34,"ttpExists(11620576182,x0000003,x0000004,remoteExploit,impairDefenses,defenseEvasion)","LEAF",1
+29,34,-1
+28,29,-1
+27,28,-1
+35,"networkServiceInfo(11620576182,x0000004,_,443,user)","LEAF",1
+27,35,-1
+36,"ttpExists(11620576182,x0000003,x0000004,local,commandandScriptingInterpreter,execution)","LEAF",1
+27,36,-1
+26,27,-1
+37,"RULE 6 (Browser Session Hijacking - T1185)","AND",0
+38,"ttpExists(11620576182,cve_2011_3389,x0000005,remoteExploit,browserSessionHijacking,collection)","LEAF",1
+37,38,-1
+39,"networkServiceInfo(11620576182,x0000005,tcp,443,user)","LEAF",1
+37,39,-1
+40,"exposedSurface(11620576182,user,tcp,443)","OR",0
+41,"RULE 0 (Discover an Exploitable Vulnerable Point that Can be Attacked)","AND",0
+41,32,-1
+41,8,-1
+40,41,-1
+37,40,-1
+26,37,-1
+42,"RULE 6 (Browser Session Hijacking - T1185)","AND",0
+43,"ttpExists(11620576182,cve_2011_3389,x0000006,remoteExploit,browserSessionHijacking,collection)","LEAF",1
+42,43,-1
+44,"networkServiceInfo(11620576182,x0000006,tcp,443,user)","LEAF",1
+42,44,-1
+42,40,-1
+26,42,-1
+45,"RULE 6 (Browser Session Hijacking - T1185)","AND",0
+46,"ttpExists(11620576182,cve_2011_3389,x0000007,remoteExploit,browserSessionHijacking,collection)","LEAF",1
+45,46,-1
+47,"networkServiceInfo(11620576182,x0000007,tcp,443,user)","LEAF",1
+45,47,-1
+45,40,-1
+26,45,-1
+48,"RULE 6 (Browser Session Hijacking - T1185)","AND",0
+49,"ttpExists(11620576182,cve_2011_3389,x0000008,remoteExploit,browserSessionHijacking,collection)","LEAF",1
+48,49,-1
+50,"networkServiceInfo(11620576182,x0000008,tcp,443,user)","LEAF",1
+48,50,-1
+48,40,-1
+26,48,-1
+25,26,-1
+51,"hasAccount(11620576182,admin,passwd,admin)","LEAF",1
+25,51,-1
+52,"ttpExists(11620576182,x0000003,x0000004,local,accountManipulation,privilegeEscalation)","LEAF",1
+25,52,-1
+24,25,-1
+53,"execCode(11620576204,user)","OR",0
+54,"RULE 6 (Browser Session Hijacking - T1185)","AND",0
+55,"ttpExists(11620576204,cve_2011_3389,x0000028,remoteExploit,browserSessionHijacking,collection)","LEAF",1
+54,55,-1
+56,"networkServiceInfo(11620576204,x0000028,tcp,443,user)","LEAF",1
+54,56,-1
+57,"exposedSurface(11620576204,user,tcp,443)","OR",0
+58,"RULE 0 (Discover an Exploitable Vulnerable Point that Can be Attacked)","AND",0
+59,"hacl(internet,11620576204,tcp,443)","LEAF",1
+58,59,-1
+58,8,-1
+57,58,-1
+54,57,-1
+53,54,-1
+60,"execCode(11620576227,admin)","OR",0
+61,"RULE 4 (Account Manipulation with XSS - T1098)","AND",0
+62,"execCode(11620576227,user)","OR",0
+63,"RULE 3 (Command and Scripting Interpreter - T1059)","AND",0
+64,"attackVectorInjection(11620576227)","OR",0
+65,"RULE 2 (Impair Defenses - T1562)","AND",0
+66,"exposedSurface(11620576227,_,tcp,80)","OR",0
+67,"RULE 0 (Discover an Exploitable Vulnerable Point that Can be Attacked)","AND",0
+68,"hacl(internet,11620576227,tcp,80)","LEAF",1
+67,68,-1
+67,8,-1
+66,67,-1
+65,66,-1
+69,"networkServiceInfo(11620576227,x0000004,tcp,80,user)","LEAF",1
+65,69,-1
+70,"ttpExists(11620576227,x0000003,x0000004,remoteExploit,impairDefenses,defenseEvasion)","LEAF",1
+65,70,-1
+64,65,-1
+63,64,-1
+71,"networkServiceInfo(11620576227,x0000004,_,80,user)","LEAF",1
+63,71,-1
+72,"ttpExists(11620576227,x0000003,x0000004,local,commandandScriptingInterpreter,execution)","LEAF",1
+63,72,-1
+62,63,-1
+73,"RULE 6 (Browser Session Hijacking - T1185)","AND",0
+74,"ttpExists(11620576227,cve_2011_3389,x0000011,remoteExploit,browserSessionHijacking,collection)","LEAF",1
+73,74,-1
+75,"networkServiceInfo(11620576227,x0000011,tcp,443,user)","LEAF",1
+73,75,-1
+76,"exposedSurface(11620576227,user,tcp,443)","OR",0
+77,"RULE 0 (Discover an Exploitable Vulnerable Point that Can be Attacked)","AND",0
+78,"hacl(internet,11620576227,tcp,443)","LEAF",1
+77,78,-1
+77,8,-1
+76,77,-1
+73,76,-1
+62,73,-1
+79,"RULE 6 (Browser Session Hijacking - T1185)","AND",0
+80,"ttpExists(11620576227,cve_2011_3389,x0000012,remoteExploit,browserSessionHijacking,collection)","LEAF",1
+79,80,-1
+81,"networkServiceInfo(11620576227,x0000012,tcp,443,user)","LEAF",1
+79,81,-1
+79,76,-1
+62,79,-1
+82,"RULE 6 (Browser Session Hijacking - T1185)","AND",0
+83,"ttpExists(11620576227,cve_2011_3389,x0000013,remoteExploit,browserSessionHijacking,collection)","LEAF",1
+82,83,-1
+84,"networkServiceInfo(11620576227,x0000013,tcp,443,user)","LEAF",1
+82,84,-1
+82,76,-1
+62,82,-1
+85,"RULE 6 (Browser Session Hijacking - T1185)","AND",0
+86,"ttpExists(11620576227,cve_2011_3389,x0000014,remoteExploit,browserSessionHijacking,collection)","LEAF",1
+85,86,-1
+87,"networkServiceInfo(11620576227,x0000014,tcp,443,user)","LEAF",1
+85,87,-1
+85,76,-1
+62,85,-1
+61,62,-1
+88,"hasAccount(11620576227,admin,passwd,admin)","LEAF",1
+61,88,-1
+89,"ttpExists(11620576227,x0000003,x0000004,local,accountManipulation,privilegeEscalation)","LEAF",1
+61,89,-1
+60,61,-1
+90,"execCode(11620576232,user)","OR",0
+91,"RULE 6 (Browser Session Hijacking - T1185)","AND",0
+92,"ttpExists(11620576232,cve_2011_3389,x0000016,remoteExploit,browserSessionHijacking,collection)","LEAF",1
+91,92,-1
+93,"networkServiceInfo(11620576232,x0000016,tcp,443,user)","LEAF",1
+91,93,-1
+94,"exposedSurface(11620576232,user,tcp,443)","OR",0
+95,"RULE 0 (Discover an Exploitable Vulnerable Point that Can be Attacked)","AND",0
+96,"hacl(internet,11620576232,tcp,443)","LEAF",1
+95,96,-1
+95,8,-1
+94,95,-1
+91,94,-1
+90,91,-1
+97,"execCode(11620576235,admin)","OR",0
+98,"RULE 4 (Account Manipulation with XSS - T1098)","AND",0
+99,"execCode(11620576235,user)","OR",0
+100,"RULE 3 (Command and Scripting Interpreter - T1059)","AND",0
+101,"attackVectorInjection(11620576235)","OR",0
+102,"RULE 2 (Impair Defenses - T1562)","AND",0
+103,"exposedSurface(11620576235,_,tcp,80)","OR",0
+104,"RULE 0 (Discover an Exploitable Vulnerable Point that Can be Attacked)","AND",0
+105,"hacl(internet,11620576235,tcp,80)","LEAF",1
+104,105,-1
+104,8,-1
+103,104,-1
+102,103,-1
+106,"networkServiceInfo(11620576235,x0000029,tcp,80,user)","LEAF",1
+102,106,-1
+107,"ttpExists(11620576235,x0000003,x0000029,remoteExploit,impairDefenses,defenseEvasion)","LEAF",1
+102,107,-1
+101,102,-1
+100,101,-1
+108,"networkServiceInfo(11620576235,x0000029,_,80,user)","LEAF",1
+100,108,-1
+109,"ttpExists(11620576235,x0000003,x0000029,local,commandandScriptingInterpreter,execution)","LEAF",1
+100,109,-1
+99,100,-1
+98,99,-1
+110,"hasAccount(11620576235,admin,passwd,admin)","LEAF",1
+98,110,-1
+111,"ttpExists(11620576235,x0000003,x0000029,local,accountManipulation,privilegeEscalation)","LEAF",1
+98,111,-1
+97,98,-1
+112,"execCode(11620576239,user)","OR",0
+113,"RULE 6 (Browser Session Hijacking - T1185)","AND",0
+114,"ttpExists(11620576239,cve_2011_3389,x0000015,remoteExploit,browserSessionHijacking,collection)","LEAF",1
+113,114,-1
+115,"networkServiceInfo(11620576239,x0000015,tcp,443,user)","LEAF",1
+113,115,-1
+116,"exposedSurface(11620576239,user,tcp,443)","OR",0
+117,"RULE 0 (Discover an Exploitable Vulnerable Point that Can be Attacked)","AND",0
+118,"hacl(internet,11620576239,tcp,443)","LEAF",1
+117,118,-1
+117,8,-1
+116,117,-1
+113,116,-1
+112,113,-1
+119,"execCode(18347114101,_)","OR",0
+120,"RULE 6 (Browser Session Hijacking - T1185)","AND",0
+121,"ttpExists(18347114101,cve_2011_3389,x0000024,remoteExploit,browserSessionHijacking,collection)","LEAF",1
+120,121,-1
+122,"networkServiceInfo(18347114101,x0000024,tcp,443,_)","LEAF",1
+120,122,-1
+123,"exposedSurface(18347114101,_,tcp,443)","OR",0
+124,"RULE 0 (Discover an Exploitable Vulnerable Point that Can be Attacked)","AND",0
+125,"hacl(internet,18347114101,tcp,443)","LEAF",1
+124,125,-1
+124,8,-1
+123,124,-1
+120,123,-1
+119,120,-1
+126,"RULE 6 (Browser Session Hijacking - T1185)","AND",0
+126,121,-1
+127,"networkServiceInfo(18347114101,x0000024,tcp,80,_)","LEAF",1
+126,127,-1
+128,"exposedSurface(18347114101,_,tcp,80)","OR",0
+129,"RULE 0 (Discover an Exploitable Vulnerable Point that Can be Attacked)","AND",0
+130,"hacl(internet,18347114101,tcp,80)","LEAF",1
+129,130,-1
+129,8,-1
+128,129,-1
+126,128,-1
+119,126,-1
+131,"execCode(18347114101,user)","OR",0
+132,"RULE 5 (Use Alternate Authentication Material - T1550)","AND",0
+133,"hasAccount(18347114101,user,passwd,user)","LEAF",1
+132,133,-1
+134,"getAccount(18347114101,user,passwd,user)","OR",0
+135,"RULE 9 (Adversary in the Middle - T1557)","AND",0
+135,123,-1
+135,133,-1
+136,"networkServiceInfo(18347114101,x0000024,_,_,_)","LEAF",1
+135,136,-1
+137,"ttpExists(18347114101,cve_2016_2183,x0000024,remoteExploit,adversaryintheMiddle,credentialAccess)","LEAF",1
+135,137,-1
+134,135,-1
+138,"RULE 9 (Adversary in the Middle - T1557)","AND",0
+138,123,-1
+138,133,-1
+139,"networkServiceInfo(18347114101,x0000024,tcp,443,user)","LEAF",1
+138,139,-1
+138,137,-1
+134,138,-1
+140,"RULE 9 (Adversary in the Middle - T1557)","AND",0
+140,128,-1
+140,133,-1
+140,136,-1
+140,137,-1
+134,140,-1
+141,"RULE 9 (Adversary in the Middle - T1557)","AND",0
+141,128,-1
+141,133,-1
+141,139,-1
+141,137,-1
+134,141,-1
+132,134,-1
+132,123,-1
+131,132,-1
+142,"RULE 5 (Use Alternate Authentication Material - T1550)","AND",0
+142,133,-1
+142,134,-1
+142,128,-1
+131,142,-1
+143,"RULE 6 (Browser Session Hijacking - T1185)","AND",0
+143,121,-1
+143,139,-1
+144,"exposedSurface(18347114101,user,tcp,443)","OR",0
+145,"RULE 0 (Discover an Exploitable Vulnerable Point that Can be Attacked)","AND",0
+145,125,-1
+145,8,-1
+144,145,-1
+143,144,-1
+131,143,-1
+146,"RULE 6 (Browser Session Hijacking - T1185)","AND",0
+146,121,-1
+147,"networkServiceInfo(18347114101,x0000024,tcp,80,user)","LEAF",1
+146,147,-1
+148,"exposedSurface(18347114101,user,tcp,80)","OR",0
+149,"RULE 0 (Discover an Exploitable Vulnerable Point that Can be Attacked)","AND",0
+149,130,-1
+149,8,-1
+148,149,-1
+146,148,-1
+131,146,-1
+150,"execCode(39101139160,admin)","OR",0
+151,"RULE 4 (Account Manipulation with XSS - T1098)","AND",0
+152,"execCode(39101139160,user)","OR",0
+153,"RULE 3 (Command and Scripting Interpreter - T1059)","AND",0
+154,"attackVectorInjection(39101139160)","OR",0
+155,"RULE 2 (Impair Defenses - T1562)","AND",0
+156,"exposedSurface(39101139160,_,tcp,443)","OR",0
+157,"RULE 0 (Discover an Exploitable Vulnerable Point that Can be Attacked)","AND",0
+157,7,-1
+157,8,-1
+156,157,-1
+155,156,-1
+155,4,-1
+158,"ttpExists(39101139160,cve_2019_10744,lodash_4_17_11,remoteExploit,impairDefenses,defenseEvasion)","LEAF",1
+155,158,-1
+154,155,-1
+159,"RULE 2 (Impair Defenses - T1562)","AND",0
+159,156,-1
+159,4,-1
+160,"ttpExists(39101139160,cve_2020_8203,lodash_4_17_11,remoteExploit,impairDefenses,defenseEvasion)","LEAF",1
+159,160,-1
+154,159,-1
+161,"RULE 2 (Impair Defenses - T1562)","AND",0
+161,156,-1
+162,"networkServiceInfo(39101139160,x0000032,tcp,443,user)","LEAF",1
+161,162,-1
+163,"ttpExists(39101139160,x0000003,x0000032,remoteExploit,impairDefenses,defenseEvasion)","LEAF",1
+161,163,-1
+154,161,-1
+164,"RULE 2 (Impair Defenses - T1562)","AND",0
+164,156,-1
+165,"networkServiceInfo(39101139160,x0000033,tcp,443,user)","LEAF",1
+164,165,-1
+166,"ttpExists(39101139160,x0000003,x0000033,remoteExploit,impairDefenses,defenseEvasion)","LEAF",1
+164,166,-1
+154,164,-1
+167,"RULE 2 (Impair Defenses - T1562)","AND",0
+167,156,-1
+168,"networkServiceInfo(39101139160,x0000034,tcp,443,user)","LEAF",1
+167,168,-1
+169,"ttpExists(39101139160,x0000003,x0000034,remoteExploit,impairDefenses,defenseEvasion)","LEAF",1
+167,169,-1
+154,167,-1
+170,"RULE 2 (Impair Defenses - T1562)","AND",0
+171,"exposedSurface(39101139160,_,tcp,80)","OR",0
+172,"RULE 0 (Discover an Exploitable Vulnerable Point that Can be Attacked)","AND",0
+173,"hacl(internet,39101139160,tcp,80)","LEAF",1
+172,173,-1
+172,8,-1
+171,172,-1
+170,171,-1
+174,"networkServiceInfo(39101139160,x0000032,tcp,80,user)","LEAF",1
+170,174,-1
+170,163,-1
+154,170,-1
+175,"RULE 2 (Impair Defenses - T1562)","AND",0
+175,171,-1
+176,"networkServiceInfo(39101139160,x0000033,tcp,80,user)","LEAF",1
+175,176,-1
+175,166,-1
+154,175,-1
+177,"RULE 2 (Impair Defenses - T1562)","AND",0
+177,171,-1
+178,"networkServiceInfo(39101139160,x0000034,tcp,80,user)","LEAF",1
+177,178,-1
+177,169,-1
+154,177,-1
+153,154,-1
+153,4,-1
+179,"ttpExists(39101139160,cve_2021_23337,lodash_4_17_11,local,commandandScriptingInterpreter,execution)","LEAF",1
+153,179,-1
+152,153,-1
+180,"RULE 3 (Command and Scripting Interpreter - T1059)","AND",0
+180,154,-1
+181,"networkServiceInfo(39101139160,x0000032,_,443,user)","LEAF",1
+180,181,-1
+182,"ttpExists(39101139160,x0000003,x0000032,local,commandandScriptingInterpreter,execution)","LEAF",1
+180,182,-1
+152,180,-1
+183,"RULE 3 (Command and Scripting Interpreter - T1059)","AND",0
+183,154,-1
+184,"networkServiceInfo(39101139160,x0000032,_,80,user)","LEAF",1
+183,184,-1
+183,182,-1
+152,183,-1
+185,"RULE 3 (Command and Scripting Interpreter - T1059)","AND",0
+185,154,-1
+186,"networkServiceInfo(39101139160,x0000033,_,443,user)","LEAF",1
+185,186,-1
+187,"ttpExists(39101139160,x0000003,x0000033,local,commandandScriptingInterpreter,execution)","LEAF",1
+185,187,-1
+152,185,-1
+188,"RULE 3 (Command and Scripting Interpreter - T1059)","AND",0
+188,154,-1
+189,"networkServiceInfo(39101139160,x0000033,_,80,user)","LEAF",1
+188,189,-1
+188,187,-1
+152,188,-1
+190,"RULE 3 (Command and Scripting Interpreter - T1059)","AND",0
+190,154,-1
+191,"networkServiceInfo(39101139160,x0000034,_,443,user)","LEAF",1
+190,191,-1
+192,"ttpExists(39101139160,x0000003,x0000034,local,commandandScriptingInterpreter,execution)","LEAF",1
+190,192,-1
+152,190,-1
+193,"RULE 3 (Command and Scripting Interpreter - T1059)","AND",0
+193,154,-1
+194,"networkServiceInfo(39101139160,x0000034,_,80,user)","LEAF",1
+193,194,-1
+193,192,-1
+152,193,-1
+195,"RULE 3 (Command and Scripting Interpreter - T1059)","AND",0
+195,154,-1
+196,"networkServiceInfo(39101139160,x0000046,_,80,user)","LEAF",1
+195,196,-1
+197,"ttpExists(39101139160,x0000023,x0000046,local,commandandScriptingInterpreter,execution)","LEAF",1
+195,197,-1
+152,195,-1
+198,"RULE 3 (Command and Scripting Interpreter - T1059)","AND",0
+198,154,-1
+199,"networkServiceInfo(39101139160,x0000047,_,80,user)","LEAF",1
+198,199,-1
+200,"ttpExists(39101139160,x0000023,x0000047,local,commandandScriptingInterpreter,execution)","LEAF",1
+198,200,-1
+152,198,-1
+201,"RULE 3 (Command and Scripting Interpreter - T1059)","AND",0
+201,154,-1
+202,"networkServiceInfo(39101139160,x0000048,_,443,user)","LEAF",1
+201,202,-1
+203,"ttpExists(39101139160,x0000023,x0000048,local,commandandScriptingInterpreter,execution)","LEAF",1
+201,203,-1
+152,201,-1
+204,"RULE 3 (Command and Scripting Interpreter - T1059)","AND",0
+204,154,-1
+205,"networkServiceInfo(39101139160,x0000049,_,443,user)","LEAF",1
+204,205,-1
+206,"ttpExists(39101139160,x0000023,x0000049,local,commandandScriptingInterpreter,execution)","LEAF",1
+204,206,-1
+152,204,-1
+207,"RULE 6 (Browser Session Hijacking - T1185)","AND",0
+208,"ttpExists(39101139160,cve_2011_3389,x0000035,remoteExploit,browserSessionHijacking,collection)","LEAF",1
+207,208,-1
+209,"networkServiceInfo(39101139160,x0000035,tcp,443,user)","LEAF",1
+207,209,-1
+207,5,-1
+152,207,-1
+210,"RULE 6 (Browser Session Hijacking - T1185)","AND",0
+211,"ttpExists(39101139160,cve_2011_3389,x0000036,remoteExploit,browserSessionHijacking,collection)","LEAF",1
+210,211,-1
+212,"networkServiceInfo(39101139160,x0000036,tcp,443,user)","LEAF",1
+210,212,-1
+210,5,-1
+152,210,-1
+213,"RULE 6 (Browser Session Hijacking - T1185)","AND",0
+214,"ttpExists(39101139160,cve_2011_3389,x0000037,remoteExploit,browserSessionHijacking,collection)","LEAF",1
+213,214,-1
+215,"networkServiceInfo(39101139160,x0000037,tcp,443,user)","LEAF",1
+213,215,-1
+213,5,-1
+152,213,-1
+216,"RULE 6 (Browser Session Hijacking - T1185)","AND",0
+217,"ttpExists(39101139160,cve_2011_3389,x0000038,remoteExploit,browserSessionHijacking,collection)","LEAF",1
+216,217,-1
+218,"networkServiceInfo(39101139160,x0000038,tcp,443,user)","LEAF",1
+216,218,-1
+216,5,-1
+152,216,-1
+219,"RULE 6 (Browser Session Hijacking - T1185)","AND",0
+220,"ttpExists(39101139160,cve_2011_3389,x0000039,remoteExploit,browserSessionHijacking,collection)","LEAF",1
+219,220,-1
+221,"networkServiceInfo(39101139160,x0000039,tcp,443,user)","LEAF",1
+219,221,-1
+219,5,-1
+152,219,-1
+222,"RULE 6 (Browser Session Hijacking - T1185)","AND",0
+223,"ttpExists(39101139160,cve_2011_3389,x0000040,remoteExploit,browserSessionHijacking,collection)","LEAF",1
+222,223,-1
+224,"networkServiceInfo(39101139160,x0000040,tcp,443,user)","LEAF",1
+222,224,-1
+222,5,-1
+152,222,-1
+225,"RULE 6 (Browser Session Hijacking - T1185)","AND",0
+226,"ttpExists(39101139160,cve_2011_3389,x0000041,remoteExploit,browserSessionHijacking,collection)","LEAF",1
+225,226,-1
+227,"networkServiceInfo(39101139160,x0000041,tcp,443,user)","LEAF",1
+225,227,-1
+225,5,-1
+152,225,-1
+228,"RULE 6 (Browser Session Hijacking - T1185)","AND",0
+229,"ttpExists(39101139160,cve_2011_3389,x0000042,remoteExploit,browserSessionHijacking,collection)","LEAF",1
+228,229,-1
+230,"networkServiceInfo(39101139160,x0000042,tcp,443,user)","LEAF",1
+228,230,-1
+228,5,-1
+152,228,-1
+231,"RULE 6 (Browser Session Hijacking - T1185)","AND",0
+232,"ttpExists(39101139160,cve_2011_3389,x0000043,remoteExploit,browserSessionHijacking,collection)","LEAF",1
+231,232,-1
+233,"networkServiceInfo(39101139160,x0000043,tcp,443,user)","LEAF",1
+231,233,-1
+231,5,-1
+152,231,-1
+234,"RULE 6 (Browser Session Hijacking - T1185)","AND",0
+235,"ttpExists(39101139160,cve_2011_3389,x0000044,remoteExploit,browserSessionHijacking,collection)","LEAF",1
+234,235,-1
+236,"networkServiceInfo(39101139160,x0000044,tcp,443,user)","LEAF",1
+234,236,-1
+234,5,-1
+152,234,-1
+237,"RULE 6 (Browser Session Hijacking - T1185)","AND",0
+238,"ttpExists(39101139160,cve_2011_3389,x0000045,remoteExploit,browserSessionHijacking,collection)","LEAF",1
+237,238,-1
+239,"networkServiceInfo(39101139160,x0000045,tcp,443,user)","LEAF",1
+237,239,-1
+237,5,-1
+152,237,-1
+151,152,-1
+240,"hasAccount(39101139160,admin,passwd,admin)","LEAF",1
+151,240,-1
+241,"ttpExists(39101139160,x0000003,x0000032,local,accountManipulation,privilegeEscalation)","LEAF",1
+151,241,-1
+150,151,-1
+242,"RULE 4 (Account Manipulation with XSS - T1098)","AND",0
+242,152,-1
+242,240,-1
+243,"ttpExists(39101139160,x0000003,x0000033,local,accountManipulation,privilegeEscalation)","LEAF",1
+242,243,-1
+150,242,-1
+244,"RULE 4 (Account Manipulation with XSS - T1098)","AND",0
+244,152,-1
+244,240,-1
+245,"ttpExists(39101139160,x0000003,x0000034,local,accountManipulation,privilegeEscalation)","LEAF",1
+244,245,-1
+150,244,-1
+246,"RULE 4 (Account Manipulation with XSS - T1098)","AND",0
+246,152,-1
+246,240,-1
+247,"ttpExists(39101139160,x0000023,x0000046,local,accountManipulation,privilegeEscalation)","LEAF",1
+246,247,-1
+150,246,-1
+248,"RULE 4 (Account Manipulation with XSS - T1098)","AND",0
+248,152,-1
+248,240,-1
+249,"ttpExists(39101139160,x0000023,x0000047,local,accountManipulation,privilegeEscalation)","LEAF",1
+248,249,-1
+150,248,-1
+250,"RULE 4 (Account Manipulation with XSS - T1098)","AND",0
+250,152,-1
+250,240,-1
+251,"ttpExists(39101139160,x0000023,x0000048,local,accountManipulation,privilegeEscalation)","LEAF",1
+250,251,-1
+150,250,-1
+252,"RULE 4 (Account Manipulation with XSS - T1098)","AND",0
+252,152,-1
+252,240,-1
+253,"ttpExists(39101139160,x0000023,x0000049,local,accountManipulation,privilegeEscalation)","LEAF",1
+252,253,-1
+150,252,-1
+254,"execCode(39993847,admin)","OR",0
+255,"RULE 4 (Account Manipulation with XSS - T1098)","AND",0
+256,"execCode(39993847,user)","OR",0
+257,"RULE 6 (Browser Session Hijacking - T1185)","AND",0
+258,"ttpExists(39993847,cve_2011_3389,x0000026,remoteExploit,browserSessionHijacking,collection)","LEAF",1
+257,258,-1
+259,"networkServiceInfo(39993847,x0000026,tcp,443,user)","LEAF",1
+257,259,-1
+260,"exposedSurface(39993847,user,tcp,443)","OR",0
+261,"RULE 0 (Discover an Exploitable Vulnerable Point that Can be Attacked)","AND",0
+262,"hacl(internet,39993847,tcp,443)","LEAF",1
+261,262,-1
+261,8,-1
+260,261,-1
+257,260,-1
+256,257,-1
+255,256,-1
+263,"hasAccount(39993847,admin,passwd,admin)","LEAF",1
+255,263,-1
+264,"ttpExists(39993847,x0000023,x0000027,local,accountManipulation,privilegeEscalation)","LEAF",1
+255,264,-1
+254,255,-1
+265,"execCode(4792152215,admin)","OR",0
+266,"RULE 4 (Account Manipulation with XSS - T1098)","AND",0
+267,"execCode(4792152215,user)","OR",0
+268,"RULE 3 (Command and Scripting Interpreter - T1059)","AND",0
+269,"attackVectorInjection(4792152215)","OR",0
+270,"RULE 2 (Impair Defenses - T1562)","AND",0
+271,"exposedSurface(4792152215,_,tcp,3000)","OR",0
+272,"RULE 0 (Discover an Exploitable Vulnerable Point that Can be Attacked)","AND",0
+273,"hacl(internet,4792152215,tcp,3000)","LEAF",1
+272,273,-1
+272,8,-1
+271,272,-1
+270,271,-1
+274,"networkServiceInfo(4792152215,x0000018,tcp,3000,user)","LEAF",1
+270,274,-1
+275,"ttpExists(4792152215,x0000003,x0000018,remoteExploit,impairDefenses,defenseEvasion)","LEAF",1
+270,275,-1
+269,270,-1
+276,"RULE 2 (Impair Defenses - T1562)","AND",0
+276,271,-1
+277,"networkServiceInfo(4792152215,x0000021,tcp,3000,user)","LEAF",1
+276,277,-1
+278,"ttpExists(4792152215,x0000003,x0000021,remoteExploit,impairDefenses,defenseEvasion)","LEAF",1
+276,278,-1
+269,276,-1
+279,"RULE 2 (Impair Defenses - T1562)","AND",0
+279,271,-1
+280,"networkServiceInfo(4792152215,x0000022,tcp,3000,user)","LEAF",1
+279,280,-1
+281,"ttpExists(4792152215,x0000003,x0000022,remoteExploit,impairDefenses,defenseEvasion)","LEAF",1
+279,281,-1
+269,279,-1
+282,"RULE 2 (Impair Defenses - T1562)","AND",0
+283,"exposedSurface(4792152215,_,tcp,80)","OR",0
+284,"RULE 0 (Discover an Exploitable Vulnerable Point that Can be Attacked)","AND",0
+285,"hacl(internet,4792152215,tcp,80)","LEAF",1
+284,285,-1
+284,8,-1
+283,284,-1
+282,283,-1
+286,"networkServiceInfo(4792152215,x0000017,tcp,80,user)","LEAF",1
+282,286,-1
+287,"ttpExists(4792152215,x0000003,x0000017,remoteExploit,impairDefenses,defenseEvasion)","LEAF",1
+282,287,-1
+269,282,-1
+288,"RULE 2 (Impair Defenses - T1562)","AND",0
+288,283,-1
+289,"networkServiceInfo(4792152215,x0000019,tcp,80,user)","LEAF",1
+288,289,-1
+290,"ttpExists(4792152215,x0000003,x0000019,remoteExploit,impairDefenses,defenseEvasion)","LEAF",1
+288,290,-1
+269,288,-1
+291,"RULE 2 (Impair Defenses - T1562)","AND",0
+291,283,-1
+292,"networkServiceInfo(4792152215,x0000020,tcp,80,user)","LEAF",1
+291,292,-1
+293,"ttpExists(4792152215,x0000003,x0000020,remoteExploit,impairDefenses,defenseEvasion)","LEAF",1
+291,293,-1
+269,291,-1
+268,269,-1
+294,"networkServiceInfo(4792152215,x0000017,_,80,user)","LEAF",1
+268,294,-1
+295,"ttpExists(4792152215,x0000003,x0000017,local,commandandScriptingInterpreter,execution)","LEAF",1
+268,295,-1
+267,268,-1
+296,"RULE 3 (Command and Scripting Interpreter - T1059)","AND",0
+296,269,-1
+296,294,-1
+297,"ttpExists(4792152215,x0000023,x0000017,local,commandandScriptingInterpreter,execution)","LEAF",1
+296,297,-1
+267,296,-1
+298,"RULE 3 (Command and Scripting Interpreter - T1059)","AND",0
+298,269,-1
+299,"networkServiceInfo(4792152215,x0000018,_,3000,user)","LEAF",1
+298,299,-1
+300,"ttpExists(4792152215,x0000003,x0000018,local,commandandScriptingInterpreter,execution)","LEAF",1
+298,300,-1
+267,298,-1
+301,"RULE 3 (Command and Scripting Interpreter - T1059)","AND",0
+301,269,-1
+302,"networkServiceInfo(4792152215,x0000019,_,80,user)","LEAF",1
+301,302,-1
+303,"ttpExists(4792152215,x0000003,x0000019,local,commandandScriptingInterpreter,execution)","LEAF",1
+301,303,-1
+267,301,-1
+304,"RULE 3 (Command and Scripting Interpreter - T1059)","AND",0
+304,269,-1
+304,302,-1
+305,"ttpExists(4792152215,x0000023,x0000019,local,commandandScriptingInterpreter,execution)","LEAF",1
+304,305,-1
+267,304,-1
+306,"RULE 3 (Command and Scripting Interpreter - T1059)","AND",0
+306,269,-1
+307,"networkServiceInfo(4792152215,x0000020,_,80,user)","LEAF",1
+306,307,-1
+308,"ttpExists(4792152215,x0000003,x0000020,local,commandandScriptingInterpreter,execution)","LEAF",1
+306,308,-1
+267,306,-1
+309,"RULE 3 (Command and Scripting Interpreter - T1059)","AND",0
+309,269,-1
+309,307,-1
+310,"ttpExists(4792152215,x0000023,x0000020,local,commandandScriptingInterpreter,execution)","LEAF",1
+309,310,-1
+267,309,-1
+311,"RULE 3 (Command and Scripting Interpreter - T1059)","AND",0
+311,269,-1
+312,"networkServiceInfo(4792152215,x0000021,_,3000,user)","LEAF",1
+311,312,-1
+313,"ttpExists(4792152215,x0000003,x0000021,local,commandandScriptingInterpreter,execution)","LEAF",1
+311,313,-1
+267,311,-1
+314,"RULE 3 (Command and Scripting Interpreter - T1059)","AND",0
+314,269,-1
+315,"networkServiceInfo(4792152215,x0000022,_,3000,user)","LEAF",1
+314,315,-1
+316,"ttpExists(4792152215,x0000003,x0000022,local,commandandScriptingInterpreter,execution)","LEAF",1
+314,316,-1
+267,314,-1
+266,267,-1
+317,"hasAccount(4792152215,admin,passwd,admin)","LEAF",1
+266,317,-1
+318,"ttpExists(4792152215,x0000003,x0000017,local,accountManipulation,privilegeEscalation)","LEAF",1
+266,318,-1
+265,266,-1
+319,"RULE 4 (Account Manipulation with XSS - T1098)","AND",0
+319,267,-1
+319,317,-1
+320,"ttpExists(4792152215,x0000003,x0000018,local,accountManipulation,privilegeEscalation)","LEAF",1
+319,320,-1
+265,319,-1
+321,"RULE 4 (Account Manipulation with XSS - T1098)","AND",0
+321,267,-1
+321,317,-1
+322,"ttpExists(4792152215,x0000003,x0000019,local,accountManipulation,privilegeEscalation)","LEAF",1
+321,322,-1
+265,321,-1
+323,"RULE 4 (Account Manipulation with XSS - T1098)","AND",0
+323,267,-1
+323,317,-1
+324,"ttpExists(4792152215,x0000003,x0000020,local,accountManipulation,privilegeEscalation)","LEAF",1
+323,324,-1
+265,323,-1
+325,"RULE 4 (Account Manipulation with XSS - T1098)","AND",0
+325,267,-1
+325,317,-1
+326,"ttpExists(4792152215,x0000003,x0000021,local,accountManipulation,privilegeEscalation)","LEAF",1
+325,326,-1
+265,325,-1
+327,"RULE 4 (Account Manipulation with XSS - T1098)","AND",0
+327,267,-1
+327,317,-1
+328,"ttpExists(4792152215,x0000003,x0000022,local,accountManipulation,privilegeEscalation)","LEAF",1
+327,328,-1
+265,327,-1
+329,"RULE 4 (Account Manipulation with XSS - T1098)","AND",0
+329,267,-1
+329,317,-1
+330,"ttpExists(4792152215,x0000023,x0000017,local,accountManipulation,privilegeEscalation)","LEAF",1
+329,330,-1
+265,329,-1
+331,"RULE 4 (Account Manipulation with XSS - T1098)","AND",0
+331,267,-1
+331,317,-1
+332,"ttpExists(4792152215,x0000023,x0000019,local,accountManipulation,privilegeEscalation)","LEAF",1
+331,332,-1
+265,331,-1
+333,"RULE 4 (Account Manipulation with XSS - T1098)","AND",0
+333,267,-1
+333,317,-1
+334,"ttpExists(4792152215,x0000023,x0000020,local,accountManipulation,privilegeEscalation)","LEAF",1
+333,334,-1
+265,333,-1

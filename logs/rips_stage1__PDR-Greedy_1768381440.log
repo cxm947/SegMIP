@@ -1,0 +1,4 @@
+2026-01-14 17:04:00 | build_data | cand=35, pos_w=35, max_w=0.10415341076283653, budget=10, min_host=0, min_svc=0
+2026-01-14 17:04:00 | solve-start | cand=35, budget=10, min_host=0, min_service=0, cer=0.5
+2026-01-14 17:04:00 | domain-after-shrink | cand_all=35
+2026-01-14 17:04:00 | solve-end | success=True, cost=10/10, obj=0.30155374954659014, pct=0.0, sol_len=10

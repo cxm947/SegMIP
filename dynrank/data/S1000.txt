@@ -1,0 +1,2087 @@
+1,"attackVectorInjection(citrixServer_10,user,httpd,80)","OR",0
+2,"RULE 0 (Insecure Operations Leading to Attack Vector Injection)","AND",0
+3,"hacl(internet,citrixServer_10,httpd,80)","LEAF",1
+2,3,-1
+4,"inCompetent(victim_10_1,citrixServer_10,user)","LEAF",1
+2,4,-1
+5,"attackerLocated(internet)","LEAF",1
+2,5,-1
+1,2,-1
+6,"attackVectorInjection(citrixServer_11,user,httpd,80)","OR",0
+7,"RULE 0 (Insecure Operations Leading to Attack Vector Injection)","AND",0
+8,"hacl(internet,citrixServer_11,httpd,80)","LEAF",1
+7,8,-1
+9,"inCompetent(victim_11_1,citrixServer_11,user)","LEAF",1
+7,9,-1
+7,5,-1
+6,7,-1
+10,"attackVectorInjection(citrixServer_12,user,httpd,80)","OR",0
+11,"RULE 0 (Insecure Operations Leading to Attack Vector Injection)","AND",0
+12,"hacl(internet,citrixServer_12,httpd,80)","LEAF",1
+11,12,-1
+13,"inCompetent(victim_12_1,citrixServer_12,user)","LEAF",1
+11,13,-1
+11,5,-1
+10,11,-1
+14,"attackVectorInjection(citrixServer_13,user,httpd,80)","OR",0
+15,"RULE 0 (Insecure Operations Leading to Attack Vector Injection)","AND",0
+16,"hacl(internet,citrixServer_13,httpd,80)","LEAF",1
+15,16,-1
+17,"inCompetent(victim_13_1,citrixServer_13,user)","LEAF",1
+15,17,-1
+15,5,-1
+14,15,-1
+18,"attackVectorInjection(citrixServer_14,user,httpd,80)","OR",0
+19,"RULE 0 (Insecure Operations Leading to Attack Vector Injection)","AND",0
+20,"hacl(internet,citrixServer_14,httpd,80)","LEAF",1
+19,20,-1
+21,"inCompetent(victim_14_1,citrixServer_14,user)","LEAF",1
+19,21,-1
+19,5,-1
+18,19,-1
+22,"attackVectorInjection(citrixServer_5,user,httpd,80)","OR",0
+23,"RULE 0 (Insecure Operations Leading to Attack Vector Injection)","AND",0
+24,"hacl(internet,citrixServer_5,httpd,80)","LEAF",1
+23,24,-1
+25,"inCompetent(victim_5_1,citrixServer_5,user)","LEAF",1
+23,25,-1
+23,5,-1
+22,23,-1
+26,"attackVectorInjection(citrixServer_6,user,httpd,80)","OR",0
+27,"RULE 0 (Insecure Operations Leading to Attack Vector Injection)","AND",0
+28,"hacl(internet,citrixServer_6,httpd,80)","LEAF",1
+27,28,-1
+29,"inCompetent(victim_6_1,citrixServer_6,user)","LEAF",1
+27,29,-1
+27,5,-1
+26,27,-1
+30,"attackVectorInjection(citrixServer_7,user,httpd,80)","OR",0
+31,"RULE 0 (Insecure Operations Leading to Attack Vector Injection)","AND",0
+32,"hacl(internet,citrixServer_7,httpd,80)","LEAF",1
+31,32,-1
+33,"inCompetent(victim_7_1,citrixServer_7,user)","LEAF",1
+31,33,-1
+31,5,-1
+30,31,-1
+34,"attackVectorInjection(citrixServer_8,user,httpd,80)","OR",0
+35,"RULE 0 (Insecure Operations Leading to Attack Vector Injection)","AND",0
+36,"hacl(internet,citrixServer_8,httpd,80)","LEAF",1
+35,36,-1
+37,"inCompetent(victim_8_1,citrixServer_8,user)","LEAF",1
+35,37,-1
+35,5,-1
+34,35,-1
+38,"attackVectorInjection(citrixServer_9,user,httpd,80)","OR",0
+39,"RULE 0 (Insecure Operations Leading to Attack Vector Injection)","AND",0
+40,"hacl(internet,citrixServer_9,httpd,80)","LEAF",1
+39,40,-1
+41,"inCompetent(victim_9_1,citrixServer_9,user)","LEAF",1
+39,41,-1
+39,5,-1
+38,39,-1
+42,"attackVectorInjection(commServer_10,user,httpd,80)","OR",0
+43,"RULE 0 (Insecure Operations Leading to Attack Vector Injection)","AND",0
+44,"hacl(internet,commServer_10,httpd,80)","LEAF",1
+43,44,-1
+45,"inCompetent(victim_10_2,commServer_10,user)","LEAF",1
+43,45,-1
+43,5,-1
+42,43,-1
+46,"attackVectorInjection(commServer_11,user,httpd,80)","OR",0
+47,"RULE 0 (Insecure Operations Leading to Attack Vector Injection)","AND",0
+48,"hacl(internet,commServer_11,httpd,80)","LEAF",1
+47,48,-1
+49,"inCompetent(victim_11_2,commServer_11,user)","LEAF",1
+47,49,-1
+47,5,-1
+46,47,-1
+50,"attackVectorInjection(commServer_12,user,httpd,80)","OR",0
+51,"RULE 0 (Insecure Operations Leading to Attack Vector Injection)","AND",0
+52,"hacl(internet,commServer_12,httpd,80)","LEAF",1
+51,52,-1
+53,"inCompetent(victim_12_2,commServer_12,user)","LEAF",1
+51,53,-1
+51,5,-1
+50,51,-1
+54,"attackVectorInjection(commServer_13,user,httpd,80)","OR",0
+55,"RULE 0 (Insecure Operations Leading to Attack Vector Injection)","AND",0
+56,"hacl(internet,commServer_13,httpd,80)","LEAF",1
+55,56,-1
+57,"inCompetent(victim_13_2,commServer_13,user)","LEAF",1
+55,57,-1
+55,5,-1
+54,55,-1
+58,"attackVectorInjection(commServer_14,user,httpd,80)","OR",0
+59,"RULE 0 (Insecure Operations Leading to Attack Vector Injection)","AND",0
+60,"hacl(internet,commServer_14,httpd,80)","LEAF",1
+59,60,-1
+61,"inCompetent(victim_14_2,commServer_14,user)","LEAF",1
+59,61,-1
+59,5,-1
+58,59,-1
+62,"attackVectorInjection(commServer_5,user,httpd,80)","OR",0
+63,"RULE 0 (Insecure Operations Leading to Attack Vector Injection)","AND",0
+64,"hacl(internet,commServer_5,httpd,80)","LEAF",1
+63,64,-1
+65,"inCompetent(victim_5_2,commServer_5,user)","LEAF",1
+63,65,-1
+63,5,-1
+62,63,-1
+66,"attackVectorInjection(commServer_6,user,httpd,80)","OR",0
+67,"RULE 0 (Insecure Operations Leading to Attack Vector Injection)","AND",0
+68,"hacl(internet,commServer_6,httpd,80)","LEAF",1
+67,68,-1
+69,"inCompetent(victim_6_2,commServer_6,user)","LEAF",1
+67,69,-1
+67,5,-1
+66,67,-1
+70,"attackVectorInjection(commServer_7,user,httpd,80)","OR",0
+71,"RULE 0 (Insecure Operations Leading to Attack Vector Injection)","AND",0
+72,"hacl(internet,commServer_7,httpd,80)","LEAF",1
+71,72,-1
+73,"inCompetent(victim_7_2,commServer_7,user)","LEAF",1
+71,73,-1
+71,5,-1
+70,71,-1
+74,"attackVectorInjection(commServer_8,user,httpd,80)","OR",0
+75,"RULE 0 (Insecure Operations Leading to Attack Vector Injection)","AND",0
+76,"hacl(internet,commServer_8,httpd,80)","LEAF",1
+75,76,-1
+77,"inCompetent(victim_8_2,commServer_8,user)","LEAF",1
+75,77,-1
+75,5,-1
+74,75,-1
+78,"attackVectorInjection(commServer_9,user,httpd,80)","OR",0
+79,"RULE 0 (Insecure Operations Leading to Attack Vector Injection)","AND",0
+80,"hacl(internet,commServer_9,httpd,80)","LEAF",1
+79,80,-1
+81,"inCompetent(victim_9_2,commServer_9,user)","LEAF",1
+79,81,-1
+79,5,-1
+78,79,-1
+82,"attackVectorInjection(fileServer_1,user,smb,445)","OR",0
+83,"RULE 0 (Insecure Operations Leading to Attack Vector Injection)","AND",0
+84,"hacl(internet,fileServer_1,smb,445)","LEAF",1
+83,84,-1
+85,"inCompetent(victim_1_3,fileServer_1,user)","LEAF",1
+83,85,-1
+83,5,-1
+82,83,-1
+86,"attackVectorInjection(fileServer_2,user,smb,445)","OR",0
+87,"RULE 0 (Insecure Operations Leading to Attack Vector Injection)","AND",0
+88,"hacl(internet,fileServer_2,smb,445)","LEAF",1
+87,88,-1
+89,"inCompetent(victim_2_3,fileServer_2,user)","LEAF",1
+87,89,-1
+87,5,-1
+86,87,-1
+90,"attackVectorInjection(fileServer_3,user,smb,445)","OR",0
+91,"RULE 0 (Insecure Operations Leading to Attack Vector Injection)","AND",0
+92,"hacl(internet,fileServer_3,smb,445)","LEAF",1
+91,92,-1
+93,"inCompetent(victim_3_3,fileServer_3,user)","LEAF",1
+91,93,-1
+91,5,-1
+90,91,-1
+94,"attackVectorInjection(fileServer_4,user,smb,445)","OR",0
+95,"RULE 0 (Insecure Operations Leading to Attack Vector Injection)","AND",0
+96,"hacl(internet,fileServer_4,smb,445)","LEAF",1
+95,96,-1
+97,"inCompetent(victim_4_3,fileServer_4,user)","LEAF",1
+95,97,-1
+95,5,-1
+94,95,-1
+98,"attackVectorInjection(subnet_1_1,user,httpd,80)","OR",0
+99,"RULE 0 (Insecure Operations Leading to Attack Vector Injection)","AND",0
+100,"hacl(internet,subnet_1_1,httpd,80)","LEAF",1
+99,100,-1
+101,"inCompetent(victim_1_1,subnet_1_1,user)","LEAF",1
+99,101,-1
+99,5,-1
+98,99,-1
+102,"attackVectorInjection(subnet_1_2,admin,httpd,80)","OR",0
+103,"RULE 0 (Insecure Operations Leading to Attack Vector Injection)","AND",0
+104,"hacl(internet,subnet_1_2,httpd,80)","LEAF",1
+103,104,-1
+105,"inCompetent(victim_1_2,subnet_1_2,admin)","LEAF",1
+103,105,-1
+103,5,-1
+102,103,-1
+106,"attackVectorInjection(subnet_2_1,user,httpd,80)","OR",0
+107,"RULE 0 (Insecure Operations Leading to Attack Vector Injection)","AND",0
+108,"hacl(internet,subnet_2_1,httpd,80)","LEAF",1
+107,108,-1
+109,"inCompetent(victim_2_1,subnet_2_1,user)","LEAF",1
+107,109,-1
+107,5,-1
+106,107,-1
+110,"attackVectorInjection(subnet_2_2,admin,httpd,80)","OR",0
+111,"RULE 0 (Insecure Operations Leading to Attack Vector Injection)","AND",0
+112,"hacl(internet,subnet_2_2,httpd,80)","LEAF",1
+111,112,-1
+113,"inCompetent(victim_2_2,subnet_2_2,admin)","LEAF",1
+111,113,-1
+111,5,-1
+110,111,-1
+114,"attackVectorInjection(subnet_3_1,user,httpd,80)","OR",0
+115,"RULE 0 (Insecure Operations Leading to Attack Vector Injection)","AND",0
+116,"hacl(internet,subnet_3_1,httpd,80)","LEAF",1
+115,116,-1
+117,"inCompetent(victim_3_1,subnet_3_1,user)","LEAF",1
+115,117,-1
+115,5,-1
+114,115,-1
+118,"attackVectorInjection(subnet_3_2,admin,httpd,80)","OR",0
+119,"RULE 0 (Insecure Operations Leading to Attack Vector Injection)","AND",0
+120,"hacl(internet,subnet_3_2,httpd,80)","LEAF",1
+119,120,-1
+121,"inCompetent(victim_3_2,subnet_3_2,admin)","LEAF",1
+119,121,-1
+119,5,-1
+118,119,-1
+122,"attackVectorInjection(subnet_4_1,user,httpd,80)","OR",0
+123,"RULE 0 (Insecure Operations Leading to Attack Vector Injection)","AND",0
+124,"hacl(internet,subnet_4_1,httpd,80)","LEAF",1
+123,124,-1
+125,"inCompetent(victim_4_1,subnet_4_1,user)","LEAF",1
+123,125,-1
+123,5,-1
+122,123,-1
+126,"attackVectorInjection(subnet_4_2,admin,httpd,80)","OR",0
+127,"RULE 0 (Insecure Operations Leading to Attack Vector Injection)","AND",0
+128,"hacl(internet,subnet_4_2,httpd,80)","LEAF",1
+127,128,-1
+129,"inCompetent(victim_4_2,subnet_4_2,admin)","LEAF",1
+127,129,-1
+127,5,-1
+126,127,-1
+130,"attackVectorInjection(webServer_1,root,httpd,80)","OR",0
+131,"RULE 0 (Insecure Operations Leading to Attack Vector Injection)","AND",0
+132,"hacl(internet,webServer_1,httpd,80)","LEAF",1
+131,132,-1
+133,"inCompetent(victim_1_0,webServer_1,root)","LEAF",1
+131,133,-1
+131,5,-1
+130,131,-1
+134,"attackVectorInjection(webServer_2,root,httpd,80)","OR",0
+135,"RULE 0 (Insecure Operations Leading to Attack Vector Injection)","AND",0
+136,"hacl(internet,webServer_2,httpd,80)","LEAF",1
+135,136,-1
+137,"inCompetent(victim_2_0,webServer_2,root)","LEAF",1
+135,137,-1
+135,5,-1
+134,135,-1
+138,"attackVectorInjection(webServer_3,root,httpd,80)","OR",0
+139,"RULE 0 (Insecure Operations Leading to Attack Vector Injection)","AND",0
+140,"hacl(internet,webServer_3,httpd,80)","LEAF",1
+139,140,-1
+141,"inCompetent(victim_3_0,webServer_3,root)","LEAF",1
+139,141,-1
+139,5,-1
+138,139,-1
+142,"attackVectorInjection(webServer_4,root,httpd,80)","OR",0
+143,"RULE 0 (Insecure Operations Leading to Attack Vector Injection)","AND",0
+144,"hacl(internet,webServer_4,httpd,80)","LEAF",1
+143,144,-1
+145,"inCompetent(victim_4_0,webServer_4,root)","LEAF",1
+143,145,-1
+143,5,-1
+142,143,-1
+146,"execCode(citrixServer_10,admin)","OR",0
+147,"RULE 22 (Exploitation for Client Execution intranet - T1203)","AND",0
+148,"hacl(vpnServer_10,citrixServer_10,httpd,80)","LEAF",1
+147,148,-1
+149,"ttpExists(citrixServer_10,'CVE-2010-0490',ie,remoteClient,clientVulnerability,execution)","LEAF",1
+147,149,-1
+150,"networkServiceInfo(citrixServer_10,ie,httpd,80,admin)","LEAF",1
+147,150,-1
+151,"execCode(vpnServer_10,admin)","OR",0
+152,"RULE 3 (Brute Force Password Spraying - T1110.003)","AND",0
+153,"weakAccount(vpnServer_10,user2,xige123,admin)","LEAF",1
+152,153,-1
+154,"hacl(internet,vpnServer_10,ssl,443)","LEAF",1
+152,154,-1
+152,5,-1
+151,152,-1
+155,"RULE 33 (Exploitation of Remote Services - T1210)","AND",0
+156,"execCode(webServer_10,root)","OR",0
+157,"RULE 20 (Exploitation for Privilege Escalation - T1068)","AND",0
+158,"isDocker(webServer_10,docker_10)","LEAF",1
+157,158,-1
+159,"ttpExists(webServer_10,docker,local,escapetoHost,privilegeEscalation)","LEAF",1
+157,159,-1
+160,"execCode(docker_10,root)","OR",0
+161,"RULE 19 (Hijack Execution Flow Path Interception - T1574.007)","AND",0
+162,"execCode(docker_10,user)","OR",0
+163,"RULE 4 (Exploit Public-Facing Application - T1190)","AND",0
+164,"netAccess(docker_10,http,1080)","OR",0
+165,"RULE 1 (Direct Network Access)","AND",0
+166,"hacl(internet,docker_10,http,1080)","LEAF",1
+165,166,-1
+165,5,-1
+164,165,-1
+163,164,-1
+167,"networkServiceInfo(docker_10,httpd,http,1080,user)","LEAF",1
+163,167,-1
+168,"ttpExists(docker_10,'CVE-2021-3129',httpd,remoteExploit,publicApplicationExploit,initialAccess)","LEAF",1
+163,168,-1
+162,163,-1
+161,162,-1
+169,"pathExists(docker_10,'/usr/local/bin',write,root)","LEAF",1
+161,169,-1
+170,"ttpExists(docker_10,docker,local,pathHijack,privilegeEscalation)","LEAF",1
+161,170,-1
+160,161,-1
+157,160,-1
+156,157,-1
+155,156,-1
+171,"hacl(webServer_10,vpnServer_10,tcp,80)","LEAF",1
+155,171,-1
+172,"networkServiceInfo(vpnServer_10,apache,tcp,80,admin)","LEAF",1
+155,172,-1
+173,"ttpExists(vpnServer_10,'CVE-2013-2092',apache,remoteExploit,remoteServicesExploitation,lateralMovement)","LEAF",1
+155,173,-1
+151,155,-1
+174,"RULE 7 (Brute Force Password Spraying - T1110.003)","AND",0
+174,171,-1
+174,153,-1
+174,156,-1
+151,174,-1
+147,151,-1
+146,147,-1
+175,"RULE 8 (Exploitation for Client Execution internet - T1203)","AND",0
+175,1,-1
+175,150,-1
+175,149,-1
+146,175,-1
+176,"execCode(citrixServer_11,admin)","OR",0
+177,"RULE 22 (Exploitation for Client Execution intranet - T1203)","AND",0
+178,"hacl(vpnServer_11,citrixServer_11,httpd,80)","LEAF",1
+177,178,-1
+179,"ttpExists(citrixServer_11,'CVE-2010-0490',ie,remoteClient,clientVulnerability,execution)","LEAF",1
+177,179,-1
+180,"networkServiceInfo(citrixServer_11,ie,httpd,80,admin)","LEAF",1
+177,180,-1
+181,"execCode(vpnServer_11,admin)","OR",0
+182,"RULE 3 (Brute Force Password Spraying - T1110.003)","AND",0
+183,"weakAccount(vpnServer_11,user2,xige123,admin)","LEAF",1
+182,183,-1
+184,"hacl(internet,vpnServer_11,ssl,443)","LEAF",1
+182,184,-1
+182,5,-1
+181,182,-1
+185,"RULE 33 (Exploitation of Remote Services - T1210)","AND",0
+186,"execCode(webServer_11,root)","OR",0
+187,"RULE 20 (Exploitation for Privilege Escalation - T1068)","AND",0
+188,"isDocker(webServer_11,docker_11)","LEAF",1
+187,188,-1
+189,"ttpExists(webServer_11,docker,local,escapetoHost,privilegeEscalation)","LEAF",1
+187,189,-1
+190,"execCode(docker_11,root)","OR",0
+191,"RULE 19 (Hijack Execution Flow Path Interception - T1574.007)","AND",0
+192,"execCode(docker_11,user)","OR",0
+193,"RULE 4 (Exploit Public-Facing Application - T1190)","AND",0
+194,"netAccess(docker_11,http,1080)","OR",0
+195,"RULE 1 (Direct Network Access)","AND",0
+196,"hacl(internet,docker_11,http,1080)","LEAF",1
+195,196,-1
+195,5,-1
+194,195,-1
+193,194,-1
+197,"networkServiceInfo(docker_11,httpd,http,1080,user)","LEAF",1
+193,197,-1
+198,"ttpExists(docker_11,'CVE-2021-3129',httpd,remoteExploit,publicApplicationExploit,initialAccess)","LEAF",1
+193,198,-1
+192,193,-1
+191,192,-1
+199,"pathExists(docker_11,'/usr/local/bin',write,root)","LEAF",1
+191,199,-1
+200,"ttpExists(docker_11,docker,local,pathHijack,privilegeEscalation)","LEAF",1
+191,200,-1
+190,191,-1
+187,190,-1
+186,187,-1
+185,186,-1
+201,"hacl(webServer_11,vpnServer_11,tcp,80)","LEAF",1
+185,201,-1
+202,"networkServiceInfo(vpnServer_11,apache,tcp,80,admin)","LEAF",1
+185,202,-1
+203,"ttpExists(vpnServer_11,'CVE-2013-2092',apache,remoteExploit,remoteServicesExploitation,lateralMovement)","LEAF",1
+185,203,-1
+181,185,-1
+204,"RULE 7 (Brute Force Password Spraying - T1110.003)","AND",0
+204,201,-1
+204,183,-1
+204,186,-1
+181,204,-1
+177,181,-1
+176,177,-1
+205,"RULE 8 (Exploitation for Client Execution internet - T1203)","AND",0
+205,6,-1
+205,180,-1
+205,179,-1
+176,205,-1
+206,"execCode(citrixServer_12,admin)","OR",0
+207,"RULE 22 (Exploitation for Client Execution intranet - T1203)","AND",0
+208,"hacl(vpnServer_12,citrixServer_12,httpd,80)","LEAF",1
+207,208,-1
+209,"ttpExists(citrixServer_12,'CVE-2010-0490',ie,remoteClient,clientVulnerability,execution)","LEAF",1
+207,209,-1
+210,"networkServiceInfo(citrixServer_12,ie,httpd,80,admin)","LEAF",1
+207,210,-1
+211,"execCode(vpnServer_12,admin)","OR",0
+212,"RULE 3 (Brute Force Password Spraying - T1110.003)","AND",0
+213,"weakAccount(vpnServer_12,user2,xige123,admin)","LEAF",1
+212,213,-1
+214,"hacl(internet,vpnServer_12,ssl,443)","LEAF",1
+212,214,-1
+212,5,-1
+211,212,-1
+215,"RULE 33 (Exploitation of Remote Services - T1210)","AND",0
+216,"execCode(webServer_12,root)","OR",0
+217,"RULE 20 (Exploitation for Privilege Escalation - T1068)","AND",0
+218,"isDocker(webServer_12,docker_12)","LEAF",1
+217,218,-1
+219,"ttpExists(webServer_12,docker,local,escapetoHost,privilegeEscalation)","LEAF",1
+217,219,-1
+220,"execCode(docker_12,root)","OR",0
+221,"RULE 19 (Hijack Execution Flow Path Interception - T1574.007)","AND",0
+222,"execCode(docker_12,user)","OR",0
+223,"RULE 4 (Exploit Public-Facing Application - T1190)","AND",0
+224,"netAccess(docker_12,http,1080)","OR",0
+225,"RULE 1 (Direct Network Access)","AND",0
+226,"hacl(internet,docker_12,http,1080)","LEAF",1
+225,226,-1
+225,5,-1
+224,225,-1
+223,224,-1
+227,"networkServiceInfo(docker_12,httpd,http,1080,user)","LEAF",1
+223,227,-1
+228,"ttpExists(docker_12,'CVE-2021-3129',httpd,remoteExploit,publicApplicationExploit,initialAccess)","LEAF",1
+223,228,-1
+222,223,-1
+221,222,-1
+229,"pathExists(docker_12,'/usr/local/bin',write,root)","LEAF",1
+221,229,-1
+230,"ttpExists(docker_12,docker,local,pathHijack,privilegeEscalation)","LEAF",1
+221,230,-1
+220,221,-1
+217,220,-1
+216,217,-1
+215,216,-1
+231,"hacl(webServer_12,vpnServer_12,tcp,80)","LEAF",1
+215,231,-1
+232,"networkServiceInfo(vpnServer_12,apache,tcp,80,admin)","LEAF",1
+215,232,-1
+233,"ttpExists(vpnServer_12,'CVE-2013-2092',apache,remoteExploit,remoteServicesExploitation,lateralMovement)","LEAF",1
+215,233,-1
+211,215,-1
+234,"RULE 7 (Brute Force Password Spraying - T1110.003)","AND",0
+234,231,-1
+234,213,-1
+234,216,-1
+211,234,-1
+207,211,-1
+206,207,-1
+235,"RULE 8 (Exploitation for Client Execution internet - T1203)","AND",0
+235,10,-1
+235,210,-1
+235,209,-1
+206,235,-1
+236,"execCode(citrixServer_13,admin)","OR",0
+237,"RULE 22 (Exploitation for Client Execution intranet - T1203)","AND",0
+238,"hacl(vpnServer_13,citrixServer_13,httpd,80)","LEAF",1
+237,238,-1
+239,"ttpExists(citrixServer_13,'CVE-2010-0490',ie,remoteClient,clientVulnerability,execution)","LEAF",1
+237,239,-1
+240,"networkServiceInfo(citrixServer_13,ie,httpd,80,admin)","LEAF",1
+237,240,-1
+241,"execCode(vpnServer_13,admin)","OR",0
+242,"RULE 3 (Brute Force Password Spraying - T1110.003)","AND",0
+243,"weakAccount(vpnServer_13,user2,xige123,admin)","LEAF",1
+242,243,-1
+244,"hacl(internet,vpnServer_13,ssl,443)","LEAF",1
+242,244,-1
+242,5,-1
+241,242,-1
+245,"RULE 33 (Exploitation of Remote Services - T1210)","AND",0
+246,"execCode(webServer_13,root)","OR",0
+247,"RULE 20 (Exploitation for Privilege Escalation - T1068)","AND",0
+248,"isDocker(webServer_13,docker_13)","LEAF",1
+247,248,-1
+249,"ttpExists(webServer_13,docker,local,escapetoHost,privilegeEscalation)","LEAF",1
+247,249,-1
+250,"execCode(docker_13,root)","OR",0
+251,"RULE 19 (Hijack Execution Flow Path Interception - T1574.007)","AND",0
+252,"execCode(docker_13,user)","OR",0
+253,"RULE 4 (Exploit Public-Facing Application - T1190)","AND",0
+254,"netAccess(docker_13,http,1080)","OR",0
+255,"RULE 1 (Direct Network Access)","AND",0
+256,"hacl(internet,docker_13,http,1080)","LEAF",1
+255,256,-1
+255,5,-1
+254,255,-1
+253,254,-1
+257,"networkServiceInfo(docker_13,httpd,http,1080,user)","LEAF",1
+253,257,-1
+258,"ttpExists(docker_13,'CVE-2021-3129',httpd,remoteExploit,publicApplicationExploit,initialAccess)","LEAF",1
+253,258,-1
+252,253,-1
+251,252,-1
+259,"pathExists(docker_13,'/usr/local/bin',write,root)","LEAF",1
+251,259,-1
+260,"ttpExists(docker_13,docker,local,pathHijack,privilegeEscalation)","LEAF",1
+251,260,-1
+250,251,-1
+247,250,-1
+246,247,-1
+245,246,-1
+261,"hacl(webServer_13,vpnServer_13,tcp,80)","LEAF",1
+245,261,-1
+262,"networkServiceInfo(vpnServer_13,apache,tcp,80,admin)","LEAF",1
+245,262,-1
+263,"ttpExists(vpnServer_13,'CVE-2013-2092',apache,remoteExploit,remoteServicesExploitation,lateralMovement)","LEAF",1
+245,263,-1
+241,245,-1
+264,"RULE 7 (Brute Force Password Spraying - T1110.003)","AND",0
+264,261,-1
+264,243,-1
+264,246,-1
+241,264,-1
+237,241,-1
+236,237,-1
+265,"RULE 8 (Exploitation for Client Execution internet - T1203)","AND",0
+265,14,-1
+265,240,-1
+265,239,-1
+236,265,-1
+266,"execCode(citrixServer_14,admin)","OR",0
+267,"RULE 22 (Exploitation for Client Execution intranet - T1203)","AND",0
+268,"hacl(vpnServer_14,citrixServer_14,httpd,80)","LEAF",1
+267,268,-1
+269,"ttpExists(citrixServer_14,'CVE-2010-0490',ie,remoteClient,clientVulnerability,execution)","LEAF",1
+267,269,-1
+270,"networkServiceInfo(citrixServer_14,ie,httpd,80,admin)","LEAF",1
+267,270,-1
+271,"execCode(vpnServer_14,admin)","OR",0
+272,"RULE 3 (Brute Force Password Spraying - T1110.003)","AND",0
+273,"weakAccount(vpnServer_14,user2,xige123,admin)","LEAF",1
+272,273,-1
+274,"hacl(internet,vpnServer_14,ssl,443)","LEAF",1
+272,274,-1
+272,5,-1
+271,272,-1
+275,"RULE 33 (Exploitation of Remote Services - T1210)","AND",0
+276,"execCode(webServer_14,root)","OR",0
+277,"RULE 20 (Exploitation for Privilege Escalation - T1068)","AND",0
+278,"isDocker(webServer_14,docker_14)","LEAF",1
+277,278,-1
+279,"ttpExists(webServer_14,docker,local,escapetoHost,privilegeEscalation)","LEAF",1
+277,279,-1
+280,"execCode(docker_14,root)","OR",0
+281,"RULE 19 (Hijack Execution Flow Path Interception - T1574.007)","AND",0
+282,"execCode(docker_14,user)","OR",0
+283,"RULE 4 (Exploit Public-Facing Application - T1190)","AND",0
+284,"netAccess(docker_14,http,1080)","OR",0
+285,"RULE 1 (Direct Network Access)","AND",0
+286,"hacl(internet,docker_14,http,1080)","LEAF",1
+285,286,-1
+285,5,-1
+284,285,-1
+283,284,-1
+287,"networkServiceInfo(docker_14,httpd,http,1080,user)","LEAF",1
+283,287,-1
+288,"ttpExists(docker_14,'CVE-2021-3129',httpd,remoteExploit,publicApplicationExploit,initialAccess)","LEAF",1
+283,288,-1
+282,283,-1
+281,282,-1
+289,"pathExists(docker_14,'/usr/local/bin',write,root)","LEAF",1
+281,289,-1
+290,"ttpExists(docker_14,docker,local,pathHijack,privilegeEscalation)","LEAF",1
+281,290,-1
+280,281,-1
+277,280,-1
+276,277,-1
+275,276,-1
+291,"hacl(webServer_14,vpnServer_14,tcp,80)","LEAF",1
+275,291,-1
+292,"networkServiceInfo(vpnServer_14,apache,tcp,80,admin)","LEAF",1
+275,292,-1
+293,"ttpExists(vpnServer_14,'CVE-2013-2092',apache,remoteExploit,remoteServicesExploitation,lateralMovement)","LEAF",1
+275,293,-1
+271,275,-1
+294,"RULE 7 (Brute Force Password Spraying - T1110.003)","AND",0
+294,291,-1
+294,273,-1
+294,276,-1
+271,294,-1
+267,271,-1
+266,267,-1
+295,"RULE 8 (Exploitation for Client Execution internet - T1203)","AND",0
+295,18,-1
+295,270,-1
+295,269,-1
+266,295,-1
+296,"execCode(citrixServer_5,admin)","OR",0
+297,"RULE 22 (Exploitation for Client Execution intranet - T1203)","AND",0
+298,"hacl(vpnServer_5,citrixServer_5,httpd,80)","LEAF",1
+297,298,-1
+299,"ttpExists(citrixServer_5,'CVE-2010-0490',ie,remoteClient,clientVulnerability,execution)","LEAF",1
+297,299,-1
+300,"networkServiceInfo(citrixServer_5,ie,httpd,80,admin)","LEAF",1
+297,300,-1
+301,"execCode(vpnServer_5,admin)","OR",0
+302,"RULE 3 (Brute Force Password Spraying - T1110.003)","AND",0
+303,"weakAccount(vpnServer_5,user2,xige123,admin)","LEAF",1
+302,303,-1
+304,"hacl(internet,vpnServer_5,ssl,443)","LEAF",1
+302,304,-1
+302,5,-1
+301,302,-1
+305,"RULE 33 (Exploitation of Remote Services - T1210)","AND",0
+306,"execCode(webServer_5,root)","OR",0
+307,"RULE 20 (Exploitation for Privilege Escalation - T1068)","AND",0
+308,"isDocker(webServer_5,docker_5)","LEAF",1
+307,308,-1
+309,"ttpExists(webServer_5,docker,local,escapetoHost,privilegeEscalation)","LEAF",1
+307,309,-1
+310,"execCode(docker_5,root)","OR",0
+311,"RULE 19 (Hijack Execution Flow Path Interception - T1574.007)","AND",0
+312,"execCode(docker_5,user)","OR",0
+313,"RULE 4 (Exploit Public-Facing Application - T1190)","AND",0
+314,"netAccess(docker_5,http,1080)","OR",0
+315,"RULE 1 (Direct Network Access)","AND",0
+316,"hacl(internet,docker_5,http,1080)","LEAF",1
+315,316,-1
+315,5,-1
+314,315,-1
+313,314,-1
+317,"networkServiceInfo(docker_5,httpd,http,1080,user)","LEAF",1
+313,317,-1
+318,"ttpExists(docker_5,'CVE-2021-3129',httpd,remoteExploit,publicApplicationExploit,initialAccess)","LEAF",1
+313,318,-1
+312,313,-1
+311,312,-1
+319,"pathExists(docker_5,'/usr/local/bin',write,root)","LEAF",1
+311,319,-1
+320,"ttpExists(docker_5,docker,local,pathHijack,privilegeEscalation)","LEAF",1
+311,320,-1
+310,311,-1
+307,310,-1
+306,307,-1
+305,306,-1
+321,"hacl(webServer_5,vpnServer_5,tcp,80)","LEAF",1
+305,321,-1
+322,"networkServiceInfo(vpnServer_5,apache,tcp,80,admin)","LEAF",1
+305,322,-1
+323,"ttpExists(vpnServer_5,'CVE-2013-2092',apache,remoteExploit,remoteServicesExploitation,lateralMovement)","LEAF",1
+305,323,-1
+301,305,-1
+324,"RULE 7 (Brute Force Password Spraying - T1110.003)","AND",0
+324,321,-1
+324,303,-1
+324,306,-1
+301,324,-1
+297,301,-1
+296,297,-1
+325,"RULE 8 (Exploitation for Client Execution internet - T1203)","AND",0
+325,22,-1
+325,300,-1
+325,299,-1
+296,325,-1
+326,"execCode(citrixServer_6,admin)","OR",0
+327,"RULE 22 (Exploitation for Client Execution intranet - T1203)","AND",0
+328,"hacl(vpnServer_6,citrixServer_6,httpd,80)","LEAF",1
+327,328,-1
+329,"ttpExists(citrixServer_6,'CVE-2010-0490',ie,remoteClient,clientVulnerability,execution)","LEAF",1
+327,329,-1
+330,"networkServiceInfo(citrixServer_6,ie,httpd,80,admin)","LEAF",1
+327,330,-1
+331,"execCode(vpnServer_6,admin)","OR",0
+332,"RULE 3 (Brute Force Password Spraying - T1110.003)","AND",0
+333,"weakAccount(vpnServer_6,user2,xige123,admin)","LEAF",1
+332,333,-1
+334,"hacl(internet,vpnServer_6,ssl,443)","LEAF",1
+332,334,-1
+332,5,-1
+331,332,-1
+335,"RULE 33 (Exploitation of Remote Services - T1210)","AND",0
+336,"execCode(webServer_6,root)","OR",0
+337,"RULE 20 (Exploitation for Privilege Escalation - T1068)","AND",0
+338,"isDocker(webServer_6,docker_6)","LEAF",1
+337,338,-1
+339,"ttpExists(webServer_6,docker,local,escapetoHost,privilegeEscalation)","LEAF",1
+337,339,-1
+340,"execCode(docker_6,root)","OR",0
+341,"RULE 19 (Hijack Execution Flow Path Interception - T1574.007)","AND",0
+342,"execCode(docker_6,user)","OR",0
+343,"RULE 4 (Exploit Public-Facing Application - T1190)","AND",0
+344,"netAccess(docker_6,http,1080)","OR",0
+345,"RULE 1 (Direct Network Access)","AND",0
+346,"hacl(internet,docker_6,http,1080)","LEAF",1
+345,346,-1
+345,5,-1
+344,345,-1
+343,344,-1
+347,"networkServiceInfo(docker_6,httpd,http,1080,user)","LEAF",1
+343,347,-1
+348,"ttpExists(docker_6,'CVE-2021-3129',httpd,remoteExploit,publicApplicationExploit,initialAccess)","LEAF",1
+343,348,-1
+342,343,-1
+341,342,-1
+349,"pathExists(docker_6,'/usr/local/bin',write,root)","LEAF",1
+341,349,-1
+350,"ttpExists(docker_6,docker,local,pathHijack,privilegeEscalation)","LEAF",1
+341,350,-1
+340,341,-1
+337,340,-1
+336,337,-1
+335,336,-1
+351,"hacl(webServer_6,vpnServer_6,tcp,80)","LEAF",1
+335,351,-1
+352,"networkServiceInfo(vpnServer_6,apache,tcp,80,admin)","LEAF",1
+335,352,-1
+353,"ttpExists(vpnServer_6,'CVE-2013-2092',apache,remoteExploit,remoteServicesExploitation,lateralMovement)","LEAF",1
+335,353,-1
+331,335,-1
+354,"RULE 7 (Brute Force Password Spraying - T1110.003)","AND",0
+354,351,-1
+354,333,-1
+354,336,-1
+331,354,-1
+327,331,-1
+326,327,-1
+355,"RULE 8 (Exploitation for Client Execution internet - T1203)","AND",0
+355,26,-1
+355,330,-1
+355,329,-1
+326,355,-1
+356,"execCode(citrixServer_7,admin)","OR",0
+357,"RULE 22 (Exploitation for Client Execution intranet - T1203)","AND",0
+358,"hacl(vpnServer_7,citrixServer_7,httpd,80)","LEAF",1
+357,358,-1
+359,"ttpExists(citrixServer_7,'CVE-2010-0490',ie,remoteClient,clientVulnerability,execution)","LEAF",1
+357,359,-1
+360,"networkServiceInfo(citrixServer_7,ie,httpd,80,admin)","LEAF",1
+357,360,-1
+361,"execCode(vpnServer_7,admin)","OR",0
+362,"RULE 3 (Brute Force Password Spraying - T1110.003)","AND",0
+363,"weakAccount(vpnServer_7,user2,xige123,admin)","LEAF",1
+362,363,-1
+364,"hacl(internet,vpnServer_7,ssl,443)","LEAF",1
+362,364,-1
+362,5,-1
+361,362,-1
+365,"RULE 33 (Exploitation of Remote Services - T1210)","AND",0
+366,"execCode(webServer_7,root)","OR",0
+367,"RULE 20 (Exploitation for Privilege Escalation - T1068)","AND",0
+368,"isDocker(webServer_7,docker_7)","LEAF",1
+367,368,-1
+369,"ttpExists(webServer_7,docker,local,escapetoHost,privilegeEscalation)","LEAF",1
+367,369,-1
+370,"execCode(docker_7,root)","OR",0
+371,"RULE 19 (Hijack Execution Flow Path Interception - T1574.007)","AND",0
+372,"execCode(docker_7,user)","OR",0
+373,"RULE 4 (Exploit Public-Facing Application - T1190)","AND",0
+374,"netAccess(docker_7,http,1080)","OR",0
+375,"RULE 1 (Direct Network Access)","AND",0
+376,"hacl(internet,docker_7,http,1080)","LEAF",1
+375,376,-1
+375,5,-1
+374,375,-1
+373,374,-1
+377,"networkServiceInfo(docker_7,httpd,http,1080,user)","LEAF",1
+373,377,-1
+378,"ttpExists(docker_7,'CVE-2021-3129',httpd,remoteExploit,publicApplicationExploit,initialAccess)","LEAF",1
+373,378,-1
+372,373,-1
+371,372,-1
+379,"pathExists(docker_7,'/usr/local/bin',write,root)","LEAF",1
+371,379,-1
+380,"ttpExists(docker_7,docker,local,pathHijack,privilegeEscalation)","LEAF",1
+371,380,-1
+370,371,-1
+367,370,-1
+366,367,-1
+365,366,-1
+381,"hacl(webServer_7,vpnServer_7,tcp,80)","LEAF",1
+365,381,-1
+382,"networkServiceInfo(vpnServer_7,apache,tcp,80,admin)","LEAF",1
+365,382,-1
+383,"ttpExists(vpnServer_7,'CVE-2013-2092',apache,remoteExploit,remoteServicesExploitation,lateralMovement)","LEAF",1
+365,383,-1
+361,365,-1
+384,"RULE 7 (Brute Force Password Spraying - T1110.003)","AND",0
+384,381,-1
+384,363,-1
+384,366,-1
+361,384,-1
+357,361,-1
+356,357,-1
+385,"RULE 8 (Exploitation for Client Execution internet - T1203)","AND",0
+385,30,-1
+385,360,-1
+385,359,-1
+356,385,-1
+386,"execCode(citrixServer_8,admin)","OR",0
+387,"RULE 22 (Exploitation for Client Execution intranet - T1203)","AND",0
+388,"hacl(vpnServer_8,citrixServer_8,httpd,80)","LEAF",1
+387,388,-1
+389,"ttpExists(citrixServer_8,'CVE-2010-0490',ie,remoteClient,clientVulnerability,execution)","LEAF",1
+387,389,-1
+390,"networkServiceInfo(citrixServer_8,ie,httpd,80,admin)","LEAF",1
+387,390,-1
+391,"execCode(vpnServer_8,admin)","OR",0
+392,"RULE 3 (Brute Force Password Spraying - T1110.003)","AND",0
+393,"weakAccount(vpnServer_8,user2,xige123,admin)","LEAF",1
+392,393,-1
+394,"hacl(internet,vpnServer_8,ssl,443)","LEAF",1
+392,394,-1
+392,5,-1
+391,392,-1
+395,"RULE 33 (Exploitation of Remote Services - T1210)","AND",0
+396,"execCode(webServer_8,root)","OR",0
+397,"RULE 20 (Exploitation for Privilege Escalation - T1068)","AND",0
+398,"isDocker(webServer_8,docker_8)","LEAF",1
+397,398,-1
+399,"ttpExists(webServer_8,docker,local,escapetoHost,privilegeEscalation)","LEAF",1
+397,399,-1
+400,"execCode(docker_8,root)","OR",0
+401,"RULE 19 (Hijack Execution Flow Path Interception - T1574.007)","AND",0
+402,"execCode(docker_8,user)","OR",0
+403,"RULE 4 (Exploit Public-Facing Application - T1190)","AND",0
+404,"netAccess(docker_8,http,1080)","OR",0
+405,"RULE 1 (Direct Network Access)","AND",0
+406,"hacl(internet,docker_8,http,1080)","LEAF",1
+405,406,-1
+405,5,-1
+404,405,-1
+403,404,-1
+407,"networkServiceInfo(docker_8,httpd,http,1080,user)","LEAF",1
+403,407,-1
+408,"ttpExists(docker_8,'CVE-2021-3129',httpd,remoteExploit,publicApplicationExploit,initialAccess)","LEAF",1
+403,408,-1
+402,403,-1
+401,402,-1
+409,"pathExists(docker_8,'/usr/local/bin',write,root)","LEAF",1
+401,409,-1
+410,"ttpExists(docker_8,docker,local,pathHijack,privilegeEscalation)","LEAF",1
+401,410,-1
+400,401,-1
+397,400,-1
+396,397,-1
+395,396,-1
+411,"hacl(webServer_8,vpnServer_8,tcp,80)","LEAF",1
+395,411,-1
+412,"networkServiceInfo(vpnServer_8,apache,tcp,80,admin)","LEAF",1
+395,412,-1
+413,"ttpExists(vpnServer_8,'CVE-2013-2092',apache,remoteExploit,remoteServicesExploitation,lateralMovement)","LEAF",1
+395,413,-1
+391,395,-1
+414,"RULE 7 (Brute Force Password Spraying - T1110.003)","AND",0
+414,411,-1
+414,393,-1
+414,396,-1
+391,414,-1
+387,391,-1
+386,387,-1
+415,"RULE 8 (Exploitation for Client Execution internet - T1203)","AND",0
+415,34,-1
+415,390,-1
+415,389,-1
+386,415,-1
+416,"execCode(citrixServer_9,admin)","OR",0
+417,"RULE 22 (Exploitation for Client Execution intranet - T1203)","AND",0
+418,"hacl(vpnServer_9,citrixServer_9,httpd,80)","LEAF",1
+417,418,-1
+419,"ttpExists(citrixServer_9,'CVE-2010-0490',ie,remoteClient,clientVulnerability,execution)","LEAF",1
+417,419,-1
+420,"networkServiceInfo(citrixServer_9,ie,httpd,80,admin)","LEAF",1
+417,420,-1
+421,"execCode(vpnServer_9,admin)","OR",0
+422,"RULE 3 (Brute Force Password Spraying - T1110.003)","AND",0
+423,"weakAccount(vpnServer_9,user2,xige123,admin)","LEAF",1
+422,423,-1
+424,"hacl(internet,vpnServer_9,ssl,443)","LEAF",1
+422,424,-1
+422,5,-1
+421,422,-1
+425,"RULE 33 (Exploitation of Remote Services - T1210)","AND",0
+426,"execCode(webServer_9,root)","OR",0
+427,"RULE 20 (Exploitation for Privilege Escalation - T1068)","AND",0
+428,"isDocker(webServer_9,docker_9)","LEAF",1
+427,428,-1
+429,"ttpExists(webServer_9,docker,local,escapetoHost,privilegeEscalation)","LEAF",1
+427,429,-1
+430,"execCode(docker_9,root)","OR",0
+431,"RULE 19 (Hijack Execution Flow Path Interception - T1574.007)","AND",0
+432,"execCode(docker_9,user)","OR",0
+433,"RULE 4 (Exploit Public-Facing Application - T1190)","AND",0
+434,"netAccess(docker_9,http,1080)","OR",0
+435,"RULE 1 (Direct Network Access)","AND",0
+436,"hacl(internet,docker_9,http,1080)","LEAF",1
+435,436,-1
+435,5,-1
+434,435,-1
+433,434,-1
+437,"networkServiceInfo(docker_9,httpd,http,1080,user)","LEAF",1
+433,437,-1
+438,"ttpExists(docker_9,'CVE-2021-3129',httpd,remoteExploit,publicApplicationExploit,initialAccess)","LEAF",1
+433,438,-1
+432,433,-1
+431,432,-1
+439,"pathExists(docker_9,'/usr/local/bin',write,root)","LEAF",1
+431,439,-1
+440,"ttpExists(docker_9,docker,local,pathHijack,privilegeEscalation)","LEAF",1
+431,440,-1
+430,431,-1
+427,430,-1
+426,427,-1
+425,426,-1
+441,"hacl(webServer_9,vpnServer_9,tcp,80)","LEAF",1
+425,441,-1
+442,"networkServiceInfo(vpnServer_9,apache,tcp,80,admin)","LEAF",1
+425,442,-1
+443,"ttpExists(vpnServer_9,'CVE-2013-2092',apache,remoteExploit,remoteServicesExploitation,lateralMovement)","LEAF",1
+425,443,-1
+421,425,-1
+444,"RULE 7 (Brute Force Password Spraying - T1110.003)","AND",0
+444,441,-1
+444,423,-1
+444,426,-1
+421,444,-1
+417,421,-1
+416,417,-1
+445,"RULE 8 (Exploitation for Client Execution internet - T1203)","AND",0
+445,38,-1
+445,420,-1
+445,419,-1
+416,445,-1
+446,"execCode(commServer_10,admin)","OR",0
+447,"RULE 24 (Command and Scripting Interpreter - Visual Basic - T1059.005)","AND",0
+448,"ttpExists(commServer_10,'CVE-2010-0483',vbScript,remoteClient,abuseofVBScriptorVBA,execution)","LEAF",1
+447,448,-1
+449,"networkServiceInfo(commServer_10,vbScript,httpd,80,admin)","LEAF",1
+447,449,-1
+447,42,-1
+446,447,-1
+450,"execCode(commServer_11,admin)","OR",0
+451,"RULE 24 (Command and Scripting Interpreter - Visual Basic - T1059.005)","AND",0
+452,"ttpExists(commServer_11,'CVE-2010-0483',vbScript,remoteClient,abuseofVBScriptorVBA,execution)","LEAF",1
+451,452,-1
+453,"networkServiceInfo(commServer_11,vbScript,httpd,80,admin)","LEAF",1
+451,453,-1
+451,46,-1
+450,451,-1
+454,"execCode(commServer_12,admin)","OR",0
+455,"RULE 24 (Command and Scripting Interpreter - Visual Basic - T1059.005)","AND",0
+456,"ttpExists(commServer_12,'CVE-2010-0483',vbScript,remoteClient,abuseofVBScriptorVBA,execution)","LEAF",1
+455,456,-1
+457,"networkServiceInfo(commServer_12,vbScript,httpd,80,admin)","LEAF",1
+455,457,-1
+455,50,-1
+454,455,-1
+458,"execCode(commServer_13,admin)","OR",0
+459,"RULE 24 (Command and Scripting Interpreter - Visual Basic - T1059.005)","AND",0
+460,"ttpExists(commServer_13,'CVE-2010-0483',vbScript,remoteClient,abuseofVBScriptorVBA,execution)","LEAF",1
+459,460,-1
+461,"networkServiceInfo(commServer_13,vbScript,httpd,80,admin)","LEAF",1
+459,461,-1
+459,54,-1
+458,459,-1
+462,"execCode(commServer_14,admin)","OR",0
+463,"RULE 24 (Command and Scripting Interpreter - Visual Basic - T1059.005)","AND",0
+464,"ttpExists(commServer_14,'CVE-2010-0483',vbScript,remoteClient,abuseofVBScriptorVBA,execution)","LEAF",1
+463,464,-1
+465,"networkServiceInfo(commServer_14,vbScript,httpd,80,admin)","LEAF",1
+463,465,-1
+463,58,-1
+462,463,-1
+466,"execCode(commServer_5,admin)","OR",0
+467,"RULE 24 (Command and Scripting Interpreter - Visual Basic - T1059.005)","AND",0
+468,"ttpExists(commServer_5,'CVE-2010-0483',vbScript,remoteClient,abuseofVBScriptorVBA,execution)","LEAF",1
+467,468,-1
+469,"networkServiceInfo(commServer_5,vbScript,httpd,80,admin)","LEAF",1
+467,469,-1
+467,62,-1
+466,467,-1
+470,"execCode(commServer_6,admin)","OR",0
+471,"RULE 24 (Command and Scripting Interpreter - Visual Basic - T1059.005)","AND",0
+472,"ttpExists(commServer_6,'CVE-2010-0483',vbScript,remoteClient,abuseofVBScriptorVBA,execution)","LEAF",1
+471,472,-1
+473,"networkServiceInfo(commServer_6,vbScript,httpd,80,admin)","LEAF",1
+471,473,-1
+471,66,-1
+470,471,-1
+474,"execCode(commServer_7,admin)","OR",0
+475,"RULE 24 (Command and Scripting Interpreter - Visual Basic - T1059.005)","AND",0
+476,"ttpExists(commServer_7,'CVE-2010-0483',vbScript,remoteClient,abuseofVBScriptorVBA,execution)","LEAF",1
+475,476,-1
+477,"networkServiceInfo(commServer_7,vbScript,httpd,80,admin)","LEAF",1
+475,477,-1
+475,70,-1
+474,475,-1
+478,"execCode(commServer_8,admin)","OR",0
+479,"RULE 24 (Command and Scripting Interpreter - Visual Basic - T1059.005)","AND",0
+480,"ttpExists(commServer_8,'CVE-2010-0483',vbScript,remoteClient,abuseofVBScriptorVBA,execution)","LEAF",1
+479,480,-1
+481,"networkServiceInfo(commServer_8,vbScript,httpd,80,admin)","LEAF",1
+479,481,-1
+479,74,-1
+478,479,-1
+482,"execCode(commServer_9,admin)","OR",0
+483,"RULE 24 (Command and Scripting Interpreter - Visual Basic - T1059.005)","AND",0
+484,"ttpExists(commServer_9,'CVE-2010-0483',vbScript,remoteClient,abuseofVBScriptorVBA,execution)","LEAF",1
+483,484,-1
+485,"networkServiceInfo(commServer_9,vbScript,httpd,80,admin)","LEAF",1
+483,485,-1
+483,78,-1
+482,483,-1
+486,"execCode(dataHistorian_10,root)","OR",0
+487,"RULE 25 (Browser Session Hijacking - T1185)","AND",0
+488,"hacl(commServer_10,dataHistorian_10,https,443)","LEAF",1
+487,488,-1
+489,"ttpExists(dataHistorian_10,'CVE-2010-0494',ie,remoteClient,browserSessionHijacking,collection)","LEAF",1
+487,489,-1
+490,"networkServiceInfo(dataHistorian_10,ie,https,443,root)","LEAF",1
+487,490,-1
+487,446,-1
+486,487,-1
+491,"execCode(dataHistorian_11,root)","OR",0
+492,"RULE 25 (Browser Session Hijacking - T1185)","AND",0
+493,"hacl(commServer_11,dataHistorian_11,https,443)","LEAF",1
+492,493,-1
+494,"ttpExists(dataHistorian_11,'CVE-2010-0494',ie,remoteClient,browserSessionHijacking,collection)","LEAF",1
+492,494,-1
+495,"networkServiceInfo(dataHistorian_11,ie,https,443,root)","LEAF",1
+492,495,-1
+492,450,-1
+491,492,-1
+496,"execCode(dataHistorian_12,root)","OR",0
+497,"RULE 25 (Browser Session Hijacking - T1185)","AND",0
+498,"hacl(commServer_12,dataHistorian_12,https,443)","LEAF",1
+497,498,-1
+499,"ttpExists(dataHistorian_12,'CVE-2010-0494',ie,remoteClient,browserSessionHijacking,collection)","LEAF",1
+497,499,-1
+500,"networkServiceInfo(dataHistorian_12,ie,https,443,root)","LEAF",1
+497,500,-1
+497,454,-1
+496,497,-1
+501,"execCode(dataHistorian_13,root)","OR",0
+502,"RULE 25 (Browser Session Hijacking - T1185)","AND",0
+503,"hacl(commServer_13,dataHistorian_13,https,443)","LEAF",1
+502,503,-1
+504,"ttpExists(dataHistorian_13,'CVE-2010-0494',ie,remoteClient,browserSessionHijacking,collection)","LEAF",1
+502,504,-1
+505,"networkServiceInfo(dataHistorian_13,ie,https,443,root)","LEAF",1
+502,505,-1
+502,458,-1
+501,502,-1
+506,"execCode(dataHistorian_14,root)","OR",0
+507,"RULE 25 (Browser Session Hijacking - T1185)","AND",0
+508,"hacl(commServer_14,dataHistorian_14,https,443)","LEAF",1
+507,508,-1
+509,"ttpExists(dataHistorian_14,'CVE-2010-0494',ie,remoteClient,browserSessionHijacking,collection)","LEAF",1
+507,509,-1
+510,"networkServiceInfo(dataHistorian_14,ie,https,443,root)","LEAF",1
+507,510,-1
+507,462,-1
+506,507,-1
+511,"execCode(dataHistorian_5,root)","OR",0
+512,"RULE 25 (Browser Session Hijacking - T1185)","AND",0
+513,"hacl(commServer_5,dataHistorian_5,https,443)","LEAF",1
+512,513,-1
+514,"ttpExists(dataHistorian_5,'CVE-2010-0494',ie,remoteClient,browserSessionHijacking,collection)","LEAF",1
+512,514,-1
+515,"networkServiceInfo(dataHistorian_5,ie,https,443,root)","LEAF",1
+512,515,-1
+512,466,-1
+511,512,-1
+516,"execCode(dataHistorian_6,root)","OR",0
+517,"RULE 25 (Browser Session Hijacking - T1185)","AND",0
+518,"hacl(commServer_6,dataHistorian_6,https,443)","LEAF",1
+517,518,-1
+519,"ttpExists(dataHistorian_6,'CVE-2010-0494',ie,remoteClient,browserSessionHijacking,collection)","LEAF",1
+517,519,-1
+520,"networkServiceInfo(dataHistorian_6,ie,https,443,root)","LEAF",1
+517,520,-1
+517,470,-1
+516,517,-1
+521,"execCode(dataHistorian_7,root)","OR",0
+522,"RULE 25 (Browser Session Hijacking - T1185)","AND",0
+523,"hacl(commServer_7,dataHistorian_7,https,443)","LEAF",1
+522,523,-1
+524,"ttpExists(dataHistorian_7,'CVE-2010-0494',ie,remoteClient,browserSessionHijacking,collection)","LEAF",1
+522,524,-1
+525,"networkServiceInfo(dataHistorian_7,ie,https,443,root)","LEAF",1
+522,525,-1
+522,474,-1
+521,522,-1
+526,"execCode(dataHistorian_8,root)","OR",0
+527,"RULE 25 (Browser Session Hijacking - T1185)","AND",0
+528,"hacl(commServer_8,dataHistorian_8,https,443)","LEAF",1
+527,528,-1
+529,"ttpExists(dataHistorian_8,'CVE-2010-0494',ie,remoteClient,browserSessionHijacking,collection)","LEAF",1
+527,529,-1
+530,"networkServiceInfo(dataHistorian_8,ie,https,443,root)","LEAF",1
+527,530,-1
+527,478,-1
+526,527,-1
+531,"execCode(dataHistorian_9,root)","OR",0
+532,"RULE 25 (Browser Session Hijacking - T1185)","AND",0
+533,"hacl(commServer_9,dataHistorian_9,https,443)","LEAF",1
+532,533,-1
+534,"ttpExists(dataHistorian_9,'CVE-2010-0494',ie,remoteClient,browserSessionHijacking,collection)","LEAF",1
+532,534,-1
+535,"networkServiceInfo(dataHistorian_9,ie,https,443,root)","LEAF",1
+532,535,-1
+532,482,-1
+531,532,-1
+536,"execCode(fileServer_1,admin)","OR",0
+537,"RULE 13 (Network Boundary Bridging - Network Address Translation Traversal - T1599.001)","AND",0
+538,"networkServiceInfo(fileServer_1,isatap,smb,445,admin)","LEAF",1
+537,538,-1
+539,"ttpExists(fileServer_1,'CVE-2010-0812',isatap,remoteClient,networkBoundaryBridging,defenseEvasion)","LEAF",1
+537,539,-1
+537,82,-1
+536,537,-1
+540,"execCode(fileServer_10,root)","OR",0
+541,"RULE 21 (Command and Scripting Interpreter - T1623)","AND",0
+542,"hacl(webServer_10,fileServer_10,httpd,8080)","LEAF",1
+541,542,-1
+543,"ttpExists(fileServer_10,tongda_v11_3,remoteExploit,commandInterpreterExploit,execution)","LEAF",1
+541,543,-1
+544,"networkServiceInfo(fileServer_10,tongda_v11_3,httpd,8080,root)","LEAF",1
+541,544,-1
+541,156,-1
+540,541,-1
+545,"RULE 34 (Remote Service Session SSH Hijacking - T1563.001)","AND",0
+546,"hacl(vpnServer_10,fileServer_10,ssh,22)","LEAF",1
+545,546,-1
+547,"ttpExists(fileServer_10,ssh,remoteExploit,sshHijacking,lateralMovement)","LEAF",1
+545,547,-1
+548,"networkServiceInfo(fileServer_10,ssh,ssh,22,root)","LEAF",1
+545,548,-1
+545,151,-1
+540,545,-1
+549,"execCode(fileServer_11,root)","OR",0
+550,"RULE 21 (Command and Scripting Interpreter - T1623)","AND",0
+551,"hacl(webServer_11,fileServer_11,httpd,8080)","LEAF",1
+550,551,-1
+552,"ttpExists(fileServer_11,tongda_v11_3,remoteExploit,commandInterpreterExploit,execution)","LEAF",1
+550,552,-1
+553,"networkServiceInfo(fileServer_11,tongda_v11_3,httpd,8080,root)","LEAF",1
+550,553,-1
+550,186,-1
+549,550,-1
+554,"RULE 34 (Remote Service Session SSH Hijacking - T1563.001)","AND",0
+555,"hacl(vpnServer_11,fileServer_11,ssh,22)","LEAF",1
+554,555,-1
+556,"ttpExists(fileServer_11,ssh,remoteExploit,sshHijacking,lateralMovement)","LEAF",1
+554,556,-1
+557,"networkServiceInfo(fileServer_11,ssh,ssh,22,root)","LEAF",1
+554,557,-1
+554,181,-1
+549,554,-1
+558,"execCode(fileServer_12,root)","OR",0
+559,"RULE 21 (Command and Scripting Interpreter - T1623)","AND",0
+560,"hacl(webServer_12,fileServer_12,httpd,8080)","LEAF",1
+559,560,-1
+561,"ttpExists(fileServer_12,tongda_v11_3,remoteExploit,commandInterpreterExploit,execution)","LEAF",1
+559,561,-1
+562,"networkServiceInfo(fileServer_12,tongda_v11_3,httpd,8080,root)","LEAF",1
+559,562,-1
+559,216,-1
+558,559,-1
+563,"RULE 34 (Remote Service Session SSH Hijacking - T1563.001)","AND",0
+564,"hacl(vpnServer_12,fileServer_12,ssh,22)","LEAF",1
+563,564,-1
+565,"ttpExists(fileServer_12,ssh,remoteExploit,sshHijacking,lateralMovement)","LEAF",1
+563,565,-1
+566,"networkServiceInfo(fileServer_12,ssh,ssh,22,root)","LEAF",1
+563,566,-1
+563,211,-1
+558,563,-1
+567,"execCode(fileServer_13,root)","OR",0
+568,"RULE 21 (Command and Scripting Interpreter - T1623)","AND",0
+569,"hacl(webServer_13,fileServer_13,httpd,8080)","LEAF",1
+568,569,-1
+570,"ttpExists(fileServer_13,tongda_v11_3,remoteExploit,commandInterpreterExploit,execution)","LEAF",1
+568,570,-1
+571,"networkServiceInfo(fileServer_13,tongda_v11_3,httpd,8080,root)","LEAF",1
+568,571,-1
+568,246,-1
+567,568,-1
+572,"RULE 34 (Remote Service Session SSH Hijacking - T1563.001)","AND",0
+573,"hacl(vpnServer_13,fileServer_13,ssh,22)","LEAF",1
+572,573,-1
+574,"ttpExists(fileServer_13,ssh,remoteExploit,sshHijacking,lateralMovement)","LEAF",1
+572,574,-1
+575,"networkServiceInfo(fileServer_13,ssh,ssh,22,root)","LEAF",1
+572,575,-1
+572,241,-1
+567,572,-1
+576,"execCode(fileServer_14,root)","OR",0
+577,"RULE 21 (Command and Scripting Interpreter - T1623)","AND",0
+578,"hacl(webServer_14,fileServer_14,httpd,8080)","LEAF",1
+577,578,-1
+579,"ttpExists(fileServer_14,tongda_v11_3,remoteExploit,commandInterpreterExploit,execution)","LEAF",1
+577,579,-1
+580,"networkServiceInfo(fileServer_14,tongda_v11_3,httpd,8080,root)","LEAF",1
+577,580,-1
+577,276,-1
+576,577,-1
+581,"RULE 34 (Remote Service Session SSH Hijacking - T1563.001)","AND",0
+582,"hacl(vpnServer_14,fileServer_14,ssh,22)","LEAF",1
+581,582,-1
+583,"ttpExists(fileServer_14,ssh,remoteExploit,sshHijacking,lateralMovement)","LEAF",1
+581,583,-1
+584,"networkServiceInfo(fileServer_14,ssh,ssh,22,root)","LEAF",1
+581,584,-1
+581,271,-1
+576,581,-1
+585,"execCode(fileServer_2,admin)","OR",0
+586,"RULE 13 (Network Boundary Bridging - Network Address Translation Traversal - T1599.001)","AND",0
+587,"networkServiceInfo(fileServer_2,isatap,smb,445,admin)","LEAF",1
+586,587,-1
+588,"ttpExists(fileServer_2,'CVE-2010-0812',isatap,remoteClient,networkBoundaryBridging,defenseEvasion)","LEAF",1
+586,588,-1
+586,86,-1
+585,586,-1
+589,"execCode(fileServer_3,admin)","OR",0
+590,"RULE 13 (Network Boundary Bridging - Network Address Translation Traversal - T1599.001)","AND",0
+591,"networkServiceInfo(fileServer_3,isatap,smb,445,admin)","LEAF",1
+590,591,-1
+592,"ttpExists(fileServer_3,'CVE-2010-0812',isatap,remoteClient,networkBoundaryBridging,defenseEvasion)","LEAF",1
+590,592,-1
+590,90,-1
+589,590,-1
+593,"execCode(fileServer_4,admin)","OR",0
+594,"RULE 13 (Network Boundary Bridging - Network Address Translation Traversal - T1599.001)","AND",0
+595,"networkServiceInfo(fileServer_4,isatap,smb,445,admin)","LEAF",1
+594,595,-1
+596,"ttpExists(fileServer_4,'CVE-2010-0812',isatap,remoteClient,networkBoundaryBridging,defenseEvasion)","LEAF",1
+594,596,-1
+594,94,-1
+593,594,-1
+597,"execCode(fileServer_5,root)","OR",0
+598,"RULE 21 (Command and Scripting Interpreter - T1623)","AND",0
+599,"hacl(webServer_5,fileServer_5,httpd,8080)","LEAF",1
+598,599,-1
+600,"ttpExists(fileServer_5,tongda_v11_3,remoteExploit,commandInterpreterExploit,execution)","LEAF",1
+598,600,-1
+601,"networkServiceInfo(fileServer_5,tongda_v11_3,httpd,8080,root)","LEAF",1
+598,601,-1
+598,306,-1
+597,598,-1
+602,"RULE 34 (Remote Service Session SSH Hijacking - T1563.001)","AND",0
+603,"hacl(vpnServer_5,fileServer_5,ssh,22)","LEAF",1
+602,603,-1
+604,"ttpExists(fileServer_5,ssh,remoteExploit,sshHijacking,lateralMovement)","LEAF",1
+602,604,-1
+605,"networkServiceInfo(fileServer_5,ssh,ssh,22,root)","LEAF",1
+602,605,-1
+602,301,-1
+597,602,-1
+606,"execCode(fileServer_6,root)","OR",0
+607,"RULE 21 (Command and Scripting Interpreter - T1623)","AND",0
+608,"hacl(webServer_6,fileServer_6,httpd,8080)","LEAF",1
+607,608,-1
+609,"ttpExists(fileServer_6,tongda_v11_3,remoteExploit,commandInterpreterExploit,execution)","LEAF",1
+607,609,-1
+610,"networkServiceInfo(fileServer_6,tongda_v11_3,httpd,8080,root)","LEAF",1
+607,610,-1
+607,336,-1
+606,607,-1
+611,"RULE 34 (Remote Service Session SSH Hijacking - T1563.001)","AND",0
+612,"hacl(vpnServer_6,fileServer_6,ssh,22)","LEAF",1
+611,612,-1
+613,"ttpExists(fileServer_6,ssh,remoteExploit,sshHijacking,lateralMovement)","LEAF",1
+611,613,-1
+614,"networkServiceInfo(fileServer_6,ssh,ssh,22,root)","LEAF",1
+611,614,-1
+611,331,-1
+606,611,-1
+615,"execCode(fileServer_7,root)","OR",0
+616,"RULE 21 (Command and Scripting Interpreter - T1623)","AND",0
+617,"hacl(webServer_7,fileServer_7,httpd,8080)","LEAF",1
+616,617,-1
+618,"ttpExists(fileServer_7,tongda_v11_3,remoteExploit,commandInterpreterExploit,execution)","LEAF",1
+616,618,-1
+619,"networkServiceInfo(fileServer_7,tongda_v11_3,httpd,8080,root)","LEAF",1
+616,619,-1
+616,366,-1
+615,616,-1
+620,"RULE 34 (Remote Service Session SSH Hijacking - T1563.001)","AND",0
+621,"hacl(vpnServer_7,fileServer_7,ssh,22)","LEAF",1
+620,621,-1
+622,"ttpExists(fileServer_7,ssh,remoteExploit,sshHijacking,lateralMovement)","LEAF",1
+620,622,-1
+623,"networkServiceInfo(fileServer_7,ssh,ssh,22,root)","LEAF",1
+620,623,-1
+620,361,-1
+615,620,-1
+624,"execCode(fileServer_8,root)","OR",0
+625,"RULE 21 (Command and Scripting Interpreter - T1623)","AND",0
+626,"hacl(webServer_8,fileServer_8,httpd,8080)","LEAF",1
+625,626,-1
+627,"ttpExists(fileServer_8,tongda_v11_3,remoteExploit,commandInterpreterExploit,execution)","LEAF",1
+625,627,-1
+628,"networkServiceInfo(fileServer_8,tongda_v11_3,httpd,8080,root)","LEAF",1
+625,628,-1
+625,396,-1
+624,625,-1
+629,"RULE 34 (Remote Service Session SSH Hijacking - T1563.001)","AND",0
+630,"hacl(vpnServer_8,fileServer_8,ssh,22)","LEAF",1
+629,630,-1
+631,"ttpExists(fileServer_8,ssh,remoteExploit,sshHijacking,lateralMovement)","LEAF",1
+629,631,-1
+632,"networkServiceInfo(fileServer_8,ssh,ssh,22,root)","LEAF",1
+629,632,-1
+629,391,-1
+624,629,-1
+633,"execCode(fileServer_9,root)","OR",0
+634,"RULE 21 (Command and Scripting Interpreter - T1623)","AND",0
+635,"hacl(webServer_9,fileServer_9,httpd,8080)","LEAF",1
+634,635,-1
+636,"ttpExists(fileServer_9,tongda_v11_3,remoteExploit,commandInterpreterExploit,execution)","LEAF",1
+634,636,-1
+637,"networkServiceInfo(fileServer_9,tongda_v11_3,httpd,8080,root)","LEAF",1
+634,637,-1
+634,426,-1
+633,634,-1
+638,"RULE 34 (Remote Service Session SSH Hijacking - T1563.001)","AND",0
+639,"hacl(vpnServer_9,fileServer_9,ssh,22)","LEAF",1
+638,639,-1
+640,"ttpExists(fileServer_9,ssh,remoteExploit,sshHijacking,lateralMovement)","LEAF",1
+638,640,-1
+641,"networkServiceInfo(fileServer_9,ssh,ssh,22,root)","LEAF",1
+638,641,-1
+638,421,-1
+633,638,-1
+642,"execCode(mailServer_1,root)","OR",0
+643,"RULE 26 (Remote Services - SMB Windows Admin Shares - T1021.002)","AND",0
+644,"hacl(webServer_1,mailServer_1,rpc,100005)","LEAF",1
+643,644,-1
+645,"execCode(webServer_1,root)","OR",0
+646,"RULE 9 (DDOS-Application or System Exploitation - T1499.004)","AND",0
+646,130,-1
+647,"networkServiceInfo(webServer_1,apache,httpd,80,root)","LEAF",1
+646,647,-1
+648,"ttpExists(webServer_1,'CVE-2002-0392',apache,remoteClient,ddosForExploit,impact)","LEAF",1
+646,648,-1
+645,646,-1
+643,645,-1
+649,"ttpExists(mailServer_1,mountd,remoteClient,linuxRemoteManagement,lateralMovement)","LEAF",1
+643,649,-1
+650,"nfsMount(mailServer_1,'/export',mountd,write,webServer_1)","LEAF",1
+643,650,-1
+651,"networkServiceInfo(mailServer_1,mountd,rpc,100005,root)","LEAF",1
+643,651,-1
+642,643,-1
+652,"RULE 30 (Use Alternate Authentication Material - Pass the Hash - T1550.002)","AND",0
+653,"hasAccount(mailServer_1,user1_1,xige1234_1,root)","LEAF",1
+652,653,-1
+654,"getAccount(fileServer_1,user1_1,xige1234_1,admin)","OR",0
+655,"RULE 5 (OS Credential Dumping LSASS Memory - T1003.001)","AND",0
+655,536,-1
+656,"hasAccount(fileServer_1,user1_1,xige1234_1,admin)","LEAF",1
+655,656,-1
+657,"networkServiceInfo(fileServer_1,lsass,local,local,admin)","LEAF",1
+655,657,-1
+658,"ttpExists(fileServer_1,lsass,local,lsassCredentialDumping,credentialAccess)","LEAF",1
+655,658,-1
+654,655,-1
+652,654,-1
+652,536,-1
+659,"hacl(fileServer_1,mailServer_1,smb,139)","LEAF",1
+652,659,-1
+660,"networkServiceInfo(mailServer_1,smb,smb,139,root)","LEAF",1
+652,660,-1
+642,652,-1
+661,"execCode(mailServer_2,root)","OR",0
+662,"RULE 26 (Remote Services - SMB Windows Admin Shares - T1021.002)","AND",0
+663,"hacl(webServer_2,mailServer_2,rpc,100005)","LEAF",1
+662,663,-1
+664,"execCode(webServer_2,root)","OR",0
+665,"RULE 9 (DDOS-Application or System Exploitation - T1499.004)","AND",0
+665,134,-1
+666,"networkServiceInfo(webServer_2,apache,httpd,80,root)","LEAF",1
+665,666,-1
+667,"ttpExists(webServer_2,'CVE-2002-0392',apache,remoteClient,ddosForExploit,impact)","LEAF",1
+665,667,-1
+664,665,-1
+662,664,-1
+668,"ttpExists(mailServer_2,mountd,remoteClient,linuxRemoteManagement,lateralMovement)","LEAF",1
+662,668,-1
+669,"nfsMount(mailServer_2,'/export',mountd,write,webServer_2)","LEAF",1
+662,669,-1
+670,"networkServiceInfo(mailServer_2,mountd,rpc,100005,root)","LEAF",1
+662,670,-1
+661,662,-1
+671,"RULE 30 (Use Alternate Authentication Material - Pass the Hash - T1550.002)","AND",0
+672,"hasAccount(mailServer_2,user1_2,xige1234_2,root)","LEAF",1
+671,672,-1
+673,"getAccount(fileServer_2,user1_2,xige1234_2,admin)","OR",0
+674,"RULE 5 (OS Credential Dumping LSASS Memory - T1003.001)","AND",0
+674,585,-1
+675,"hasAccount(fileServer_2,user1_2,xige1234_2,admin)","LEAF",1
+674,675,-1
+676,"networkServiceInfo(fileServer_2,lsass,local,local,admin)","LEAF",1
+674,676,-1
+677,"ttpExists(fileServer_2,lsass,local,lsassCredentialDumping,credentialAccess)","LEAF",1
+674,677,-1
+673,674,-1
+671,673,-1
+671,585,-1
+678,"hacl(fileServer_2,mailServer_2,smb,139)","LEAF",1
+671,678,-1
+679,"networkServiceInfo(mailServer_2,smb,smb,139,root)","LEAF",1
+671,679,-1
+661,671,-1
+680,"execCode(mailServer_3,root)","OR",0
+681,"RULE 26 (Remote Services - SMB Windows Admin Shares - T1021.002)","AND",0
+682,"hacl(webServer_3,mailServer_3,rpc,100005)","LEAF",1
+681,682,-1
+683,"execCode(webServer_3,root)","OR",0
+684,"RULE 9 (DDOS-Application or System Exploitation - T1499.004)","AND",0
+684,138,-1
+685,"networkServiceInfo(webServer_3,apache,httpd,80,root)","LEAF",1
+684,685,-1
+686,"ttpExists(webServer_3,'CVE-2002-0392',apache,remoteClient,ddosForExploit,impact)","LEAF",1
+684,686,-1
+683,684,-1
+681,683,-1
+687,"ttpExists(mailServer_3,mountd,remoteClient,linuxRemoteManagement,lateralMovement)","LEAF",1
+681,687,-1
+688,"nfsMount(mailServer_3,'/export',mountd,write,webServer_3)","LEAF",1
+681,688,-1
+689,"networkServiceInfo(mailServer_3,mountd,rpc,100005,root)","LEAF",1
+681,689,-1
+680,681,-1
+690,"RULE 30 (Use Alternate Authentication Material - Pass the Hash - T1550.002)","AND",0
+691,"hasAccount(mailServer_3,user1_3,xige1234_3,root)","LEAF",1
+690,691,-1
+692,"getAccount(fileServer_3,user1_3,xige1234_3,admin)","OR",0
+693,"RULE 5 (OS Credential Dumping LSASS Memory - T1003.001)","AND",0
+693,589,-1
+694,"hasAccount(fileServer_3,user1_3,xige1234_3,admin)","LEAF",1
+693,694,-1
+695,"networkServiceInfo(fileServer_3,lsass,local,local,admin)","LEAF",1
+693,695,-1
+696,"ttpExists(fileServer_3,lsass,local,lsassCredentialDumping,credentialAccess)","LEAF",1
+693,696,-1
+692,693,-1
+690,692,-1
+690,589,-1
+697,"hacl(fileServer_3,mailServer_3,smb,139)","LEAF",1
+690,697,-1
+698,"networkServiceInfo(mailServer_3,smb,smb,139,root)","LEAF",1
+690,698,-1
+680,690,-1
+699,"execCode(mailServer_4,root)","OR",0
+700,"RULE 26 (Remote Services - SMB Windows Admin Shares - T1021.002)","AND",0
+701,"hacl(webServer_4,mailServer_4,rpc,100005)","LEAF",1
+700,701,-1
+702,"execCode(webServer_4,root)","OR",0
+703,"RULE 9 (DDOS-Application or System Exploitation - T1499.004)","AND",0
+703,142,-1
+704,"networkServiceInfo(webServer_4,apache,httpd,80,root)","LEAF",1
+703,704,-1
+705,"ttpExists(webServer_4,'CVE-2002-0392',apache,remoteClient,ddosForExploit,impact)","LEAF",1
+703,705,-1
+702,703,-1
+700,702,-1
+706,"ttpExists(mailServer_4,mountd,remoteClient,linuxRemoteManagement,lateralMovement)","LEAF",1
+700,706,-1
+707,"nfsMount(mailServer_4,'/export',mountd,write,webServer_4)","LEAF",1
+700,707,-1
+708,"networkServiceInfo(mailServer_4,mountd,rpc,100005,root)","LEAF",1
+700,708,-1
+699,700,-1
+709,"RULE 30 (Use Alternate Authentication Material - Pass the Hash - T1550.002)","AND",0
+710,"hasAccount(mailServer_4,user1_4,xige1234_4,root)","LEAF",1
+709,710,-1
+711,"getAccount(fileServer_4,user1_4,xige1234_4,admin)","OR",0
+712,"RULE 5 (OS Credential Dumping LSASS Memory - T1003.001)","AND",0
+712,593,-1
+713,"hasAccount(fileServer_4,user1_4,xige1234_4,admin)","LEAF",1
+712,713,-1
+714,"networkServiceInfo(fileServer_4,lsass,local,local,admin)","LEAF",1
+712,714,-1
+715,"ttpExists(fileServer_4,lsass,local,lsassCredentialDumping,credentialAccess)","LEAF",1
+712,715,-1
+711,712,-1
+709,711,-1
+709,593,-1
+716,"hacl(fileServer_4,mailServer_4,smb,139)","LEAF",1
+709,716,-1
+717,"networkServiceInfo(mailServer_4,smb,smb,139,root)","LEAF",1
+709,717,-1
+699,709,-1
+718,"execCode(subnet_1_1,admin)","OR",0
+719,"RULE 24 (Command and Scripting Interpreter - Visual Basic - T1059.005)","AND",0
+720,"ttpExists(subnet_1_1,'CVE-2010-0483',vbScript,remoteClient,abuseofVBScriptorVBA,execution)","LEAF",1
+719,720,-1
+721,"networkServiceInfo(subnet_1_1,vbScript,httpd,80,admin)","LEAF",1
+719,721,-1
+719,98,-1
+718,719,-1
+722,"RULE 28 (Remote Services - Windows Remote Management - T1021.006)","AND",0
+723,"hasAccount(subnet_1_1,user1_1,xige1234_1,admin)","LEAF",1
+722,723,-1
+722,654,-1
+724,"isFirewall(subnet_1_1,flase)","LEAF",1
+722,724,-1
+725,"execCode(subnet_1_2,admin)","OR",0
+726,"RULE 28 (Remote Services - Windows Remote Management - T1021.006)","AND",0
+727,"hasAccount(subnet_1_2,user1_1,xige1234_1,admin)","LEAF",1
+726,727,-1
+726,654,-1
+728,"isFirewall(subnet_1_2,flase)","LEAF",1
+726,728,-1
+726,536,-1
+729,"hacl(fileServer_1,subnet_1_2,winrm,139)","LEAF",1
+726,729,-1
+730,"networkServiceInfo(subnet_1_2,winrm,winrm,139,admin)","LEAF",1
+726,730,-1
+725,726,-1
+731,"RULE 8 (Exploitation for Client Execution internet - T1203)","AND",0
+731,102,-1
+732,"networkServiceInfo(subnet_1_2,ie,httpd,80,admin)","LEAF",1
+731,732,-1
+733,"ttpExists(subnet_1_2,'CVE-2010-0490',ie,remoteClient,clientVulnerability,execution)","LEAF",1
+731,733,-1
+725,731,-1
+722,725,-1
+734,"hacl(subnet_1_2,subnet_1_1,winrm,139)","LEAF",1
+722,734,-1
+735,"networkServiceInfo(subnet_1_1,winrm,winrm,139,admin)","LEAF",1
+722,735,-1
+718,722,-1
+736,"RULE 31 (Remote Service Session RDP Hijacking - T1563.002)","AND",0
+736,723,-1
+736,654,-1
+736,536,-1
+737,"hacl(fileServer_1,subnet_1_1,rds,3389)","LEAF",1
+736,737,-1
+738,"networkServiceInfo(subnet_1_1,rds,rds,3389,admin)","LEAF",1
+736,738,-1
+718,736,-1
+739,"execCode(subnet_2_1,admin)","OR",0
+740,"RULE 24 (Command and Scripting Interpreter - Visual Basic - T1059.005)","AND",0
+741,"ttpExists(subnet_2_1,'CVE-2010-0483',vbScript,remoteClient,abuseofVBScriptorVBA,execution)","LEAF",1
+740,741,-1
+742,"networkServiceInfo(subnet_2_1,vbScript,httpd,80,admin)","LEAF",1
+740,742,-1
+740,106,-1
+739,740,-1
+743,"RULE 28 (Remote Services - Windows Remote Management - T1021.006)","AND",0
+744,"hasAccount(subnet_2_1,user1_2,xige1234_2,admin)","LEAF",1
+743,744,-1
+743,673,-1
+745,"isFirewall(subnet_2_1,flase)","LEAF",1
+743,745,-1
+746,"execCode(subnet_2_2,admin)","OR",0
+747,"RULE 28 (Remote Services - Windows Remote Management - T1021.006)","AND",0
+748,"hasAccount(subnet_2_2,user1_2,xige1234_2,admin)","LEAF",1
+747,748,-1
+747,673,-1
+749,"isFirewall(subnet_2_2,flase)","LEAF",1
+747,749,-1
+747,585,-1
+750,"hacl(fileServer_2,subnet_2_2,winrm,139)","LEAF",1
+747,750,-1
+751,"networkServiceInfo(subnet_2_2,winrm,winrm,139,admin)","LEAF",1
+747,751,-1
+746,747,-1
+752,"RULE 8 (Exploitation for Client Execution internet - T1203)","AND",0
+752,110,-1
+753,"networkServiceInfo(subnet_2_2,ie,httpd,80,admin)","LEAF",1
+752,753,-1
+754,"ttpExists(subnet_2_2,'CVE-2010-0490',ie,remoteClient,clientVulnerability,execution)","LEAF",1
+752,754,-1
+746,752,-1
+743,746,-1
+755,"hacl(subnet_2_2,subnet_2_1,winrm,139)","LEAF",1
+743,755,-1
+756,"networkServiceInfo(subnet_2_1,winrm,winrm,139,admin)","LEAF",1
+743,756,-1
+739,743,-1
+757,"RULE 31 (Remote Service Session RDP Hijacking - T1563.002)","AND",0
+757,744,-1
+757,673,-1
+757,585,-1
+758,"hacl(fileServer_2,subnet_2_1,rds,3389)","LEAF",1
+757,758,-1
+759,"networkServiceInfo(subnet_2_1,rds,rds,3389,admin)","LEAF",1
+757,759,-1
+739,757,-1
+760,"execCode(subnet_3_1,admin)","OR",0
+761,"RULE 24 (Command and Scripting Interpreter - Visual Basic - T1059.005)","AND",0
+762,"ttpExists(subnet_3_1,'CVE-2010-0483',vbScript,remoteClient,abuseofVBScriptorVBA,execution)","LEAF",1
+761,762,-1
+763,"networkServiceInfo(subnet_3_1,vbScript,httpd,80,admin)","LEAF",1
+761,763,-1
+761,114,-1
+760,761,-1
+764,"RULE 28 (Remote Services - Windows Remote Management - T1021.006)","AND",0
+765,"hasAccount(subnet_3_1,user1_3,xige1234_3,admin)","LEAF",1
+764,765,-1
+764,692,-1
+766,"isFirewall(subnet_3_1,flase)","LEAF",1
+764,766,-1
+767,"execCode(subnet_3_2,admin)","OR",0
+768,"RULE 28 (Remote Services - Windows Remote Management - T1021.006)","AND",0
+769,"hasAccount(subnet_3_2,user1_3,xige1234_3,admin)","LEAF",1
+768,769,-1
+768,692,-1
+770,"isFirewall(subnet_3_2,flase)","LEAF",1
+768,770,-1
+768,589,-1
+771,"hacl(fileServer_3,subnet_3_2,winrm,139)","LEAF",1
+768,771,-1
+772,"networkServiceInfo(subnet_3_2,winrm,winrm,139,admin)","LEAF",1
+768,772,-1
+767,768,-1
+773,"RULE 8 (Exploitation for Client Execution internet - T1203)","AND",0
+773,118,-1
+774,"networkServiceInfo(subnet_3_2,ie,httpd,80,admin)","LEAF",1
+773,774,-1
+775,"ttpExists(subnet_3_2,'CVE-2010-0490',ie,remoteClient,clientVulnerability,execution)","LEAF",1
+773,775,-1
+767,773,-1
+764,767,-1
+776,"hacl(subnet_3_2,subnet_3_1,winrm,139)","LEAF",1
+764,776,-1
+777,"networkServiceInfo(subnet_3_1,winrm,winrm,139,admin)","LEAF",1
+764,777,-1
+760,764,-1
+778,"RULE 31 (Remote Service Session RDP Hijacking - T1563.002)","AND",0
+778,765,-1
+778,692,-1
+778,589,-1
+779,"hacl(fileServer_3,subnet_3_1,rds,3389)","LEAF",1
+778,779,-1
+780,"networkServiceInfo(subnet_3_1,rds,rds,3389,admin)","LEAF",1
+778,780,-1
+760,778,-1
+781,"execCode(subnet_4_1,admin)","OR",0
+782,"RULE 24 (Command and Scripting Interpreter - Visual Basic - T1059.005)","AND",0
+783,"ttpExists(subnet_4_1,'CVE-2010-0483',vbScript,remoteClient,abuseofVBScriptorVBA,execution)","LEAF",1
+782,783,-1
+784,"networkServiceInfo(subnet_4_1,vbScript,httpd,80,admin)","LEAF",1
+782,784,-1
+782,122,-1
+781,782,-1
+785,"RULE 28 (Remote Services - Windows Remote Management - T1021.006)","AND",0
+786,"hasAccount(subnet_4_1,user1_4,xige1234_4,admin)","LEAF",1
+785,786,-1
+785,711,-1
+787,"isFirewall(subnet_4_1,flase)","LEAF",1
+785,787,-1
+788,"execCode(subnet_4_2,admin)","OR",0
+789,"RULE 28 (Remote Services - Windows Remote Management - T1021.006)","AND",0
+790,"hasAccount(subnet_4_2,user1_4,xige1234_4,admin)","LEAF",1
+789,790,-1
+789,711,-1
+791,"isFirewall(subnet_4_2,flase)","LEAF",1
+789,791,-1
+789,593,-1
+792,"hacl(fileServer_4,subnet_4_2,winrm,139)","LEAF",1
+789,792,-1
+793,"networkServiceInfo(subnet_4_2,winrm,winrm,139,admin)","LEAF",1
+789,793,-1
+788,789,-1
+794,"RULE 8 (Exploitation for Client Execution internet - T1203)","AND",0
+794,126,-1
+795,"networkServiceInfo(subnet_4_2,ie,httpd,80,admin)","LEAF",1
+794,795,-1
+796,"ttpExists(subnet_4_2,'CVE-2010-0490',ie,remoteClient,clientVulnerability,execution)","LEAF",1
+794,796,-1
+788,794,-1
+785,788,-1
+797,"hacl(subnet_4_2,subnet_4_1,winrm,139)","LEAF",1
+785,797,-1
+798,"networkServiceInfo(subnet_4_1,winrm,winrm,139,admin)","LEAF",1
+785,798,-1
+781,785,-1
+799,"RULE 31 (Remote Service Session RDP Hijacking - T1563.002)","AND",0
+799,786,-1
+799,711,-1
+799,593,-1
+800,"hacl(fileServer_4,subnet_4_1,rds,3389)","LEAF",1
+799,800,-1
+801,"networkServiceInfo(subnet_4_1,rds,rds,3389,admin)","LEAF",1
+799,801,-1
+781,799,-1
+802,"execCode(workStation_1,admin)","OR",0
+803,"RULE 14 (Process Injection - T1055)","AND",0
+804,"execCode(workStation_1,user)","OR",0
+805,"RULE 2 (Valid Accounts - T1078)","AND",0
+806,"leakAccount(victim_1_4,workStation_1,user)","LEAF",1
+805,806,-1
+807,"hacl(internet,workStation_1,rpc,100005)","LEAF",1
+805,807,-1
+805,5,-1
+804,805,-1
+803,804,-1
+808,"networkServiceInfo(workStation_1,dnscache,svchost,53,admin)","LEAF",1
+803,808,-1
+809,"ttpExists(workStation_1,dnscache,local,processInjection,privilegeEscalation)","LEAF",1
+803,809,-1
+802,803,-1
+810,"RULE 23 (Command and Scripting Interpreter - Visual Basic - T1059.005)","AND",0
+811,"hacl(fileServer_1,workStation_1,httpd,80)","LEAF",1
+810,811,-1
+812,"ttpExists(workStation_1,'CVE-2010-0483',vbScript,remoteClient,abuseofVBScriptorVBA,execution)","LEAF",1
+810,812,-1
+813,"networkServiceInfo(workStation_1,vbScript,httpd,80,admin)","LEAF",1
+810,813,-1
+810,536,-1
+802,810,-1
+814,"execCode(workStation_10,admin)","OR",0
+815,"RULE 16 (Scheduled Task Job At - T1053.002)","AND",0
+816,"execCode(workStation_10,user)","OR",0
+817,"RULE 33 (Exploitation of Remote Services - T1210)","AND",0
+817,151,-1
+818,"hacl(vpnServer_10,workStation_10,rpc,445)","LEAF",1
+817,818,-1
+819,"networkServiceInfo(workStation_10,rpc,rpc,445,user)","LEAF",1
+817,819,-1
+820,"ttpExists(workStation_10,'CVE-2008-4250',rpc,remoteExploit,remoteServicesExploitation,lateralMovement)","LEAF",1
+817,820,-1
+816,817,-1
+815,816,-1
+821,"networkServiceInfo(workStation_10,scheduled,schtasks,none,admin)","LEAF",1
+815,821,-1
+822,"ttpExists(workStation_10,scheduled,local,scheduledTaskExploit,privilegeEscalation)","LEAF",1
+815,822,-1
+814,815,-1
+823,"RULE 32 (Exploitation of Remote Services - T1210)","AND",0
+823,540,-1
+824,"hacl(fileServer_10,workStation_10,resp,6379)","LEAF",1
+823,824,-1
+825,"networkServiceInfo(workStation_10,redis,resp,6379,admin)","LEAF",1
+823,825,-1
+826,"ttpExists(workStation_10,redis,remoteExploit,remoteServicesExploitation,lateralMovement)","LEAF",1
+823,826,-1
+814,823,-1
+827,"execCode(workStation_11,admin)","OR",0
+828,"RULE 16 (Scheduled Task Job At - T1053.002)","AND",0
+829,"execCode(workStation_11,user)","OR",0
+830,"RULE 33 (Exploitation of Remote Services - T1210)","AND",0
+830,181,-1
+831,"hacl(vpnServer_11,workStation_11,rpc,445)","LEAF",1
+830,831,-1
+832,"networkServiceInfo(workStation_11,rpc,rpc,445,user)","LEAF",1
+830,832,-1
+833,"ttpExists(workStation_11,'CVE-2008-4250',rpc,remoteExploit,remoteServicesExploitation,lateralMovement)","LEAF",1
+830,833,-1
+829,830,-1
+828,829,-1
+834,"networkServiceInfo(workStation_11,scheduled,schtasks,none,admin)","LEAF",1
+828,834,-1
+835,"ttpExists(workStation_11,scheduled,local,scheduledTaskExploit,privilegeEscalation)","LEAF",1
+828,835,-1
+827,828,-1
+836,"RULE 32 (Exploitation of Remote Services - T1210)","AND",0
+836,549,-1
+837,"hacl(fileServer_11,workStation_11,resp,6379)","LEAF",1
+836,837,-1
+838,"networkServiceInfo(workStation_11,redis,resp,6379,admin)","LEAF",1
+836,838,-1
+839,"ttpExists(workStation_11,redis,remoteExploit,remoteServicesExploitation,lateralMovement)","LEAF",1
+836,839,-1
+827,836,-1
+840,"execCode(workStation_12,admin)","OR",0
+841,"RULE 16 (Scheduled Task Job At - T1053.002)","AND",0
+842,"execCode(workStation_12,user)","OR",0
+843,"RULE 33 (Exploitation of Remote Services - T1210)","AND",0
+843,211,-1
+844,"hacl(vpnServer_12,workStation_12,rpc,445)","LEAF",1
+843,844,-1
+845,"networkServiceInfo(workStation_12,rpc,rpc,445,user)","LEAF",1
+843,845,-1
+846,"ttpExists(workStation_12,'CVE-2008-4250',rpc,remoteExploit,remoteServicesExploitation,lateralMovement)","LEAF",1
+843,846,-1
+842,843,-1
+841,842,-1
+847,"networkServiceInfo(workStation_12,scheduled,schtasks,none,admin)","LEAF",1
+841,847,-1
+848,"ttpExists(workStation_12,scheduled,local,scheduledTaskExploit,privilegeEscalation)","LEAF",1
+841,848,-1
+840,841,-1
+849,"RULE 32 (Exploitation of Remote Services - T1210)","AND",0
+849,558,-1
+850,"hacl(fileServer_12,workStation_12,resp,6379)","LEAF",1
+849,850,-1
+851,"networkServiceInfo(workStation_12,redis,resp,6379,admin)","LEAF",1
+849,851,-1
+852,"ttpExists(workStation_12,redis,remoteExploit,remoteServicesExploitation,lateralMovement)","LEAF",1
+849,852,-1
+840,849,-1
+853,"execCode(workStation_13,admin)","OR",0
+854,"RULE 16 (Scheduled Task Job At - T1053.002)","AND",0
+855,"execCode(workStation_13,user)","OR",0
+856,"RULE 33 (Exploitation of Remote Services - T1210)","AND",0
+856,241,-1
+857,"hacl(vpnServer_13,workStation_13,rpc,445)","LEAF",1
+856,857,-1
+858,"networkServiceInfo(workStation_13,rpc,rpc,445,user)","LEAF",1
+856,858,-1
+859,"ttpExists(workStation_13,'CVE-2008-4250',rpc,remoteExploit,remoteServicesExploitation,lateralMovement)","LEAF",1
+856,859,-1
+855,856,-1
+854,855,-1
+860,"networkServiceInfo(workStation_13,scheduled,schtasks,none,admin)","LEAF",1
+854,860,-1
+861,"ttpExists(workStation_13,scheduled,local,scheduledTaskExploit,privilegeEscalation)","LEAF",1
+854,861,-1
+853,854,-1
+862,"RULE 32 (Exploitation of Remote Services - T1210)","AND",0
+862,567,-1
+863,"hacl(fileServer_13,workStation_13,resp,6379)","LEAF",1
+862,863,-1
+864,"networkServiceInfo(workStation_13,redis,resp,6379,admin)","LEAF",1
+862,864,-1
+865,"ttpExists(workStation_13,redis,remoteExploit,remoteServicesExploitation,lateralMovement)","LEAF",1
+862,865,-1
+853,862,-1
+866,"execCode(workStation_14,admin)","OR",0
+867,"RULE 16 (Scheduled Task Job At - T1053.002)","AND",0
+868,"execCode(workStation_14,user)","OR",0
+869,"RULE 33 (Exploitation of Remote Services - T1210)","AND",0
+869,271,-1
+870,"hacl(vpnServer_14,workStation_14,rpc,445)","LEAF",1
+869,870,-1
+871,"networkServiceInfo(workStation_14,rpc,rpc,445,user)","LEAF",1
+869,871,-1
+872,"ttpExists(workStation_14,'CVE-2008-4250',rpc,remoteExploit,remoteServicesExploitation,lateralMovement)","LEAF",1
+869,872,-1
+868,869,-1
+867,868,-1
+873,"networkServiceInfo(workStation_14,scheduled,schtasks,none,admin)","LEAF",1
+867,873,-1
+874,"ttpExists(workStation_14,scheduled,local,scheduledTaskExploit,privilegeEscalation)","LEAF",1
+867,874,-1
+866,867,-1
+875,"RULE 32 (Exploitation of Remote Services - T1210)","AND",0
+875,576,-1
+876,"hacl(fileServer_14,workStation_14,resp,6379)","LEAF",1
+875,876,-1
+877,"networkServiceInfo(workStation_14,redis,resp,6379,admin)","LEAF",1
+875,877,-1
+878,"ttpExists(workStation_14,redis,remoteExploit,remoteServicesExploitation,lateralMovement)","LEAF",1
+875,878,-1
+866,875,-1
+879,"execCode(workStation_2,admin)","OR",0
+880,"RULE 14 (Process Injection - T1055)","AND",0
+881,"execCode(workStation_2,user)","OR",0
+882,"RULE 2 (Valid Accounts - T1078)","AND",0
+883,"leakAccount(victim_2_4,workStation_2,user)","LEAF",1
+882,883,-1
+884,"hacl(internet,workStation_2,rpc,100005)","LEAF",1
+882,884,-1
+882,5,-1
+881,882,-1
+880,881,-1
+885,"networkServiceInfo(workStation_2,dnscache,svchost,53,admin)","LEAF",1
+880,885,-1
+886,"ttpExists(workStation_2,dnscache,local,processInjection,privilegeEscalation)","LEAF",1
+880,886,-1
+879,880,-1
+887,"RULE 23 (Command and Scripting Interpreter - Visual Basic - T1059.005)","AND",0
+888,"hacl(fileServer_2,workStation_2,httpd,80)","LEAF",1
+887,888,-1
+889,"ttpExists(workStation_2,'CVE-2010-0483',vbScript,remoteClient,abuseofVBScriptorVBA,execution)","LEAF",1
+887,889,-1
+890,"networkServiceInfo(workStation_2,vbScript,httpd,80,admin)","LEAF",1
+887,890,-1
+887,585,-1
+879,887,-1
+891,"execCode(workStation_3,admin)","OR",0
+892,"RULE 14 (Process Injection - T1055)","AND",0
+893,"execCode(workStation_3,user)","OR",0
+894,"RULE 2 (Valid Accounts - T1078)","AND",0
+895,"leakAccount(victim_3_4,workStation_3,user)","LEAF",1
+894,895,-1
+896,"hacl(internet,workStation_3,rpc,100005)","LEAF",1
+894,896,-1
+894,5,-1
+893,894,-1
+892,893,-1
+897,"networkServiceInfo(workStation_3,dnscache,svchost,53,admin)","LEAF",1
+892,897,-1
+898,"ttpExists(workStation_3,dnscache,local,processInjection,privilegeEscalation)","LEAF",1
+892,898,-1
+891,892,-1
+899,"RULE 23 (Command and Scripting Interpreter - Visual Basic - T1059.005)","AND",0
+900,"hacl(fileServer_3,workStation_3,httpd,80)","LEAF",1
+899,900,-1
+901,"ttpExists(workStation_3,'CVE-2010-0483',vbScript,remoteClient,abuseofVBScriptorVBA,execution)","LEAF",1
+899,901,-1
+902,"networkServiceInfo(workStation_3,vbScript,httpd,80,admin)","LEAF",1
+899,902,-1
+899,589,-1
+891,899,-1
+903,"execCode(workStation_4,admin)","OR",0
+904,"RULE 14 (Process Injection - T1055)","AND",0
+905,"execCode(workStation_4,user)","OR",0
+906,"RULE 2 (Valid Accounts - T1078)","AND",0
+907,"leakAccount(victim_4_4,workStation_4,user)","LEAF",1
+906,907,-1
+908,"hacl(internet,workStation_4,rpc,100005)","LEAF",1
+906,908,-1
+906,5,-1
+905,906,-1
+904,905,-1
+909,"networkServiceInfo(workStation_4,dnscache,svchost,53,admin)","LEAF",1
+904,909,-1
+910,"ttpExists(workStation_4,dnscache,local,processInjection,privilegeEscalation)","LEAF",1
+904,910,-1
+903,904,-1
+911,"RULE 23 (Command and Scripting Interpreter - Visual Basic - T1059.005)","AND",0
+912,"hacl(fileServer_4,workStation_4,httpd,80)","LEAF",1
+911,912,-1
+913,"ttpExists(workStation_4,'CVE-2010-0483',vbScript,remoteClient,abuseofVBScriptorVBA,execution)","LEAF",1
+911,913,-1
+914,"networkServiceInfo(workStation_4,vbScript,httpd,80,admin)","LEAF",1
+911,914,-1
+911,593,-1
+903,911,-1
+915,"execCode(workStation_5,admin)","OR",0
+916,"RULE 16 (Scheduled Task Job At - T1053.002)","AND",0
+917,"execCode(workStation_5,user)","OR",0
+918,"RULE 33 (Exploitation of Remote Services - T1210)","AND",0
+918,301,-1
+919,"hacl(vpnServer_5,workStation_5,rpc,445)","LEAF",1
+918,919,-1
+920,"networkServiceInfo(workStation_5,rpc,rpc,445,user)","LEAF",1
+918,920,-1
+921,"ttpExists(workStation_5,'CVE-2008-4250',rpc,remoteExploit,remoteServicesExploitation,lateralMovement)","LEAF",1
+918,921,-1
+917,918,-1
+916,917,-1
+922,"networkServiceInfo(workStation_5,scheduled,schtasks,none,admin)","LEAF",1
+916,922,-1
+923,"ttpExists(workStation_5,scheduled,local,scheduledTaskExploit,privilegeEscalation)","LEAF",1
+916,923,-1
+915,916,-1
+924,"RULE 32 (Exploitation of Remote Services - T1210)","AND",0
+924,597,-1
+925,"hacl(fileServer_5,workStation_5,resp,6379)","LEAF",1
+924,925,-1
+926,"networkServiceInfo(workStation_5,redis,resp,6379,admin)","LEAF",1
+924,926,-1
+927,"ttpExists(workStation_5,redis,remoteExploit,remoteServicesExploitation,lateralMovement)","LEAF",1
+924,927,-1
+915,924,-1
+928,"execCode(workStation_6,admin)","OR",0
+929,"RULE 16 (Scheduled Task Job At - T1053.002)","AND",0
+930,"execCode(workStation_6,user)","OR",0
+931,"RULE 33 (Exploitation of Remote Services - T1210)","AND",0
+931,331,-1
+932,"hacl(vpnServer_6,workStation_6,rpc,445)","LEAF",1
+931,932,-1
+933,"networkServiceInfo(workStation_6,rpc,rpc,445,user)","LEAF",1
+931,933,-1
+934,"ttpExists(workStation_6,'CVE-2008-4250',rpc,remoteExploit,remoteServicesExploitation,lateralMovement)","LEAF",1
+931,934,-1
+930,931,-1
+929,930,-1
+935,"networkServiceInfo(workStation_6,scheduled,schtasks,none,admin)","LEAF",1
+929,935,-1
+936,"ttpExists(workStation_6,scheduled,local,scheduledTaskExploit,privilegeEscalation)","LEAF",1
+929,936,-1
+928,929,-1
+937,"RULE 32 (Exploitation of Remote Services - T1210)","AND",0
+937,606,-1
+938,"hacl(fileServer_6,workStation_6,resp,6379)","LEAF",1
+937,938,-1
+939,"networkServiceInfo(workStation_6,redis,resp,6379,admin)","LEAF",1
+937,939,-1
+940,"ttpExists(workStation_6,redis,remoteExploit,remoteServicesExploitation,lateralMovement)","LEAF",1
+937,940,-1
+928,937,-1
+941,"execCode(workStation_7,admin)","OR",0
+942,"RULE 16 (Scheduled Task Job At - T1053.002)","AND",0
+943,"execCode(workStation_7,user)","OR",0
+944,"RULE 33 (Exploitation of Remote Services - T1210)","AND",0
+944,361,-1
+945,"hacl(vpnServer_7,workStation_7,rpc,445)","LEAF",1
+944,945,-1
+946,"networkServiceInfo(workStation_7,rpc,rpc,445,user)","LEAF",1
+944,946,-1
+947,"ttpExists(workStation_7,'CVE-2008-4250',rpc,remoteExploit,remoteServicesExploitation,lateralMovement)","LEAF",1
+944,947,-1
+943,944,-1
+942,943,-1
+948,"networkServiceInfo(workStation_7,scheduled,schtasks,none,admin)","LEAF",1
+942,948,-1
+949,"ttpExists(workStation_7,scheduled,local,scheduledTaskExploit,privilegeEscalation)","LEAF",1
+942,949,-1
+941,942,-1
+950,"RULE 32 (Exploitation of Remote Services - T1210)","AND",0
+950,615,-1
+951,"hacl(fileServer_7,workStation_7,resp,6379)","LEAF",1
+950,951,-1
+952,"networkServiceInfo(workStation_7,redis,resp,6379,admin)","LEAF",1
+950,952,-1
+953,"ttpExists(workStation_7,redis,remoteExploit,remoteServicesExploitation,lateralMovement)","LEAF",1
+950,953,-1
+941,950,-1
+954,"execCode(workStation_8,admin)","OR",0
+955,"RULE 16 (Scheduled Task Job At - T1053.002)","AND",0
+956,"execCode(workStation_8,user)","OR",0
+957,"RULE 33 (Exploitation of Remote Services - T1210)","AND",0
+957,391,-1
+958,"hacl(vpnServer_8,workStation_8,rpc,445)","LEAF",1
+957,958,-1
+959,"networkServiceInfo(workStation_8,rpc,rpc,445,user)","LEAF",1
+957,959,-1
+960,"ttpExists(workStation_8,'CVE-2008-4250',rpc,remoteExploit,remoteServicesExploitation,lateralMovement)","LEAF",1
+957,960,-1
+956,957,-1
+955,956,-1
+961,"networkServiceInfo(workStation_8,scheduled,schtasks,none,admin)","LEAF",1
+955,961,-1
+962,"ttpExists(workStation_8,scheduled,local,scheduledTaskExploit,privilegeEscalation)","LEAF",1
+955,962,-1
+954,955,-1
+963,"RULE 32 (Exploitation of Remote Services - T1210)","AND",0
+963,624,-1
+964,"hacl(fileServer_8,workStation_8,resp,6379)","LEAF",1
+963,964,-1
+965,"networkServiceInfo(workStation_8,redis,resp,6379,admin)","LEAF",1
+963,965,-1
+966,"ttpExists(workStation_8,redis,remoteExploit,remoteServicesExploitation,lateralMovement)","LEAF",1
+963,966,-1
+954,963,-1
+967,"execCode(workStation_9,admin)","OR",0
+968,"RULE 16 (Scheduled Task Job At - T1053.002)","AND",0
+969,"execCode(workStation_9,user)","OR",0
+970,"RULE 33 (Exploitation of Remote Services - T1210)","AND",0
+970,421,-1
+971,"hacl(vpnServer_9,workStation_9,rpc,445)","LEAF",1
+970,971,-1
+972,"networkServiceInfo(workStation_9,rpc,rpc,445,user)","LEAF",1
+970,972,-1
+973,"ttpExists(workStation_9,'CVE-2008-4250',rpc,remoteExploit,remoteServicesExploitation,lateralMovement)","LEAF",1
+970,973,-1
+969,970,-1
+968,969,-1
+974,"networkServiceInfo(workStation_9,scheduled,schtasks,none,admin)","LEAF",1
+968,974,-1
+975,"ttpExists(workStation_9,scheduled,local,scheduledTaskExploit,privilegeEscalation)","LEAF",1
+968,975,-1
+967,968,-1
+976,"RULE 32 (Exploitation of Remote Services - T1210)","AND",0
+976,633,-1
+977,"hacl(fileServer_9,workStation_9,resp,6379)","LEAF",1
+976,977,-1
+978,"networkServiceInfo(workStation_9,redis,resp,6379,admin)","LEAF",1
+976,978,-1
+979,"ttpExists(workStation_9,redis,remoteExploit,remoteServicesExploitation,lateralMovement)","LEAF",1
+976,979,-1
+967,976,-1

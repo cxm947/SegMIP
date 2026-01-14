@@ -1,0 +1,13 @@
+{
+  "constraints": {
+    "global": {
+      "resource_budget":10,
+      "common_expert_ratio": 0,
+      "host_honeypot_cost": 2,
+      "service_honeypot_cost": 1,
+      "min_host_honeypots": 0,
+      "min_service_honeypots": 0,
+      "max_changes": 5
+    }
+  }
+}

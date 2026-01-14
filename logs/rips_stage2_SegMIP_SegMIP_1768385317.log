@@ -1,0 +1,5 @@
+2026-01-14 18:08:37 | build_data | cand=38, pos_w=38, max_w=0.08445023699597547, budget=10, min_host=0, min_svc=0
+2026-01-14 18:08:37 | solve-start | cand=38, budget=10, min_host=0, min_service=0, cer=0.5
+2026-01-14 18:08:37 | domain-after-shrink | cand_all=38
+2026-01-14 18:08:37 | dynamic-begin | Krem=5, prev_cost=10, domain=38
+2026-01-14 18:08:37 | dynamic-end | obj=0.24537157865333992, pct=0.0, sol_len=10, Krem_final=1, used_changes=4, cost=10/10

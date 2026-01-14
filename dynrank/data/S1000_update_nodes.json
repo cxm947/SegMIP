@@ -1,0 +1,492 @@
+{
+  "nodes": {
+    "20001": {
+        "node_id": 20001,
+        "description": "RULE 32 (Exploitation of Remote Services - T1210)",
+        "node_type": "AND",
+        "children": [
+            152
+        ],
+        "parents": [
+            163
+        ],
+        "host_name": "docker_10",
+        "description1": null,
+        "depth": 1,
+        "riskValue": 0.9156608,
+        "riskValue2": 0.9156608,
+        "network_zone": "external"
+    },
+    "20002": {
+        "node_id": 20002,
+        "description": "RULE 32 (Exploitation of Remote Services - T1210)",
+        "node_type": "AND",
+        "children": [
+            182
+        ],
+        "parents": [
+            193
+        ],
+        "host_name": "docker_11",
+        "description1": null,
+        "depth": 1,
+        "riskValue": 0.9156608,
+        "riskValue2": 0.9156608,
+        "network_zone": "external"
+    },
+    "20003": {
+        "node_id": 20003,
+        "description": "RULE 32 (Exploitation of Remote Services - T1210)",
+        "node_type": "AND",
+        "children": [
+            212
+        ],
+        "parents": [
+            223
+        ],
+        "host_name": "docker_12",
+        "description1": null,
+        "depth": 1,
+        "riskValue": 0.9156608,
+        "riskValue2": 0.9156608,
+        "network_zone": "external"
+    },
+    "20004": {
+        "node_id": 20004,
+        "description": "RULE 32 (Exploitation of Remote Services - T1210)",
+        "node_type": "AND",
+        "children": [
+            242
+        ],
+        "parents": [
+            253
+        ],
+        "host_name": "docker_13",
+        "description1": null,
+        "depth": 1,
+        "riskValue": 0.9156608,
+        "riskValue2": 0.9156608,
+        "network_zone": "external"
+    },
+    "20005": {
+        "node_id": 20005,
+        "description": "RULE 32 (Exploitation of Remote Services - T1210)",
+        "node_type": "AND",
+        "children": [
+            272
+        ],
+        "parents": [
+            283
+        ],
+        "host_name": "docker_14",
+        "description1": null,
+        "depth": 1,
+        "riskValue": 0.9156608,
+        "riskValue2": 0.9156608,
+        "network_zone": "external"
+    },
+    "20006": {
+        "node_id": 20006,
+        "description": "RULE 32 (Exploitation of Remote Services - T1210)",
+        "node_type": "AND",
+        "children": [
+            302
+        ],
+        "parents": [
+            313
+        ],
+        "host_name": "docker_5",
+        "description1": null,
+        "depth": 1,
+        "riskValue": 0.9156608,
+        "riskValue2": 0.9156608,
+        "network_zone": "external"
+    },
+    "20007": {
+        "node_id": 20007,
+        "description": "RULE 32 (Exploitation of Remote Services - T1210)",
+        "node_type": "AND",
+        "children": [
+            332
+        ],
+        "parents": [
+            343
+        ],
+        "host_name": "docker_6",
+        "description1": null,
+        "depth": 1,
+        "riskValue": 0.9156608,
+        "riskValue2": 0.9156608,
+        "network_zone": "external"
+    },
+    "20008": {
+        "node_id": 20008,
+        "description": "RULE 32 (Exploitation of Remote Services - T1210)",
+        "node_type": "AND",
+        "children": [
+            362
+        ],
+        "parents": [
+            373
+        ],
+        "host_name": "docker_7",
+        "description1": null,
+        "depth": 1,
+        "riskValue": 0.9156608,
+        "riskValue2": 0.9156608,
+        "network_zone": "external"
+    },
+    "20009": {
+        "node_id": 20009,
+        "description": "RULE 32 (Exploitation of Remote Services - T1210)",
+        "node_type": "AND",
+        "children": [
+            392
+        ],
+        "parents": [
+            403
+        ],
+        "host_name": "docker_8",
+        "description1": null,
+        "depth": 1,
+        "riskValue": 0.9156608,
+        "riskValue2": 0.9156608,
+        "network_zone": "external"
+    },
+    "20010": {
+        "node_id": 20010,
+        "description": "RULE 32 (Exploitation of Remote Services - T1210)",
+        "node_type": "AND",
+        "children": [
+            422
+        ],
+        "parents": [
+            433
+        ],
+        "host_name": "docker_9",
+        "description1": null,
+        "depth": 1,
+        "riskValue": 0.9156608,
+        "riskValue2": 0.9156608,
+        "network_zone": "external"
+    },
+    "20011": {
+        "node_id": 20011,
+        "description": "RULE 4 (Exploit Public-Facing Application - T1190)",
+        "node_type": "AND",
+        "children": [
+            652
+        ],
+        "parents": [
+            532
+        ],
+        "host_name": "dataHistorian_9",
+        "description1": null,
+        "depth": 2,
+        "riskValue": 0.8729984,
+        "riskValue2": 0.8729984,
+        "network_zone": "internal"
+    },
+    "20012": {
+        "node_id": 20012,
+        "description": "RULE 4 (Exploit Public-Facing Application - T1190)",
+        "node_type": "AND",
+        "children": [
+            671
+        ],
+        "parents": [
+            527
+        ],
+        "host_name": "dataHistorian_8",
+        "description1": null,
+        "depth": 2,
+        "riskValue": 0.8729984,
+        "riskValue2": 0.8729984,
+        "network_zone": "internal"
+    },
+    "20013": {
+        "node_id": 20013,
+        "description": "RULE 4 (Exploit Public-Facing Application - T1190)",
+        "node_type": "AND",
+        "children": [
+            690
+        ],
+        "parents": [
+            522
+        ],
+        "host_name": "dataHistorian_7",
+        "description1": null,
+        "depth": 2,
+        "riskValue": 0.8729984,
+        "riskValue2": 0.8729984,
+        "network_zone": "internal"
+    },
+    "20014": {
+        "node_id": 20014,
+        "description": "RULE 4 (Exploit Public-Facing Application - T1190)",
+        "node_type": "AND",
+        "children": [
+            709
+        ],
+        "parents": [
+            517
+        ],
+        "host_name": "dataHistorian_6",
+        "description1": null,
+        "depth": 2,
+        "riskValue": 0.8729984,
+        "riskValue2": 0.8729984,
+        "network_zone": "internal"
+    },
+    "20015": {
+        "node_id": 20015,
+        "description": "RULE 4 (Exploit Public-Facing Application - T1190)",
+        "node_type": "AND",
+        "children": [
+            652
+        ],
+        "parents": [
+            512
+        ],
+        "host_name": "dataHistorian_5",
+        "description1": null,
+        "depth": 2,
+        "riskValue": 0.8729984,
+        "riskValue2": 0.8729984,
+        "network_zone": "internal"
+    },
+    "20016": {
+        "node_id": 20016,
+        "description": "RULE 4 (Exploit Public-Facing Application - T1190)",
+        "node_type": "AND",
+        "children": [
+            671
+        ],
+        "parents": [
+            507
+        ],
+        "host_name": "dataHistorian_14",
+        "description1": null,
+        "depth": 2,
+        "riskValue": 0.8729984,
+        "riskValue2": 0.8729984,
+        "network_zone": "internal"
+    },
+    "20017": {
+        "node_id": 20017,
+        "description": "RULE 4 (Exploit Public-Facing Application - T1190)",
+        "node_type": "AND",
+        "children": [
+            690
+        ],
+        "parents": [
+            502
+        ],
+        "host_name": "dataHistorian_13",
+        "description1": null,
+        "depth": 2,
+        "riskValue": 0.8729984,
+        "riskValue2": 0.8729984,
+        "network_zone": "internal"
+    },
+    "20018": {
+        "node_id": 20018,
+        "description": "RULE 4 (Exploit Public-Facing Application - T1190)",
+        "node_type": "AND",
+        "children": [
+            709
+        ],
+        "parents": [
+            497
+        ],
+        "host_name": "dataHistorian_12",
+        "description1": null,
+        "depth": 2,
+        "riskValue": 0.8729984,
+        "riskValue2": 0.8729984,
+        "network_zone": "internal"
+    }
+  },
+  "edges": [
+    {
+      "source": 20001,
+      "destination": 152,
+      "type": "and_to_and"
+    },
+    {
+      "source": 163,
+      "destination": 20001,
+      "type": "and_to_and"
+    },
+    {
+      "source": 20002,
+      "destination": 182,
+      "type": "and_to_and"
+    },
+    {
+      "source": 193,
+      "destination": 20002,
+      "type": "and_to_and"
+    },
+    {
+      "source": 20003,
+      "destination": 212,
+      "type": "and_to_and"
+    },
+    {
+      "source": 223,
+      "destination": 20003,
+      "type": "and_to_and"
+    },
+    {
+      "source": 20004,
+      "destination": 242,
+      "type": "and_to_and"
+    },
+    {
+      "source": 253,
+      "destination": 20004,
+      "type": "and_to_and"
+    },
+    {
+      "source": 20005,
+      "destination": 272,
+      "type": "and_to_and"
+    },
+    {
+      "source": 283,
+      "destination": 20005,
+      "type": "and_to_and"
+    },
+    {
+      "source": 20006,
+      "destination": 302,
+      "type": "and_to_and"
+    },
+    {
+      "source": 313,
+      "destination": 20006,
+      "type": "and_to_and"
+    },
+    {
+      "source": 20007,
+      "destination": 332,
+      "type": "and_to_and"
+    },
+    {
+      "source": 343,
+      "destination": 20007,
+      "type": "and_to_and"
+    },
+    {
+      "source": 20008,
+      "destination": 362,
+      "type": "and_to_and"
+    },
+    {
+      "source": 373,
+      "destination": 20008,
+      "type": "and_to_and"
+    },
+    {
+      "source": 20009,
+      "destination": 392,
+      "type": "and_to_and"
+    },
+    {
+      "source": 403,
+      "destination": 20009,
+      "type": "and_to_and"
+    },
+    {
+      "source": 20010,
+      "destination": 422,
+      "type": "and_to_and"
+    },
+    {
+      "source": 433,
+      "destination": 20010,
+      "type": "and_to_and"
+    },
+    {
+      "source": 20011,
+      "destination": 652,
+      "type": "and_to_and"
+    },
+    {
+      "source": 532,
+      "destination": 20011,
+      "type": "and_to_and"
+    },
+    {
+      "source": 20012,
+      "destination": 671,
+      "type": "and_to_and"
+    },
+    {
+      "source": 527,
+      "destination": 20012,
+      "type": "and_to_and"
+    },
+    {
+      "source": 20013,
+      "destination": 690,
+      "type": "and_to_and"
+    },
+    {
+      "source": 522,
+      "destination": 20013,
+      "type": "and_to_and"
+    },
+    {
+      "source": 20014,
+      "destination": 709,
+      "type": "and_to_and"
+    },
+    {
+      "source": 517,
+      "destination": 20014,
+      "type": "and_to_and"
+    },
+    {
+      "source": 20015,
+      "destination": 652,
+      "type": "and_to_and"
+    },
+    {
+      "source": 512,
+      "destination": 20015,
+      "type": "and_to_and"
+    },
+    {
+      "source": 20016,
+      "destination": 671,
+      "type": "and_to_and"
+    },
+    {
+      "source": 507,
+      "destination": 20016,
+      "type": "and_to_and"
+    },
+    {
+      "source": 20017,
+      "destination": 690,
+      "type": "and_to_and"
+    },
+    {
+      "source": 502,
+      "destination": 20017,
+      "type": "and_to_and"
+    },
+    {
+      "source": 20018,
+      "destination": 709,
+      "type": "and_to_and"
+    },
+    {
+      "source": 497,
+      "destination": 20018,
+      "type": "and_to_and"
+    }
+  ]
+}

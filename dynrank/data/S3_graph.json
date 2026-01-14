@@ -1,0 +1,3008 @@
+{
+    "nodes": {
+        "1": {
+            "node_id": "1",
+            "description": "attackVectorInjection(citrixServer,user,httpd,80)",
+            "node_type": "OR",
+            "host_name": "citrixServer",
+            "depth": 1,
+            "riskValue": 1.0,
+            "riskValue2": 1.0,
+            "children": [
+                55
+            ],
+            "parents": [
+                2
+            ],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "10": {
+            "node_id": "10",
+            "description": "attackVectorInjection(fileServer_1,user,smb,445)",
+            "node_type": "OR",
+            "host_name": "fileServer_1",
+            "depth": 1,
+            "riskValue": 1.0,
+            "riskValue2": 1.0,
+            "children": [
+                66
+            ],
+            "parents": [
+                11
+            ],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "100": {
+            "node_id": "100",
+            "description": "networkServiceInfo(subnet_1_1,vbScript,httpd,80,admin)",
+            "node_type": "LEAF",
+            "host_name": "subnet_1_1",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                98
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "101": {
+            "node_id": "101",
+            "description": "RULE 27 (Remote Services - Windows Remote Management - T1021.006)",
+            "node_type": "AND",
+            "host_name": "subnet_1_1",
+            "depth": 3,
+            "riskValue": 0.29800384030043864,
+            "riskValue2": 0.29800384030043864,
+            "children": [
+                97
+            ],
+            "parents": [
+                102,
+                90,
+                103,
+                104,
+                113,
+                114
+            ],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "102": {
+            "node_id": "102",
+            "description": "hasAccount(subnet_1_1,user1,xige1234,admin)",
+            "node_type": "LEAF",
+            "host_name": "subnet_1_1",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                101,
+                115
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "103": {
+            "node_id": "103",
+            "description": "isFirewall(subnet_1_1,flase)",
+            "node_type": "LEAF",
+            "host_name": "subnet_1_1",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                101
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "104": {
+            "node_id": "104",
+            "description": "execCode(subnet_1_2,admin)",
+            "node_type": "OR",
+            "host_name": "subnet_1_2",
+            "depth": 2,
+            "riskValue": 0.45793827400000003,
+            "riskValue2": 0.45793827400000003,
+            "children": [
+                101
+            ],
+            "parents": [
+                105,
+                110
+            ],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "105": {
+            "node_id": "105",
+            "description": "RULE 27 (Remote Services - Windows Remote Management - T1021.006)",
+            "node_type": "AND",
+            "host_name": "subnet_1_2",
+            "depth": 2,
+            "riskValue": 0.4022631085210197,
+            "riskValue2": 0.4022631085210197,
+            "children": [
+                104
+            ],
+            "parents": [
+                106,
+                90,
+                107,
+                65,
+                108,
+                109
+            ],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "106": {
+            "node_id": "106",
+            "description": "hasAccount(subnet_1_2,user1,xige1234,admin)",
+            "node_type": "LEAF",
+            "host_name": "subnet_1_2",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                105
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "107": {
+            "node_id": "107",
+            "description": "isFirewall(subnet_1_2,flase)",
+            "node_type": "LEAF",
+            "host_name": "subnet_1_2",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                105
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "108": {
+            "node_id": "108",
+            "description": "hacl(fileServer_1,subnet_1_2,winrm,139)",
+            "node_type": "LEAF",
+            "host_name": "fileServer_1",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                105
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "109": {
+            "node_id": "109",
+            "description": "networkServiceInfo(subnet_1_2,winrm,winrm,139,admin)",
+            "node_type": "LEAF",
+            "host_name": "subnet_1_2",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                105
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "11": {
+            "node_id": "11",
+            "description": "RULE 0 (Insecure Operations Leading to Attack Vector Injection)",
+            "node_type": "AND",
+            "host_name": "fileServer_1",
+            "depth": 1,
+            "riskValue": 1.0,
+            "riskValue2": 1.0,
+            "children": [
+                10
+            ],
+            "parents": [
+                12,
+                13,
+                5
+            ],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "110": {
+            "node_id": "110",
+            "description": "RULE 8 (Exploitation for Client Execution internet - T1203)",
+            "node_type": "AND",
+            "host_name": "subnet_1_2",
+            "depth": 1,
+            "riskValue": 0.45793827400000003,
+            "riskValue2": 0.45793827400000003,
+            "children": [
+                104
+            ],
+            "parents": [
+                18,
+                111,
+                112
+            ],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "111": {
+            "node_id": "111",
+            "description": "networkServiceInfo(subnet_1_2,ie,httpd,80,admin)",
+            "node_type": "LEAF",
+            "host_name": "subnet_1_2",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                110
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "112": {
+            "node_id": "112",
+            "description": "ttpExists(subnet_1_2,'CVE-2010-0490',ie,remoteClient,clientVulnerability,execution)",
+            "node_type": "LEAF",
+            "host_name": "subnet_1_2",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                110
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "113": {
+            "node_id": "113",
+            "description": "hacl(subnet_1_2,subnet_1_1,winrm,139)",
+            "node_type": "LEAF",
+            "host_name": "subnet_1_2",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                101
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "114": {
+            "node_id": "114",
+            "description": "networkServiceInfo(subnet_1_1,winrm,winrm,139,admin)",
+            "node_type": "LEAF",
+            "host_name": "subnet_1_1",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                101
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "115": {
+            "node_id": "115",
+            "description": "RULE 30 (Remote Service Session RDP Hijacking - T1563.002)",
+            "node_type": "AND",
+            "host_name": "subnet_1_1",
+            "depth": 2,
+            "riskValue": 0.3217036140096819,
+            "riskValue2": 0.3217036140096819,
+            "children": [
+                97
+            ],
+            "parents": [
+                102,
+                90,
+                65,
+                116,
+                117
+            ],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "116": {
+            "node_id": "116",
+            "description": "hacl(fileServer_1,subnet_1_1,rds,3389)",
+            "node_type": "LEAF",
+            "host_name": "fileServer_1",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                115
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "117": {
+            "node_id": "117",
+            "description": "networkServiceInfo(subnet_1_1,rds,rds,3389,admin)",
+            "node_type": "LEAF",
+            "host_name": "subnet_1_1",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                115
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "118": {
+            "node_id": "118",
+            "description": "execCode(workStation_1,admin)",
+            "node_type": "OR",
+            "host_name": "workStation_1",
+            "depth": 2,
+            "riskValue": 0.5073632,
+            "riskValue2": 0.5073632,
+            "children": [],
+            "parents": [
+                119,
+                126
+            ],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "119": {
+            "node_id": "119",
+            "description": "RULE 14 (Process Injection - T1055)",
+            "node_type": "AND",
+            "host_name": "workStation_1",
+            "depth": 1,
+            "riskValue": 0.5073632,
+            "riskValue2": 0.5073632,
+            "children": [
+                118
+            ],
+            "parents": [
+                120,
+                124,
+                125
+            ],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "12": {
+            "node_id": "12",
+            "description": "hacl(internet,fileServer_1,smb,445)",
+            "node_type": "LEAF",
+            "host_name": "internet",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                11
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "120": {
+            "node_id": "120",
+            "description": "execCode(workStation_1,user)",
+            "node_type": "OR",
+            "host_name": "workStation_1",
+            "depth": 1,
+            "riskValue": 0.5681632,
+            "riskValue2": 0.5681632,
+            "children": [
+                119
+            ],
+            "parents": [
+                121
+            ],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "121": {
+            "node_id": "121",
+            "description": "RULE 2 (Valid Accounts - T1078)",
+            "node_type": "AND",
+            "host_name": "workStation_1",
+            "depth": 1,
+            "riskValue": 0.5681632,
+            "riskValue2": 0.5681632,
+            "children": [
+                120
+            ],
+            "parents": [
+                122,
+                123,
+                5
+            ],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "122": {
+            "node_id": "122",
+            "description": "leakAccount(victim_1_4,workStation_1,user)",
+            "node_type": "LEAF",
+            "host_name": "workStation_1",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                121
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "123": {
+            "node_id": "123",
+            "description": "hacl(internet,workStation_1,rpc,100005)",
+            "node_type": "LEAF",
+            "host_name": "internet",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                121
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "124": {
+            "node_id": "124",
+            "description": "networkServiceInfo(workStation_1,dnscache,svchost,53,admin)",
+            "node_type": "LEAF",
+            "host_name": "workStation_1",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                119
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "125": {
+            "node_id": "125",
+            "description": "ttpExists(workStation_1,dnscache,local,processInjection,privilegeEscalation)",
+            "node_type": "LEAF",
+            "host_name": "workStation_1",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                119
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "126": {
+            "node_id": "126",
+            "description": "RULE 22 (Command and Scripting Interpreter - Visual Basic - T1059.005)",
+            "node_type": "AND",
+            "host_name": "workStation_1",
+            "depth": 2,
+            "riskValue": 0.4985694772096431,
+            "riskValue2": 0.4985694772096431,
+            "children": [
+                118
+            ],
+            "parents": [
+                127,
+                128,
+                129,
+                65
+            ],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "127": {
+            "node_id": "127",
+            "description": "hacl(fileServer_1,workStation_1,httpd,80)",
+            "node_type": "LEAF",
+            "host_name": "fileServer_1",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                126
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "128": {
+            "node_id": "128",
+            "description": "ttpExists(workStation_1,'CVE-2010-0483',vbScript,remoteClient,abuseofVBScriptorVBA,execution)",
+            "node_type": "LEAF",
+            "host_name": "workStation_1",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                126
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "129": {
+            "node_id": "129",
+            "description": "networkServiceInfo(workStation_1,vbScript,httpd,80,admin)",
+            "node_type": "LEAF",
+            "host_name": "workStation_1",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                126
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "13": {
+            "node_id": "13",
+            "description": "inCompetent(victim_1_3,fileServer_1,user)",
+            "node_type": "LEAF",
+            "host_name": "fileServer_1",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                11
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "130": {
+            "node_id": "130",
+            "description": "execCode(workStation_2,admin)",
+            "node_type": "OR",
+            "host_name": "workStation_2",
+            "depth": 4,
+            "riskValue": 0.25563558199397984,
+            "riskValue2": 0.25563558199397984,
+            "children": [],
+            "parents": [
+                131,
+                139
+            ],
+            "description1": null,
+            "network_zone": "internal"
+        },
+        "131": {
+            "node_id": "131",
+            "description": "RULE 16 (Scheduled Task Job At - T1053.002)",
+            "node_type": "AND",
+            "host_name": "workStation_2",
+            "depth": 3,
+            "riskValue": 0.25563558199397984,
+            "riskValue2": 0.25563558199397984,
+            "children": [
+                130
+            ],
+            "parents": [
+                132,
+                137,
+                138
+            ],
+            "description1": null,
+            "network_zone": "internal"
+        },
+        "132": {
+            "node_id": "132",
+            "description": "execCode(workStation_2,user)",
+            "node_type": "OR",
+            "host_name": "workStation_2",
+            "depth": 3,
+            "riskValue": 0.2283788659174232,
+            "riskValue2": 0.2283788659174232,
+            "children": [
+                131
+            ],
+            "parents": [
+                133
+            ],
+            "description1": null,
+            "network_zone": "internal"
+        },
+        "133": {
+            "node_id": "133",
+            "description": "RULE 32 (Exploitation of Remote Services - T1210)",
+            "node_type": "AND",
+            "host_name": "workStation_2",
+            "depth": 3,
+            "riskValue": 0.2283788659174232,
+            "riskValue2": 0.2283788659174232,
+            "children": [
+                132
+            ],
+            "parents": [
+                31,
+                134,
+                135,
+                136
+            ],
+            "description1": null,
+            "network_zone": "internal"
+        },
+        "134": {
+            "node_id": "134",
+            "description": "hacl(vpnServer_2,workStation_2,rpc,445)",
+            "node_type": "LEAF",
+            "host_name": "vpnServer_2",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                133
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "135": {
+            "node_id": "135",
+            "description": "networkServiceInfo(workStation_2,rpc,rpc,445,user)",
+            "node_type": "LEAF",
+            "host_name": "workStation_2",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                133
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "internal"
+        },
+        "136": {
+            "node_id": "136",
+            "description": "ttpExists(workStation_2,'CVE-2008-4250',rpc,remoteExploit,remoteServicesExploitation,lateralMovement)",
+            "node_type": "LEAF",
+            "host_name": "workStation_2",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                133
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "internal"
+        },
+        "137": {
+            "node_id": "137",
+            "description": "networkServiceInfo(workStation_2,scheduled,schtasks,none,admin)",
+            "node_type": "LEAF",
+            "host_name": "workStation_2",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                131
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "internal"
+        },
+        "138": {
+            "node_id": "138",
+            "description": "ttpExists(workStation_2,scheduled,local,scheduledTaskExploit,privilegeEscalation)",
+            "node_type": "LEAF",
+            "host_name": "workStation_2",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                131
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "internal"
+        },
+        "139": {
+            "node_id": "139",
+            "description": "RULE 31 (Exploitation of Remote Services - T1210)",
+            "node_type": "AND",
+            "host_name": "workStation_2",
+            "depth": 4,
+            "riskValue": 0.16918722509025408,
+            "riskValue2": 0.16918722509025408,
+            "children": [
+                130
+            ],
+            "parents": [
+                69,
+                140,
+                141,
+                142
+            ],
+            "description1": null,
+            "network_zone": "internal"
+        },
+        "14": {
+            "node_id": "14",
+            "description": "attackVectorInjection(subnet_1_1,user,httpd,80)",
+            "node_type": "OR",
+            "host_name": "subnet_1_1",
+            "depth": 1,
+            "riskValue": 1.0,
+            "riskValue2": 1.0,
+            "children": [
+                98
+            ],
+            "parents": [
+                15
+            ],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "140": {
+            "node_id": "140",
+            "description": "hacl(fileServer_2,workStation_2,resp,6379)",
+            "node_type": "LEAF",
+            "host_name": "fileServer_2",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                139
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "internal"
+        },
+        "141": {
+            "node_id": "141",
+            "description": "networkServiceInfo(workStation_2,redis,resp,6379,admin)",
+            "node_type": "LEAF",
+            "host_name": "workStation_2",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                139
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "internal"
+        },
+        "142": {
+            "node_id": "142",
+            "description": "ttpExists(workStation_2,redis,remoteExploit,remoteServicesExploitation,lateralMovement)",
+            "node_type": "LEAF",
+            "host_name": "workStation_2",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                139
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "internal"
+        },
+        "15": {
+            "node_id": "15",
+            "description": "RULE 0 (Insecure Operations Leading to Attack Vector Injection)",
+            "node_type": "AND",
+            "host_name": "subnet_1_1",
+            "depth": 1,
+            "riskValue": 1.0,
+            "riskValue2": 1.0,
+            "children": [
+                14
+            ],
+            "parents": [
+                16,
+                17,
+                5
+            ],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "16": {
+            "node_id": "16",
+            "description": "hacl(internet,subnet_1_1,httpd,80)",
+            "node_type": "LEAF",
+            "host_name": "internet",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                15
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "17": {
+            "node_id": "17",
+            "description": "inCompetent(victim_1_1,subnet_1_1,user)",
+            "node_type": "LEAF",
+            "host_name": "subnet_1_1",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                15
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "18": {
+            "node_id": "18",
+            "description": "attackVectorInjection(subnet_1_2,admin,httpd,80)",
+            "node_type": "OR",
+            "host_name": "subnet_1_2",
+            "depth": 1,
+            "riskValue": 1.0,
+            "riskValue2": 1.0,
+            "children": [
+                110
+            ],
+            "parents": [
+                19
+            ],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "19": {
+            "node_id": "19",
+            "description": "RULE 0 (Insecure Operations Leading to Attack Vector Injection)",
+            "node_type": "AND",
+            "host_name": "subnet_1_2",
+            "depth": 1,
+            "riskValue": 1.0,
+            "riskValue2": 1.0,
+            "children": [
+                18
+            ],
+            "parents": [
+                20,
+                21,
+                5
+            ],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "2": {
+            "node_id": "2",
+            "description": "RULE 0 (Insecure Operations Leading to Attack Vector Injection)",
+            "node_type": "AND",
+            "host_name": "citrixServer",
+            "depth": 1,
+            "riskValue": 1.0,
+            "riskValue2": 1.0,
+            "children": [
+                1
+            ],
+            "parents": [
+                3,
+                4,
+                5
+            ],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "20": {
+            "node_id": "20",
+            "description": "hacl(internet,subnet_1_2,httpd,80)",
+            "node_type": "LEAF",
+            "host_name": "internet",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                19
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "21": {
+            "node_id": "21",
+            "description": "inCompetent(victim_1_2,subnet_1_2,admin)",
+            "node_type": "LEAF",
+            "host_name": "subnet_1_2",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                19
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "22": {
+            "node_id": "22",
+            "description": "attackVectorInjection(webServer_1,root,httpd,80)",
+            "node_type": "OR",
+            "host_name": "webServer_1",
+            "depth": 1,
+            "riskValue": 1.0,
+            "riskValue2": 1.0,
+            "children": [
+                82
+            ],
+            "parents": [
+                23
+            ],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "23": {
+            "node_id": "23",
+            "description": "RULE 0 (Insecure Operations Leading to Attack Vector Injection)",
+            "node_type": "AND",
+            "host_name": "webServer_1",
+            "depth": 1,
+            "riskValue": 1.0,
+            "riskValue2": 1.0,
+            "children": [
+                22
+            ],
+            "parents": [
+                24,
+                25,
+                5
+            ],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "24": {
+            "node_id": "24",
+            "description": "hacl(internet,webServer_1,httpd,80)",
+            "node_type": "LEAF",
+            "host_name": "internet",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                23
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "25": {
+            "node_id": "25",
+            "description": "inCompetent(victim_1_0,webServer_1,root)",
+            "node_type": "LEAF",
+            "host_name": "webServer_1",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                23
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "26": {
+            "node_id": "26",
+            "description": "execCode(citrixServer,admin)",
+            "node_type": "OR",
+            "host_name": "citrixServer",
+            "depth": 3,
+            "riskValue": 0.45793827400000003,
+            "riskValue2": 0.45793827400000003,
+            "children": [],
+            "parents": [
+                27,
+                55
+            ],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "27": {
+            "node_id": "27",
+            "description": "RULE 21 (Exploitation for Client Execution intranet - T1203)",
+            "node_type": "AND",
+            "host_name": "citrixServer",
+            "depth": 3,
+            "riskValue": 0.25132185338401464,
+            "riskValue2": 0.25132185338401464,
+            "children": [
+                26
+            ],
+            "parents": [
+                28,
+                29,
+                30,
+                31
+            ],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "28": {
+            "node_id": "28",
+            "description": "hacl(vpnServer_2,citrixServer,httpd,80)",
+            "node_type": "LEAF",
+            "host_name": "vpnServer_2",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                27
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "29": {
+            "node_id": "29",
+            "description": "ttpExists(citrixServer,'CVE-2010-0490',ie,remoteClient,clientVulnerability,execution)",
+            "node_type": "LEAF",
+            "host_name": "citrixServer",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                27,
+                55
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "3": {
+            "node_id": "3",
+            "description": "hacl(internet,citrixServer,httpd,80)",
+            "node_type": "LEAF",
+            "host_name": "internet",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                2
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "30": {
+            "node_id": "30",
+            "description": "networkServiceInfo(citrixServer,ie,httpd,80,admin)",
+            "node_type": "LEAF",
+            "host_name": "citrixServer",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                27,
+                55
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "31": {
+            "node_id": "31",
+            "description": "execCode(vpnServer_2,admin)",
+            "node_type": "OR",
+            "host_name": "vpnServer_2",
+            "depth": 2,
+            "riskValue": 0.5156608,
+            "riskValue2": 0.5156608,
+            "children": [
+                27,
+                74,
+                133
+            ],
+            "parents": [
+                32,
+                35,
+                54
+            ],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "32": {
+            "node_id": "32",
+            "description": "RULE 3 (Brute Force Password Spraying - T1110.003)",
+            "node_type": "AND",
+            "host_name": "vpnServer_2",
+            "depth": 1,
+            "riskValue": 0.5156608,
+            "riskValue2": 0.5156608,
+            "children": [
+                31
+            ],
+            "parents": [
+                33,
+                34,
+                5
+            ],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "33": {
+            "node_id": "33",
+            "description": "weakAccount(vpnServer_2,user2,xige123,admin)",
+            "node_type": "LEAF",
+            "host_name": "vpnServer_2",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                32,
+                54
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "34": {
+            "node_id": "34",
+            "description": "hacl(internet,vpnServer_2,ssl,443)",
+            "node_type": "LEAF",
+            "host_name": "internet",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                32
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "35": {
+            "node_id": "35",
+            "description": "RULE 32 (Exploitation of Remote Services - T1210)",
+            "node_type": "AND",
+            "host_name": "vpnServer_2",
+            "depth": 2,
+            "riskValue": 0.30827922362285276,
+            "riskValue2": 0.30827922362285276,
+            "children": [
+                31
+            ],
+            "parents": [
+                36,
+                51,
+                52,
+                53
+            ],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "36": {
+            "node_id": "36",
+            "description": "execCode(webServer_2,root)",
+            "node_type": "OR",
+            "host_name": "webServer_2",
+            "depth": 1,
+            "riskValue": 0.40936320000000004,
+            "riskValue2": 0.40936320000000004,
+            "children": [
+                35,
+                54,
+                70
+            ],
+            "parents": [
+                37
+            ],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "37": {
+            "node_id": "37",
+            "description": "RULE 19 (Exploitation for Privilege Escalation - T1068)",
+            "node_type": "AND",
+            "host_name": "webServer_2",
+            "depth": 1,
+            "riskValue": 0.40936320000000004,
+            "riskValue2": 0.40936320000000004,
+            "children": [
+                36
+            ],
+            "parents": [
+                38,
+                39,
+                40
+            ],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "38": {
+            "node_id": "38",
+            "description": "isDocker(webServer_2,docker_1)",
+            "node_type": "LEAF",
+            "host_name": "webServer_2",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                37
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "39": {
+            "node_id": "39",
+            "description": "ttpExists(webServer_2,docker,local,escapetoHost,privilegeEscalation)",
+            "node_type": "LEAF",
+            "host_name": "webServer_2",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                37
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "4": {
+            "node_id": "4",
+            "description": "inCompetent(victim_2_1,citrixServer,user)",
+            "node_type": "LEAF",
+            "host_name": "citrixServer",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                2
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "40": {
+            "node_id": "40",
+            "description": "execCode(docker_1,root)",
+            "node_type": "OR",
+            "host_name": "webServer_2",
+            "depth": 1,
+            "riskValue": 0.39785931360000004,
+            "riskValue2": 0.39785931360000004,
+            "children": [
+                37
+            ],
+            "parents": [
+                41
+            ],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "41": {
+            "node_id": "41",
+            "description": "RULE 18 (Hijack Execution Flow Path Interception - T1574.007)",
+            "node_type": "AND",
+            "host_name": "webServer_2",
+            "depth": 1,
+            "riskValue": 0.39785931360000004,
+            "riskValue2": 0.39785931360000004,
+            "children": [
+                40
+            ],
+            "parents": [
+                42,
+                49,
+                50
+            ],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "42": {
+            "node_id": "42",
+            "description": "execCode(docker_1,user)",
+            "node_type": "OR",
+            "host_name": "webServer_2",
+            "depth": 1,
+            "riskValue": 0.6377632,
+            "riskValue2": 0.6377632,
+            "children": [
+                41
+            ],
+            "parents": [
+                43
+            ],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "43": {
+            "node_id": "43",
+            "description": "RULE 4 (Exploit Public-Facing Application - T1190)",
+            "node_type": "AND",
+            "host_name": "webServer_2",
+            "depth": 1,
+            "riskValue": 0.6377632,
+            "riskValue2": 0.6377632,
+            "children": [
+                42
+            ],
+            "parents": [
+                44,
+                47,
+                48
+            ],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "44": {
+            "node_id": "44",
+            "description": "netAccess(docker_1,http,1080)",
+            "node_type": "OR",
+            "host_name": "webServer_2",
+            "depth": 1,
+            "riskValue": 1.0,
+            "riskValue2": 1.0,
+            "children": [
+                43
+            ],
+            "parents": [
+                45
+            ],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "45": {
+            "node_id": "45",
+            "description": "RULE 1 (Direct Network Access)",
+            "node_type": "AND",
+            "host_name": "webServer_2",
+            "depth": 1,
+            "riskValue": 1.0,
+            "riskValue2": 1.0,
+            "children": [
+                44
+            ],
+            "parents": [
+                46,
+                5
+            ],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "46": {
+            "node_id": "46",
+            "description": "hacl(internet,docker_1,http,1080)",
+            "node_type": "LEAF",
+            "host_name": "internet",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                45
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "47": {
+            "node_id": "47",
+            "description": "networkServiceInfo(docker_1,httpd,http,1080,user)",
+            "node_type": "LEAF",
+            "host_name": "webServer_2",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                43
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "48": {
+            "node_id": "48",
+            "description": "ttpExists(docker_1,'CVE-2021-3129',httpd,remoteExploit,publicApplicationExploit,initialAccess)",
+            "node_type": "LEAF",
+            "host_name": "webServer_2",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                43
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "49": {
+            "node_id": "49",
+            "description": "pathExists(docker_1,'/usr/local/bin',write,root)",
+            "node_type": "LEAF",
+            "host_name": "webServer_2",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                41
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "5": {
+            "node_id": "5",
+            "description": "attackerLocated(internet)",
+            "node_type": "LEAF",
+            "host_name": "internet",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                2,
+                7,
+                11,
+                15,
+                19,
+                23,
+                32,
+                45,
+                121
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "50": {
+            "node_id": "50",
+            "description": "ttpExists(docker_1,docker,local,pathHijack,privilegeEscalation)",
+            "node_type": "LEAF",
+            "host_name": "webServer_2",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                41
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "51": {
+            "node_id": "51",
+            "description": "hacl(webServer_2,vpnServer_2,tcp,80)",
+            "node_type": "LEAF",
+            "host_name": "webServer_2",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                35,
+                54
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "52": {
+            "node_id": "52",
+            "description": "networkServiceInfo(vpnServer_2,apache,tcp,80,admin)",
+            "node_type": "LEAF",
+            "host_name": "vpnServer_2",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                35
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "53": {
+            "node_id": "53",
+            "description": "ttpExists(vpnServer_2,'CVE-2013-2092',apache,remoteExploit,remoteServicesExploitation,lateralMovement)",
+            "node_type": "LEAF",
+            "host_name": "vpnServer_2",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                35
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "54": {
+            "node_id": "54",
+            "description": "RULE 7 (Brute Force Password Spraying - T1110.003)",
+            "node_type": "AND",
+            "host_name": "vpnServer_2",
+            "depth": 2,
+            "riskValue": 0.38201091633131123,
+            "riskValue2": 0.38201091633131123,
+            "children": [
+                31
+            ],
+            "parents": [
+                51,
+                33,
+                36
+            ],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "55": {
+            "node_id": "55",
+            "description": "RULE 8 (Exploitation for Client Execution internet - T1203)",
+            "node_type": "AND",
+            "host_name": "citrixServer",
+            "depth": 1,
+            "riskValue": 0.45793827400000003,
+            "riskValue2": 0.45793827400000003,
+            "children": [
+                26
+            ],
+            "parents": [
+                1,
+                30,
+                29
+            ],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "56": {
+            "node_id": "56",
+            "description": "execCode(commServer_2,admin)",
+            "node_type": "OR",
+            "host_name": "commServer_2",
+            "depth": 1,
+            "riskValue": 0.6729984000000001,
+            "riskValue2": 0.6729984000000001,
+            "children": [
+                61
+            ],
+            "parents": [
+                57
+            ],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "57": {
+            "node_id": "57",
+            "description": "RULE 23 (Command and Scripting Interpreter - Visual Basic - T1059.005)",
+            "node_type": "AND",
+            "host_name": "commServer_2",
+            "depth": 1,
+            "riskValue": 0.6729984000000001,
+            "riskValue2": 0.6729984000000001,
+            "children": [
+                56
+            ],
+            "parents": [
+                58,
+                59,
+                6
+            ],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "58": {
+            "node_id": "58",
+            "description": "ttpExists(commServer_2,'CVE-2010-0483',vbScript,remoteClient,abuseofVBScriptorVBA,execution)",
+            "node_type": "LEAF",
+            "host_name": "commServer_2",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                57
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "59": {
+            "node_id": "59",
+            "description": "networkServiceInfo(commServer_2,vbScript,httpd,80,admin)",
+            "node_type": "LEAF",
+            "host_name": "commServer_2",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                57
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "6": {
+            "node_id": "6",
+            "description": "attackVectorInjection(commServer_2,user,httpd,80)",
+            "node_type": "OR",
+            "host_name": "commServer_2",
+            "depth": 1,
+            "riskValue": 1.0,
+            "riskValue2": 1.0,
+            "children": [
+                57
+            ],
+            "parents": [
+                7
+            ],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "60": {
+            "node_id": "60",
+            "description": "execCode(dataHistorian,root)",
+            "node_type": "OR",
+            "host_name": "dataHistorian",
+            "depth": 2,
+            "riskValue": 0.332348833435115,
+            "riskValue2": 0.332348833435115,
+            "children": [],
+            "parents": [
+                61
+            ],
+            "description1": null,
+            "network_zone": "internal"
+        },
+        "61": {
+            "node_id": "61",
+            "description": "RULE 24 (Browser Session Hijacking - T1185)",
+            "node_type": "AND",
+            "host_name": "dataHistorian",
+            "depth": 2,
+            "riskValue": 0.332348833435115,
+            "riskValue2": 0.332348833435115,
+            "children": [
+                60
+            ],
+            "parents": [
+                62,
+                63,
+                64,
+                56
+            ],
+            "description1": null,
+            "network_zone": "internal"
+        },
+        "62": {
+            "node_id": "62",
+            "description": "hacl(commServer_2,dataHistorian,https,443)",
+            "node_type": "LEAF",
+            "host_name": "commServer_2",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                61
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "63": {
+            "node_id": "63",
+            "description": "ttpExists(dataHistorian,'CVE-2010-0494',ie,remoteClient,browserSessionHijacking,collection)",
+            "node_type": "LEAF",
+            "host_name": "dataHistorian",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                61
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "internal"
+        },
+        "64": {
+            "node_id": "64",
+            "description": "networkServiceInfo(dataHistorian,ie,https,443,root)",
+            "node_type": "LEAF",
+            "host_name": "dataHistorian",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                61
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "internal"
+        },
+        "65": {
+            "node_id": "65",
+            "description": "execCode(fileServer_1,admin)",
+            "node_type": "OR",
+            "host_name": "fileServer_1",
+            "depth": 1,
+            "riskValue": 0.4060608000000001,
+            "riskValue2": 0.4060608000000001,
+            "children": [
+                91,
+                88,
+                105,
+                115,
+                126
+            ],
+            "parents": [
+                66
+            ],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "66": {
+            "node_id": "66",
+            "description": "RULE 13 (Network Boundary Bridging - Network Address Translation Traversal - T1599.001)",
+            "node_type": "AND",
+            "host_name": "fileServer_1",
+            "depth": 1,
+            "riskValue": 0.4060608000000001,
+            "riskValue2": 0.4060608000000001,
+            "children": [
+                65
+            ],
+            "parents": [
+                67,
+                68,
+                10
+            ],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "67": {
+            "node_id": "67",
+            "description": "networkServiceInfo(fileServer_1,isatap,smb,445,admin)",
+            "node_type": "LEAF",
+            "host_name": "fileServer_1",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                66
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "68": {
+            "node_id": "68",
+            "description": "ttpExists(fileServer_1,'CVE-2010-0812',isatap,remoteClient,networkBoundaryBridging,defenseEvasion)",
+            "node_type": "LEAF",
+            "host_name": "fileServer_1",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                66
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "69": {
+            "node_id": "69",
+            "description": "execCode(fileServer_2,root)",
+            "node_type": "OR",
+            "host_name": "fileServer_2",
+            "depth": 3,
+            "riskValue": 0.3161219511293027,
+            "riskValue2": 0.3161219511293027,
+            "children": [
+                139
+            ],
+            "parents": [
+                70,
+                74
+            ],
+            "description1": null,
+            "network_zone": "internal"
+        },
+        "7": {
+            "node_id": "7",
+            "description": "RULE 0 (Insecure Operations Leading to Attack Vector Injection)",
+            "node_type": "AND",
+            "host_name": "commServer_2",
+            "depth": 1,
+            "riskValue": 1.0,
+            "riskValue2": 1.0,
+            "children": [
+                6
+            ],
+            "parents": [
+                8,
+                9,
+                5
+            ],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "70": {
+            "node_id": "70",
+            "description": "RULE 20 (Command and Scripting Interpreter - T1623)",
+            "node_type": "AND",
+            "host_name": "fileServer_2",
+            "depth": 2,
+            "riskValue": 0.3161219511293027,
+            "riskValue2": 0.3161219511293027,
+            "children": [
+                69
+            ],
+            "parents": [
+                71,
+                72,
+                73,
+                36
+            ],
+            "description1": null,
+            "network_zone": "internal"
+        },
+        "71": {
+            "node_id": "71",
+            "description": "hacl(webServer_2,fileServer_2,httpd,8080)",
+            "node_type": "LEAF",
+            "host_name": "webServer_2",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                70
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "72": {
+            "node_id": "72",
+            "description": "ttpExists(fileServer_2,tongda_v11_3,remoteExploit,commandInterpreterExploit,execution)",
+            "node_type": "LEAF",
+            "host_name": "fileServer_2",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                70
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "internal"
+        },
+        "73": {
+            "node_id": "73",
+            "description": "networkServiceInfo(fileServer_2,tongda_v11_3,httpd,8080,root)",
+            "node_type": "LEAF",
+            "host_name": "fileServer_2",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                70
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "internal"
+        },
+        "74": {
+            "node_id": "74",
+            "description": "RULE 33 (Remote Service Session SSH Hijacking - T1563.001)",
+            "node_type": "AND",
+            "host_name": "fileServer_2",
+            "depth": 3,
+            "riskValue": 0.23832389891753072,
+            "riskValue2": 0.23832389891753072,
+            "children": [
+                69
+            ],
+            "parents": [
+                75,
+                76,
+                77,
+                31
+            ],
+            "description1": null,
+            "network_zone": "internal"
+        },
+        "75": {
+            "node_id": "75",
+            "description": "hacl(vpnServer_2,fileServer_2,ssh,22)",
+            "node_type": "LEAF",
+            "host_name": "vpnServer_2",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                74
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "76": {
+            "node_id": "76",
+            "description": "ttpExists(fileServer_2,ssh,remoteExploit,sshHijacking,lateralMovement)",
+            "node_type": "LEAF",
+            "host_name": "fileServer_2",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                74
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "internal"
+        },
+        "77": {
+            "node_id": "77",
+            "description": "networkServiceInfo(fileServer_2,ssh,ssh,22,root)",
+            "node_type": "LEAF",
+            "host_name": "fileServer_2",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                74
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "internal"
+        },
+        "78": {
+            "node_id": "78",
+            "description": "execCode(mailServer_1,root)",
+            "node_type": "OR",
+            "host_name": "mailServer_1",
+            "depth": 2,
+            "riskValue": 0.4022631085210197,
+            "riskValue2": 0.4022631085210197,
+            "children": [],
+            "parents": [
+                79,
+                88
+            ],
+            "description1": null,
+            "network_zone": "internal"
+        },
+        "79": {
+            "node_id": "79",
+            "description": "RULE 25 (Remote Services - SMB Windows Admin Shares - T1021.002)",
+            "node_type": "AND",
+            "host_name": "mailServer_1",
+            "depth": 2,
+            "riskValue": 0.4022631085210197,
+            "riskValue2": 0.4022631085210197,
+            "children": [
+                78
+            ],
+            "parents": [
+                80,
+                81,
+                85,
+                86,
+                87
+            ],
+            "description1": null,
+            "network_zone": "internal"
+        },
+        "8": {
+            "node_id": "8",
+            "description": "hacl(internet,commServer_2,httpd,80)",
+            "node_type": "LEAF",
+            "host_name": "internet",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                7
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "80": {
+            "node_id": "80",
+            "description": "hacl(webServer_1,mailServer_1,rpc,100005)",
+            "node_type": "LEAF",
+            "host_name": "webServer_1",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                79
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "81": {
+            "node_id": "81",
+            "description": "execCode(webServer_1,root)",
+            "node_type": "OR",
+            "host_name": "webServer_1",
+            "depth": 1,
+            "riskValue": 0.479024,
+            "riskValue2": 0.479024,
+            "children": [
+                79
+            ],
+            "parents": [
+                82
+            ],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "82": {
+            "node_id": "82",
+            "description": "RULE 9 (DDOS-Application or System Exploitation - T1499.004)",
+            "node_type": "AND",
+            "host_name": "webServer_1",
+            "depth": 1,
+            "riskValue": 0.479024,
+            "riskValue2": 0.479024,
+            "children": [
+                81
+            ],
+            "parents": [
+                22,
+                83,
+                84
+            ],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "83": {
+            "node_id": "83",
+            "description": "networkServiceInfo(webServer_1,apache,httpd,80,root)",
+            "node_type": "LEAF",
+            "host_name": "webServer_1",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                82
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "84": {
+            "node_id": "84",
+            "description": "ttpExists(webServer_1,'CVE-2002-0392',apache,remoteClient,ddosForExploit,impact)",
+            "node_type": "LEAF",
+            "host_name": "webServer_1",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                82
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "85": {
+            "node_id": "85",
+            "description": "ttpExists(mailServer_1,mountd,remoteClient,linuxRemoteManagement,lateralMovement)",
+            "node_type": "LEAF",
+            "host_name": "mailServer_1",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                79
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "internal"
+        },
+        "86": {
+            "node_id": "86",
+            "description": "nfsMount(mailServer_1,'/export',mountd,write,webServer_1)",
+            "node_type": "LEAF",
+            "host_name": "mailServer_1",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                79
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "internal"
+        },
+        "87": {
+            "node_id": "87",
+            "description": "networkServiceInfo(mailServer_1,mountd,rpc,100005,root)",
+            "node_type": "LEAF",
+            "host_name": "mailServer_1",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                79
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "internal"
+        },
+        "88": {
+            "node_id": "88",
+            "description": "RULE 29 (Use Alternate Authentication Material - Pass the Hash - T1550.002)",
+            "node_type": "AND",
+            "host_name": "mailServer_1",
+            "depth": 2,
+            "riskValue": 0.3217036140096819,
+            "riskValue2": 0.3217036140096819,
+            "children": [
+                78
+            ],
+            "parents": [
+                89,
+                90,
+                65,
+                95,
+                96
+            ],
+            "description1": null,
+            "network_zone": "internal"
+        },
+        "89": {
+            "node_id": "89",
+            "description": "hasAccount(mailServer_1,user1,xige1234,root)",
+            "node_type": "LEAF",
+            "host_name": "mailServer_1",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                88
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "internal"
+        },
+        "9": {
+            "node_id": "9",
+            "description": "inCompetent(victim_2_2,commServer_2,user)",
+            "node_type": "LEAF",
+            "host_name": "commServer_2",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                7
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "90": {
+            "node_id": "90",
+            "description": "getAccount(fileServer_1,user1,xige1234,admin)",
+            "node_type": "OR",
+            "host_name": "fileServer_1",
+            "depth": 1,
+            "riskValue": 0.429824,
+            "riskValue2": 0.429824,
+            "children": [
+                88,
+                101,
+                105,
+                115
+            ],
+            "parents": [
+                91
+            ],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "91": {
+            "node_id": "91",
+            "description": "RULE 5 (OS Credential Dumping LSASS Memory - T1003.001)",
+            "node_type": "AND",
+            "host_name": "fileServer_1",
+            "depth": 1,
+            "riskValue": 0.429824,
+            "riskValue2": 0.429824,
+            "children": [
+                90
+            ],
+            "parents": [
+                65,
+                92,
+                93,
+                94
+            ],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "92": {
+            "node_id": "92",
+            "description": "hasAccount(fileServer_1,user1,xige1234,admin)",
+            "node_type": "LEAF",
+            "host_name": "fileServer_1",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                91
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "93": {
+            "node_id": "93",
+            "description": "networkServiceInfo(fileServer_1,lsass,local,local,admin)",
+            "node_type": "LEAF",
+            "host_name": "fileServer_1",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                91
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "94": {
+            "node_id": "94",
+            "description": "ttpExists(fileServer_1,lsass,local,lsassCredentialDumping,credentialAccess)",
+            "node_type": "LEAF",
+            "host_name": "fileServer_1",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                91
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "95": {
+            "node_id": "95",
+            "description": "hacl(fileServer_1,mailServer_1,smb,139)",
+            "node_type": "LEAF",
+            "host_name": "fileServer_1",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                88
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "96": {
+            "node_id": "96",
+            "description": "networkServiceInfo(mailServer_1,smb,smb,139,root)",
+            "node_type": "LEAF",
+            "host_name": "mailServer_1",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                88
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "internal"
+        },
+        "97": {
+            "node_id": "97",
+            "description": "execCode(subnet_1_1,admin)",
+            "node_type": "OR",
+            "host_name": "subnet_1_1",
+            "depth": 3,
+            "riskValue": 0.6729984000000001,
+            "riskValue2": 0.6729984000000001,
+            "children": [],
+            "parents": [
+                98,
+                101,
+                115
+            ],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "98": {
+            "node_id": "98",
+            "description": "RULE 23 (Command and Scripting Interpreter - Visual Basic - T1059.005)",
+            "node_type": "AND",
+            "host_name": "subnet_1_1",
+            "depth": 1,
+            "riskValue": 0.6729984000000001,
+            "riskValue2": 0.6729984000000001,
+            "children": [
+                97
+            ],
+            "parents": [
+                99,
+                100,
+                14
+            ],
+            "description1": null,
+            "network_zone": "external"
+        },
+        "99": {
+            "node_id": "99",
+            "description": "ttpExists(subnet_1_1,'CVE-2010-0483',vbScript,remoteClient,abuseofVBScriptorVBA,execution)",
+            "node_type": "LEAF",
+            "host_name": "subnet_1_1",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "children": [
+                98
+            ],
+            "parents": [],
+            "description1": null,
+            "network_zone": "external"
+        }
+    },
+    "edges": [
+        {
+            "source": 3,
+            "destination": 2
+        },
+        {
+            "source": 4,
+            "destination": 2
+        },
+        {
+            "source": 5,
+            "destination": 2
+        },
+        {
+            "source": 2,
+            "destination": 1
+        },
+        {
+            "source": 8,
+            "destination": 7
+        },
+        {
+            "source": 9,
+            "destination": 7
+        },
+        {
+            "source": 5,
+            "destination": 7
+        },
+        {
+            "source": 7,
+            "destination": 6
+        },
+        {
+            "source": 12,
+            "destination": 11
+        },
+        {
+            "source": 13,
+            "destination": 11
+        },
+        {
+            "source": 5,
+            "destination": 11
+        },
+        {
+            "source": 11,
+            "destination": 10
+        },
+        {
+            "source": 16,
+            "destination": 15
+        },
+        {
+            "source": 17,
+            "destination": 15
+        },
+        {
+            "source": 5,
+            "destination": 15
+        },
+        {
+            "source": 15,
+            "destination": 14
+        },
+        {
+            "source": 20,
+            "destination": 19
+        },
+        {
+            "source": 21,
+            "destination": 19
+        },
+        {
+            "source": 5,
+            "destination": 19
+        },
+        {
+            "source": 19,
+            "destination": 18
+        },
+        {
+            "source": 24,
+            "destination": 23
+        },
+        {
+            "source": 25,
+            "destination": 23
+        },
+        {
+            "source": 5,
+            "destination": 23
+        },
+        {
+            "source": 23,
+            "destination": 22
+        },
+        {
+            "source": 28,
+            "destination": 27
+        },
+        {
+            "source": 29,
+            "destination": 27
+        },
+        {
+            "source": 30,
+            "destination": 27
+        },
+        {
+            "source": 33,
+            "destination": 32
+        },
+        {
+            "source": 34,
+            "destination": 32
+        },
+        {
+            "source": 5,
+            "destination": 32
+        },
+        {
+            "source": 32,
+            "destination": 31
+        },
+        {
+            "source": 38,
+            "destination": 37
+        },
+        {
+            "source": 39,
+            "destination": 37
+        },
+        {
+            "source": 46,
+            "destination": 45
+        },
+        {
+            "source": 5,
+            "destination": 45
+        },
+        {
+            "source": 45,
+            "destination": 44
+        },
+        {
+            "source": 44,
+            "destination": 43
+        },
+        {
+            "source": 47,
+            "destination": 43
+        },
+        {
+            "source": 48,
+            "destination": 43
+        },
+        {
+            "source": 43,
+            "destination": 42
+        },
+        {
+            "source": 42,
+            "destination": 41
+        },
+        {
+            "source": 49,
+            "destination": 41
+        },
+        {
+            "source": 50,
+            "destination": 41
+        },
+        {
+            "source": 41,
+            "destination": 40
+        },
+        {
+            "source": 40,
+            "destination": 37
+        },
+        {
+            "source": 37,
+            "destination": 36
+        },
+        {
+            "source": 36,
+            "destination": 35
+        },
+        {
+            "source": 51,
+            "destination": 35
+        },
+        {
+            "source": 52,
+            "destination": 35
+        },
+        {
+            "source": 53,
+            "destination": 35
+        },
+        {
+            "source": 35,
+            "destination": 31
+        },
+        {
+            "source": 51,
+            "destination": 54
+        },
+        {
+            "source": 33,
+            "destination": 54
+        },
+        {
+            "source": 36,
+            "destination": 54
+        },
+        {
+            "source": 54,
+            "destination": 31
+        },
+        {
+            "source": 31,
+            "destination": 27
+        },
+        {
+            "source": 27,
+            "destination": 26
+        },
+        {
+            "source": 1,
+            "destination": 55
+        },
+        {
+            "source": 30,
+            "destination": 55
+        },
+        {
+            "source": 29,
+            "destination": 55
+        },
+        {
+            "source": 55,
+            "destination": 26
+        },
+        {
+            "source": 58,
+            "destination": 57
+        },
+        {
+            "source": 59,
+            "destination": 57
+        },
+        {
+            "source": 6,
+            "destination": 57
+        },
+        {
+            "source": 57,
+            "destination": 56
+        },
+        {
+            "source": 62,
+            "destination": 61
+        },
+        {
+            "source": 63,
+            "destination": 61
+        },
+        {
+            "source": 64,
+            "destination": 61
+        },
+        {
+            "source": 56,
+            "destination": 61
+        },
+        {
+            "source": 61,
+            "destination": 60
+        },
+        {
+            "source": 67,
+            "destination": 66
+        },
+        {
+            "source": 68,
+            "destination": 66
+        },
+        {
+            "source": 10,
+            "destination": 66
+        },
+        {
+            "source": 66,
+            "destination": 65
+        },
+        {
+            "source": 71,
+            "destination": 70
+        },
+        {
+            "source": 72,
+            "destination": 70
+        },
+        {
+            "source": 73,
+            "destination": 70
+        },
+        {
+            "source": 36,
+            "destination": 70
+        },
+        {
+            "source": 70,
+            "destination": 69
+        },
+        {
+            "source": 75,
+            "destination": 74
+        },
+        {
+            "source": 76,
+            "destination": 74
+        },
+        {
+            "source": 77,
+            "destination": 74
+        },
+        {
+            "source": 31,
+            "destination": 74
+        },
+        {
+            "source": 74,
+            "destination": 69
+        },
+        {
+            "source": 80,
+            "destination": 79
+        },
+        {
+            "source": 22,
+            "destination": 82
+        },
+        {
+            "source": 83,
+            "destination": 82
+        },
+        {
+            "source": 84,
+            "destination": 82
+        },
+        {
+            "source": 82,
+            "destination": 81
+        },
+        {
+            "source": 81,
+            "destination": 79
+        },
+        {
+            "source": 85,
+            "destination": 79
+        },
+        {
+            "source": 86,
+            "destination": 79
+        },
+        {
+            "source": 87,
+            "destination": 79
+        },
+        {
+            "source": 79,
+            "destination": 78
+        },
+        {
+            "source": 89,
+            "destination": 88
+        },
+        {
+            "source": 65,
+            "destination": 91
+        },
+        {
+            "source": 92,
+            "destination": 91
+        },
+        {
+            "source": 93,
+            "destination": 91
+        },
+        {
+            "source": 94,
+            "destination": 91
+        },
+        {
+            "source": 91,
+            "destination": 90
+        },
+        {
+            "source": 90,
+            "destination": 88
+        },
+        {
+            "source": 65,
+            "destination": 88
+        },
+        {
+            "source": 95,
+            "destination": 88
+        },
+        {
+            "source": 96,
+            "destination": 88
+        },
+        {
+            "source": 88,
+            "destination": 78
+        },
+        {
+            "source": 99,
+            "destination": 98
+        },
+        {
+            "source": 100,
+            "destination": 98
+        },
+        {
+            "source": 14,
+            "destination": 98
+        },
+        {
+            "source": 98,
+            "destination": 97
+        },
+        {
+            "source": 102,
+            "destination": 101
+        },
+        {
+            "source": 90,
+            "destination": 101
+        },
+        {
+            "source": 103,
+            "destination": 101
+        },
+        {
+            "source": 106,
+            "destination": 105
+        },
+        {
+            "source": 90,
+            "destination": 105
+        },
+        {
+            "source": 107,
+            "destination": 105
+        },
+        {
+            "source": 65,
+            "destination": 105
+        },
+        {
+            "source": 108,
+            "destination": 105
+        },
+        {
+            "source": 109,
+            "destination": 105
+        },
+        {
+            "source": 105,
+            "destination": 104
+        },
+        {
+            "source": 18,
+            "destination": 110
+        },
+        {
+            "source": 111,
+            "destination": 110
+        },
+        {
+            "source": 112,
+            "destination": 110
+        },
+        {
+            "source": 110,
+            "destination": 104
+        },
+        {
+            "source": 104,
+            "destination": 101
+        },
+        {
+            "source": 113,
+            "destination": 101
+        },
+        {
+            "source": 114,
+            "destination": 101
+        },
+        {
+            "source": 101,
+            "destination": 97
+        },
+        {
+            "source": 102,
+            "destination": 115
+        },
+        {
+            "source": 90,
+            "destination": 115
+        },
+        {
+            "source": 65,
+            "destination": 115
+        },
+        {
+            "source": 116,
+            "destination": 115
+        },
+        {
+            "source": 117,
+            "destination": 115
+        },
+        {
+            "source": 115,
+            "destination": 97
+        },
+        {
+            "source": 122,
+            "destination": 121
+        },
+        {
+            "source": 123,
+            "destination": 121
+        },
+        {
+            "source": 5,
+            "destination": 121
+        },
+        {
+            "source": 121,
+            "destination": 120
+        },
+        {
+            "source": 120,
+            "destination": 119
+        },
+        {
+            "source": 124,
+            "destination": 119
+        },
+        {
+            "source": 125,
+            "destination": 119
+        },
+        {
+            "source": 119,
+            "destination": 118
+        },
+        {
+            "source": 127,
+            "destination": 126
+        },
+        {
+            "source": 128,
+            "destination": 126
+        },
+        {
+            "source": 129,
+            "destination": 126
+        },
+        {
+            "source": 65,
+            "destination": 126
+        },
+        {
+            "source": 126,
+            "destination": 118
+        },
+        {
+            "source": 31,
+            "destination": 133
+        },
+        {
+            "source": 134,
+            "destination": 133
+        },
+        {
+            "source": 135,
+            "destination": 133
+        },
+        {
+            "source": 136,
+            "destination": 133
+        },
+        {
+            "source": 133,
+            "destination": 132
+        },
+        {
+            "source": 132,
+            "destination": 131
+        },
+        {
+            "source": 137,
+            "destination": 131
+        },
+        {
+            "source": 138,
+            "destination": 131
+        },
+        {
+            "source": 131,
+            "destination": 130
+        },
+        {
+            "source": 69,
+            "destination": 139
+        },
+        {
+            "source": 140,
+            "destination": 139
+        },
+        {
+            "source": 141,
+            "destination": 139
+        },
+        {
+            "source": 142,
+            "destination": 139
+        },
+        {
+            "source": 139,
+            "destination": 130
+        }
+    ]
+}

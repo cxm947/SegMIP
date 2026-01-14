@@ -1,0 +1,4033 @@
+{
+    "nodes": {
+        "2": {
+            "node_id": 2,
+            "description": "RULE 0 (Insecure Operations Leading to Attack Vector Injection)",
+            "node_type": "AND",
+            "children": [
+                111
+            ],
+            "parents": [
+                5
+            ],
+            "host_name": "citrixServer_4",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 1.0,
+            "riskValue2": 1.0,
+            "init_rank_common": 0.00266996569073392,
+            "init_rank_expert": 0.00266996569073392
+        },
+        "7": {
+            "node_id": 7,
+            "description": "RULE 0 (Insecure Operations Leading to Attack Vector Injection)",
+            "node_type": "AND",
+            "children": [
+                141
+            ],
+            "parents": [
+                5
+            ],
+            "host_name": "citrixServer_5",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 1.0,
+            "riskValue2": 1.0,
+            "init_rank_common": 0.0026699648931172676,
+            "init_rank_expert": 0.0026699648931172676
+        },
+        "11": {
+            "node_id": 11,
+            "description": "RULE 0 (Insecure Operations Leading to Attack Vector Injection)",
+            "node_type": "AND",
+            "children": [
+                171
+            ],
+            "parents": [
+                5
+            ],
+            "host_name": "citrixServer_6",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 1.0,
+            "riskValue2": 1.0,
+            "init_rank_common": 0.002669967083306273,
+            "init_rank_expert": 0.002669967083306273
+        },
+        "15": {
+            "node_id": 15,
+            "description": "RULE 0 (Insecure Operations Leading to Attack Vector Injection)",
+            "node_type": "AND",
+            "children": [
+                201
+            ],
+            "parents": [
+                5
+            ],
+            "host_name": "citrixServer_7",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 1.0,
+            "riskValue2": 1.0,
+            "init_rank_common": 0.0026699666008302837,
+            "init_rank_expert": 0.0026699666008302837
+        },
+        "19": {
+            "node_id": 19,
+            "description": "RULE 0 (Insecure Operations Leading to Attack Vector Injection)",
+            "node_type": "AND",
+            "children": [
+                203
+            ],
+            "parents": [
+                5
+            ],
+            "host_name": "commServer_4",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 1.0,
+            "riskValue2": 1.0,
+            "init_rank_common": 0.0027249267000682086,
+            "init_rank_expert": 0.0027249267000682086
+        },
+        "23": {
+            "node_id": 23,
+            "description": "RULE 0 (Insecure Operations Leading to Attack Vector Injection)",
+            "node_type": "AND",
+            "children": [
+                207
+            ],
+            "parents": [
+                5
+            ],
+            "host_name": "commServer_5",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 1.0,
+            "riskValue2": 1.0,
+            "init_rank_common": 0.0027249239072668265,
+            "init_rank_expert": 0.0027249239072668265
+        },
+        "27": {
+            "node_id": 27,
+            "description": "RULE 0 (Insecure Operations Leading to Attack Vector Injection)",
+            "node_type": "AND",
+            "children": [
+                211
+            ],
+            "parents": [
+                5
+            ],
+            "host_name": "commServer_6",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 1.0,
+            "riskValue2": 1.0,
+            "init_rank_common": 0.0027249318259304246,
+            "init_rank_expert": 0.0027249318259304246
+        },
+        "31": {
+            "node_id": 31,
+            "description": "RULE 0 (Insecure Operations Leading to Attack Vector Injection)",
+            "node_type": "AND",
+            "children": [
+                215
+            ],
+            "parents": [
+                5
+            ],
+            "host_name": "commServer_7",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 1.0,
+            "riskValue2": 1.0,
+            "init_rank_common": 0.002724928468593498,
+            "init_rank_expert": 0.002724928468593498
+        },
+        "35": {
+            "node_id": 35,
+            "description": "RULE 0 (Insecure Operations Leading to Attack Vector Injection)",
+            "node_type": "AND",
+            "children": [
+                239
+            ],
+            "parents": [
+                5
+            ],
+            "host_name": "fileServer_1",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 1.0,
+            "riskValue2": 1.0,
+            "init_rank_common": 0.003791978405291151,
+            "init_rank_expert": 0.003791978405291151
+        },
+        "39": {
+            "node_id": 39,
+            "description": "RULE 0 (Insecure Operations Leading to Attack Vector Injection)",
+            "node_type": "AND",
+            "children": [
+                243
+            ],
+            "parents": [
+                5
+            ],
+            "host_name": "fileServer_2",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 1.0,
+            "riskValue2": 1.0,
+            "init_rank_common": 0.003791972952974421,
+            "init_rank_expert": 0.003791972952974421
+        },
+        "43": {
+            "node_id": 43,
+            "description": "RULE 0 (Insecure Operations Leading to Attack Vector Injection)",
+            "node_type": "AND",
+            "children": [
+                247
+            ],
+            "parents": [
+                5
+            ],
+            "host_name": "fileServer_3",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 1.0,
+            "riskValue2": 1.0,
+            "init_rank_common": 0.003791981281229134,
+            "init_rank_expert": 0.003791981281229134
+        },
+        "47": {
+            "node_id": 47,
+            "description": "RULE 0 (Insecure Operations Leading to Attack Vector Injection)",
+            "node_type": "AND",
+            "children": [
+                344
+            ],
+            "parents": [
+                5
+            ],
+            "host_name": "subnet_1_1",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 1.0,
+            "riskValue2": 1.0,
+            "init_rank_common": 0.002593859370953497,
+            "init_rank_expert": 0.002593859370953497
+        },
+        "51": {
+            "node_id": 51,
+            "description": "RULE 0 (Insecure Operations Leading to Attack Vector Injection)",
+            "node_type": "AND",
+            "children": [
+                356
+            ],
+            "parents": [
+                5
+            ],
+            "host_name": "subnet_1_2",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 1.0,
+            "riskValue2": 1.0,
+            "init_rank_common": 0.0023146756950884213,
+            "init_rank_expert": 0.0023146756950884213
+        },
+        "55": {
+            "node_id": 55,
+            "description": "RULE 0 (Insecure Operations Leading to Attack Vector Injection)",
+            "node_type": "AND",
+            "children": [
+                365
+            ],
+            "parents": [
+                5
+            ],
+            "host_name": "subnet_2_1",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 1.0,
+            "riskValue2": 1.0,
+            "init_rank_common": 0.002593857648674345,
+            "init_rank_expert": 0.002593857648674345
+        },
+        "59": {
+            "node_id": 59,
+            "description": "RULE 0 (Insecure Operations Leading to Attack Vector Injection)",
+            "node_type": "AND",
+            "children": [
+                377
+            ],
+            "parents": [
+                5
+            ],
+            "host_name": "subnet_2_2",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 1.0,
+            "riskValue2": 1.0,
+            "init_rank_common": 0.0023146747618280165,
+            "init_rank_expert": 0.0023146747618280165
+        },
+        "63": {
+            "node_id": 63,
+            "description": "RULE 0 (Insecure Operations Leading to Attack Vector Injection)",
+            "node_type": "AND",
+            "children": [
+                386
+            ],
+            "parents": [
+                5
+            ],
+            "host_name": "subnet_3_1",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 1.0,
+            "riskValue2": 1.0,
+            "init_rank_common": 0.002593860374423101,
+            "init_rank_expert": 0.002593860374423101
+        },
+        "67": {
+            "node_id": 67,
+            "description": "RULE 0 (Insecure Operations Leading to Attack Vector Injection)",
+            "node_type": "AND",
+            "children": [
+                398
+            ],
+            "parents": [
+                5
+            ],
+            "host_name": "subnet_3_2",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 1.0,
+            "riskValue2": 1.0,
+            "init_rank_common": 0.002314675937541845,
+            "init_rank_expert": 0.002314675937541845
+        },
+        "71": {
+            "node_id": 71,
+            "description": "RULE 0 (Insecure Operations Leading to Attack Vector Injection)",
+            "node_type": "AND",
+            "children": [
+                290
+            ],
+            "parents": [
+                5
+            ],
+            "host_name": "webServer_1",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 1.0,
+            "riskValue2": 1.0,
+            "init_rank_common": 0.0026497446709339107,
+            "init_rank_expert": 0.0026497446709339107
+        },
+        "75": {
+            "node_id": 75,
+            "description": "RULE 0 (Insecure Operations Leading to Attack Vector Injection)",
+            "node_type": "AND",
+            "children": [
+                309
+            ],
+            "parents": [
+                5
+            ],
+            "host_name": "webServer_2",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 1.0,
+            "riskValue2": 1.0,
+            "init_rank_common": 0.002649741032810049,
+            "init_rank_expert": 0.002649741032810049
+        },
+        "79": {
+            "node_id": 79,
+            "description": "RULE 0 (Insecure Operations Leading to Attack Vector Injection)",
+            "node_type": "AND",
+            "children": [
+                328
+            ],
+            "parents": [
+                5
+            ],
+            "host_name": "webServer_3",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 1.0,
+            "riskValue2": 1.0,
+            "init_rank_common": 0.002649746214297572,
+            "init_rank_expert": 0.002649746214297572
+        },
+        "83": {
+            "node_id": 83,
+            "description": "RULE 22 (Exploitation for Client Execution intranet - T1203)",
+            "node_type": "AND",
+            "children": [
+                82
+            ],
+            "parents": [
+                88,
+                91,
+                110
+            ],
+            "host_name": "citrixServer_4",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 4,
+            "riskValue": 0.1861838082423773,
+            "riskValue2": 0.1861838082423773,
+            "init_rank_common": 0.0061913998246892945,
+            "init_rank_expert": 0.0061913998246892945
+        },
+        "88": {
+            "node_id": 88,
+            "description": "RULE 3 (Brute Force Password Spraying - T1110.003)",
+            "node_type": "AND",
+            "children": [
+                83,
+                255,
+                445
+            ],
+            "parents": [
+                5
+            ],
+            "host_name": "vpnServer_4",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.5156608,
+            "riskValue2": 0.5156608,
+            "init_rank_common": 0.006693411611188174,
+            "init_rank_expert": 0.006693411611188174
+        },
+        "91": {
+            "node_id": 91,
+            "description": "RULE 33 (Exploitation of Remote Services - T1210)",
+            "node_type": "AND",
+            "children": [
+                83,
+                255,
+                445
+            ],
+            "parents": [
+                93
+            ],
+            "host_name": "vpnServer_4",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 3,
+            "riskValue": 0.2283788659174232,
+            "riskValue2": 0.2283788659174232,
+            "init_rank_common": 0.00589097515999052,
+            "init_rank_expert": 0.00589097515999052
+        },
+        "93": {
+            "node_id": 93,
+            "description": "RULE 20 (Exploitation for Privilege Escalation - T1068)",
+            "node_type": "AND",
+            "children": [
+                91,
+                110,
+                251
+            ],
+            "parents": [
+                97
+            ],
+            "host_name": "webServer_4",
+            "description1": null,
+            "network_zone": "internal",
+            "depth": 2,
+            "riskValue": 0.30326371743657426,
+            "riskValue2": 0.30326371743657426,
+            "init_rank_common": 0.01091307571251026,
+            "init_rank_expert": 0.01091307571251026
+        },
+        "97": {
+            "node_id": 97,
+            "description": "RULE 19 (Hijack Execution Flow Path Interception - T1574.007)",
+            "node_type": "AND",
+            "children": [
+                93
+            ],
+            "parents": [
+                99
+            ],
+            "host_name": "docker_4",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.39785931360000004,
+            "riskValue2": 0.39785931360000004,
+            "init_rank_common": 0.0085015600409703,
+            "init_rank_expert": 0.0085015600409703
+        },
+        "99": {
+            "node_id": 99,
+            "description": "RULE 4 (Exploit Public-Facing Application - T1190)",
+            "node_type": "AND",
+            "children": [
+                97
+            ],
+            "parents": [
+                101
+            ],
+            "host_name": "docker_4",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.6377632,
+            "riskValue2": 0.6377632,
+            "init_rank_common": 0.006759923794752418,
+            "init_rank_expert": 0.006759923794752418
+        },
+        "101": {
+            "node_id": 101,
+            "description": "RULE 1 (Direct Network Access)",
+            "node_type": "AND",
+            "children": [
+                99
+            ],
+            "parents": [
+                5
+            ],
+            "host_name": "docker_4",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 1.0,
+            "riskValue2": 1.0,
+            "init_rank_common": 0.0027733300565235246,
+            "init_rank_expert": 0.0027733300565235246
+        },
+        "110": {
+            "node_id": 110,
+            "description": "RULE 7 (Brute Force Password Spraying - T1110.003)",
+            "node_type": "AND",
+            "children": [
+                83,
+                255,
+                445
+            ],
+            "parents": [
+                93
+            ],
+            "host_name": "vpnServer_4",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 3,
+            "riskValue": 0.2830006473175546,
+            "riskValue2": 0.2830006473175546,
+            "init_rank_common": 0.0061803522964992514,
+            "init_rank_expert": 0.0061803522964992514
+        },
+        "111": {
+            "node_id": 111,
+            "description": "RULE 8 (Exploitation for Client Execution internet - T1203)",
+            "node_type": "AND",
+            "children": [
+                82
+            ],
+            "parents": [
+                2
+            ],
+            "host_name": "citrixServer_4",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.45793827400000003,
+            "riskValue2": 0.45793827400000003,
+            "init_rank_common": 0.006380207486898146,
+            "init_rank_expert": 0.006380207486898146
+        },
+        "113": {
+            "node_id": 113,
+            "description": "RULE 22 (Exploitation for Client Execution intranet - T1203)",
+            "node_type": "AND",
+            "children": [
+                112
+            ],
+            "parents": [
+                118,
+                121,
+                140
+            ],
+            "host_name": "citrixServer_5",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 4,
+            "riskValue": 0.1861838082423773,
+            "riskValue2": 0.1861838082423773,
+            "init_rank_common": 0.0061914005362468045,
+            "init_rank_expert": 0.0061914005362468045
+        },
+        "118": {
+            "node_id": 118,
+            "description": "RULE 3 (Brute Force Password Spraying - T1110.003)",
+            "node_type": "AND",
+            "children": [
+                113,
+                264,
+                458
+            ],
+            "parents": [
+                5
+            ],
+            "host_name": "vpnServer_5",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.5156608,
+            "riskValue2": 0.5156608,
+            "init_rank_common": 0.006693409990390151,
+            "init_rank_expert": 0.006693409990390151
+        },
+        "121": {
+            "node_id": 121,
+            "description": "RULE 33 (Exploitation of Remote Services - T1210)",
+            "node_type": "AND",
+            "children": [
+                113,
+                264,
+                458
+            ],
+            "parents": [
+                123
+            ],
+            "host_name": "vpnServer_5",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 3,
+            "riskValue": 0.2283788659174232,
+            "riskValue2": 0.2283788659174232,
+            "init_rank_common": 0.005890971858992662,
+            "init_rank_expert": 0.005890971858992662
+        },
+        "123": {
+            "node_id": 123,
+            "description": "RULE 20 (Exploitation for Privilege Escalation - T1068)",
+            "node_type": "AND",
+            "children": [
+                121,
+                140,
+                260
+            ],
+            "parents": [
+                127
+            ],
+            "host_name": "webServer_5",
+            "description1": null,
+            "network_zone": "internal",
+            "depth": 2,
+            "riskValue": 0.30326371743657426,
+            "riskValue2": 0.30326371743657426,
+            "init_rank_common": 0.010913083514142661,
+            "init_rank_expert": 0.010913083514142661
+        },
+        "127": {
+            "node_id": 127,
+            "description": "RULE 19 (Hijack Execution Flow Path Interception - T1574.007)",
+            "node_type": "AND",
+            "children": [
+                123
+            ],
+            "parents": [
+                129
+            ],
+            "host_name": "docker_5",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.39785931360000004,
+            "riskValue2": 0.39785931360000004,
+            "init_rank_common": 0.008501545841083848,
+            "init_rank_expert": 0.008501545841083848
+        },
+        "129": {
+            "node_id": 129,
+            "description": "RULE 4 (Exploit Public-Facing Application - T1190)",
+            "node_type": "AND",
+            "children": [
+                127
+            ],
+            "parents": [
+                131
+            ],
+            "host_name": "docker_5",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.6377632,
+            "riskValue2": 0.6377632,
+            "init_rank_common": 0.0067599319189995885,
+            "init_rank_expert": 0.0067599319189995885
+        },
+        "131": {
+            "node_id": 131,
+            "description": "RULE 1 (Direct Network Access)",
+            "node_type": "AND",
+            "children": [
+                129
+            ],
+            "parents": [
+                5
+            ],
+            "host_name": "docker_5",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 1.0,
+            "riskValue2": 1.0,
+            "init_rank_common": 0.0027733236061451725,
+            "init_rank_expert": 0.0027733236061451725
+        },
+        "140": {
+            "node_id": 140,
+            "description": "RULE 7 (Brute Force Password Spraying - T1110.003)",
+            "node_type": "AND",
+            "children": [
+                113,
+                264,
+                458
+            ],
+            "parents": [
+                123
+            ],
+            "host_name": "vpnServer_5",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 3,
+            "riskValue": 0.2830006473175546,
+            "riskValue2": 0.2830006473175546,
+            "init_rank_common": 0.0061803488238170706,
+            "init_rank_expert": 0.0061803488238170706
+        },
+        "141": {
+            "node_id": 141,
+            "description": "RULE 8 (Exploitation for Client Execution internet - T1203)",
+            "node_type": "AND",
+            "children": [
+                112
+            ],
+            "parents": [
+                7
+            ],
+            "host_name": "citrixServer_5",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.45793827400000003,
+            "riskValue2": 0.45793827400000003,
+            "init_rank_common": 0.006380208622323989,
+            "init_rank_expert": 0.006380208622323989
+        },
+        "143": {
+            "node_id": 143,
+            "description": "RULE 22 (Exploitation for Client Execution intranet - T1203)",
+            "node_type": "AND",
+            "children": [
+                142
+            ],
+            "parents": [
+                148,
+                151,
+                170
+            ],
+            "host_name": "citrixServer_6",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 4,
+            "riskValue": 0.1861838082423773,
+            "riskValue2": 0.1861838082423773,
+            "init_rank_common": 0.006191397980778484,
+            "init_rank_expert": 0.006191397980778484
+        },
+        "148": {
+            "node_id": 148,
+            "description": "RULE 3 (Brute Force Password Spraying - T1110.003)",
+            "node_type": "AND",
+            "children": [
+                143,
+                273,
+                471
+            ],
+            "parents": [
+                5
+            ],
+            "host_name": "vpnServer_6",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.5156608,
+            "riskValue2": 0.5156608,
+            "init_rank_common": 0.006693414613302077,
+            "init_rank_expert": 0.006693414613302077
+        },
+        "151": {
+            "node_id": 151,
+            "description": "RULE 33 (Exploitation of Remote Services - T1210)",
+            "node_type": "AND",
+            "children": [
+                143,
+                273,
+                471
+            ],
+            "parents": [
+                153
+            ],
+            "host_name": "vpnServer_6",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 3,
+            "riskValue": 0.2283788659174232,
+            "riskValue2": 0.2283788659174232,
+            "init_rank_common": 0.005890980587216026,
+            "init_rank_expert": 0.005890980587216026
+        },
+        "153": {
+            "node_id": 153,
+            "description": "RULE 20 (Exploitation for Privilege Escalation - T1068)",
+            "node_type": "AND",
+            "children": [
+                151,
+                170,
+                269
+            ],
+            "parents": [
+                157
+            ],
+            "host_name": "webServer_6",
+            "description1": null,
+            "network_zone": "internal",
+            "depth": 2,
+            "riskValue": 0.30326371743657426,
+            "riskValue2": 0.30326371743657426,
+            "init_rank_common": 0.010913065512323258,
+            "init_rank_expert": 0.010913065512323258
+        },
+        "157": {
+            "node_id": 157,
+            "description": "RULE 19 (Hijack Execution Flow Path Interception - T1574.007)",
+            "node_type": "AND",
+            "children": [
+                153
+            ],
+            "parents": [
+                159
+            ],
+            "host_name": "docker_6",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.39785931360000004,
+            "riskValue2": 0.39785931360000004,
+            "init_rank_common": 0.008501583256082693,
+            "init_rank_expert": 0.008501583256082693
+        },
+        "159": {
+            "node_id": 159,
+            "description": "RULE 4 (Exploit Public-Facing Application - T1190)",
+            "node_type": "AND",
+            "children": [
+                157
+            ],
+            "parents": [
+                161
+            ],
+            "host_name": "docker_6",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.6377632,
+            "riskValue2": 0.6377632,
+            "init_rank_common": 0.006759915431991227,
+            "init_rank_expert": 0.006759915431991227
+        },
+        "161": {
+            "node_id": 161,
+            "description": "RULE 1 (Direct Network Access)",
+            "node_type": "AND",
+            "children": [
+                159
+            ],
+            "parents": [
+                5
+            ],
+            "host_name": "docker_6",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 1.0,
+            "riskValue2": 1.0,
+            "init_rank_common": 0.0027733409787406007,
+            "init_rank_expert": 0.0027733409787406007
+        },
+        "170": {
+            "node_id": 170,
+            "description": "RULE 7 (Brute Force Password Spraying - T1110.003)",
+            "node_type": "AND",
+            "children": [
+                143,
+                273,
+                471
+            ],
+            "parents": [
+                153
+            ],
+            "host_name": "vpnServer_6",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 3,
+            "riskValue": 0.2830006473175546,
+            "riskValue2": 0.2830006473175546,
+            "init_rank_common": 0.0061803580417260666,
+            "init_rank_expert": 0.0061803580417260666
+        },
+        "171": {
+            "node_id": 171,
+            "description": "RULE 8 (Exploitation for Client Execution internet - T1203)",
+            "node_type": "AND",
+            "children": [
+                142
+            ],
+            "parents": [
+                11
+            ],
+            "host_name": "citrixServer_6",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.45793827400000003,
+            "riskValue2": 0.45793827400000003,
+            "init_rank_common": 0.006380206570077618,
+            "init_rank_expert": 0.006380206570077618
+        },
+        "173": {
+            "node_id": 173,
+            "description": "RULE 22 (Exploitation for Client Execution intranet - T1203)",
+            "node_type": "AND",
+            "children": [
+                172
+            ],
+            "parents": [
+                178,
+                181,
+                200
+            ],
+            "host_name": "citrixServer_7",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 4,
+            "riskValue": 0.1861838082423773,
+            "riskValue2": 0.1861838082423773,
+            "init_rank_common": 0.006191399220375735,
+            "init_rank_expert": 0.006191399220375735
+        },
+        "178": {
+            "node_id": 178,
+            "description": "RULE 3 (Brute Force Password Spraying - T1110.003)",
+            "node_type": "AND",
+            "children": [
+                173,
+                282,
+                484
+            ],
+            "parents": [
+                5
+            ],
+            "host_name": "vpnServer_7",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.5156608,
+            "riskValue2": 0.5156608,
+            "init_rank_common": 0.0066934128753343555,
+            "init_rank_expert": 0.0066934128753343555
+        },
+        "181": {
+            "node_id": 181,
+            "description": "RULE 33 (Exploitation of Remote Services - T1210)",
+            "node_type": "AND",
+            "children": [
+                173,
+                282,
+                484
+            ],
+            "parents": [
+                183
+            ],
+            "host_name": "vpnServer_7",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 3,
+            "riskValue": 0.2283788659174232,
+            "riskValue2": 0.2283788659174232,
+            "init_rank_common": 0.005890977284365809,
+            "init_rank_expert": 0.005890977284365809
+        },
+        "183": {
+            "node_id": 183,
+            "description": "RULE 20 (Exploitation for Privilege Escalation - T1068)",
+            "node_type": "AND",
+            "children": [
+                181,
+                200,
+                278
+            ],
+            "parents": [
+                187
+            ],
+            "host_name": "webServer_7",
+            "description1": null,
+            "network_zone": "internal",
+            "depth": 2,
+            "riskValue": 0.30326371743657426,
+            "riskValue2": 0.30326371743657426,
+            "init_rank_common": 0.010913072681683575,
+            "init_rank_expert": 0.010913072681683575
+        },
+        "187": {
+            "node_id": 187,
+            "description": "RULE 19 (Hijack Execution Flow Path Interception - T1574.007)",
+            "node_type": "AND",
+            "children": [
+                183
+            ],
+            "parents": [
+                189
+            ],
+            "host_name": "docker_7",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.39785931360000004,
+            "riskValue2": 0.39785931360000004,
+            "init_rank_common": 0.00850156914144134,
+            "init_rank_expert": 0.00850156914144134
+        },
+        "189": {
+            "node_id": 189,
+            "description": "RULE 4 (Exploit Public-Facing Application - T1190)",
+            "node_type": "AND",
+            "children": [
+                187
+            ],
+            "parents": [
+                191
+            ],
+            "host_name": "docker_7",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.6377632,
+            "riskValue2": 0.6377632,
+            "init_rank_common": 0.006759921772788251,
+            "init_rank_expert": 0.006759921772788251
+        },
+        "191": {
+            "node_id": 191,
+            "description": "RULE 1 (Direct Network Access)",
+            "node_type": "AND",
+            "children": [
+                189
+            ],
+            "parents": [
+                5
+            ],
+            "host_name": "docker_7",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 1.0,
+            "riskValue2": 1.0,
+            "init_rank_common": 0.002773334463486022,
+            "init_rank_expert": 0.002773334463486022
+        },
+        "200": {
+            "node_id": 200,
+            "description": "RULE 7 (Brute Force Password Spraying - T1110.003)",
+            "node_type": "AND",
+            "children": [
+                173,
+                282,
+                484
+            ],
+            "parents": [
+                183
+            ],
+            "host_name": "vpnServer_7",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 3,
+            "riskValue": 0.2830006473175546,
+            "riskValue2": 0.2830006473175546,
+            "init_rank_common": 0.006180354554780233,
+            "init_rank_expert": 0.006180354554780233
+        },
+        "201": {
+            "node_id": 201,
+            "description": "RULE 8 (Exploitation for Client Execution internet - T1203)",
+            "node_type": "AND",
+            "children": [
+                172
+            ],
+            "parents": [
+                15
+            ],
+            "host_name": "citrixServer_7",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.45793827400000003,
+            "riskValue2": 0.45793827400000003,
+            "init_rank_common": 0.00638020825327625,
+            "init_rank_expert": 0.00638020825327625
+        },
+        "203": {
+            "node_id": 203,
+            "description": "RULE 24 (Command and Scripting Interpreter - Visual Basic - T1059.005)",
+            "node_type": "AND",
+            "children": [
+                219
+            ],
+            "parents": [
+                19
+            ],
+            "host_name": "commServer_4",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.6729984000000001,
+            "riskValue2": 0.6729984000000001,
+            "init_rank_common": 0.0065821085246030074,
+            "init_rank_expert": 0.0065821085246030074
+        },
+        "207": {
+            "node_id": 207,
+            "description": "RULE 24 (Command and Scripting Interpreter - Visual Basic - T1059.005)",
+            "node_type": "AND",
+            "children": [
+                224
+            ],
+            "parents": [
+                23
+            ],
+            "host_name": "commServer_5",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.6729984000000001,
+            "riskValue2": 0.6729984000000001,
+            "init_rank_common": 0.006582098663132754,
+            "init_rank_expert": 0.006582098663132754
+        },
+        "211": {
+            "node_id": 211,
+            "description": "RULE 24 (Command and Scripting Interpreter - Visual Basic - T1059.005)",
+            "node_type": "AND",
+            "children": [
+                229
+            ],
+            "parents": [
+                27
+            ],
+            "host_name": "commServer_6",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.6729984000000001,
+            "riskValue2": 0.6729984000000001,
+            "init_rank_common": 0.0065821179772399445,
+            "init_rank_expert": 0.0065821179772399445
+        },
+        "215": {
+            "node_id": 215,
+            "description": "RULE 24 (Command and Scripting Interpreter - Visual Basic - T1059.005)",
+            "node_type": "AND",
+            "children": [
+                234
+            ],
+            "parents": [
+                31
+            ],
+            "host_name": "commServer_7",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.6729984000000001,
+            "riskValue2": 0.6729984000000001,
+            "init_rank_common": 0.006582112070080427,
+            "init_rank_expert": 0.006582112070080427
+        },
+        "219": {
+            "node_id": 219,
+            "description": "RULE 25 (Browser Session Hijacking - T1185)",
+            "node_type": "AND",
+            "children": [
+                218
+            ],
+            "parents": [
+                203
+            ],
+            "host_name": "dataHistorian_4",
+            "description1": null,
+            "network_zone": "internal",
+            "depth": 2,
+            "riskValue": 0.332348833435115,
+            "riskValue2": 0.332348833435115,
+            "init_rank_common": 0.00789665246896763,
+            "init_rank_expert": 0.00789665246896763
+        },
+        "224": {
+            "node_id": 224,
+            "description": "RULE 25 (Browser Session Hijacking - T1185)",
+            "node_type": "AND",
+            "children": [
+                223
+            ],
+            "parents": [
+                207
+            ],
+            "host_name": "dataHistorian_5",
+            "description1": null,
+            "network_zone": "internal",
+            "depth": 2,
+            "riskValue": 0.332348833435115,
+            "riskValue2": 0.332348833435115,
+            "init_rank_common": 0.007896647950114114,
+            "init_rank_expert": 0.007896647950114114
+        },
+        "229": {
+            "node_id": 229,
+            "description": "RULE 25 (Browser Session Hijacking - T1185)",
+            "node_type": "AND",
+            "children": [
+                228
+            ],
+            "parents": [
+                211
+            ],
+            "host_name": "dataHistorian_6",
+            "description1": null,
+            "network_zone": "internal",
+            "depth": 2,
+            "riskValue": 0.332348833435115,
+            "riskValue2": 0.332348833435115,
+            "init_rank_common": 0.00789666076278095,
+            "init_rank_expert": 0.00789666076278095
+        },
+        "234": {
+            "node_id": 234,
+            "description": "RULE 25 (Browser Session Hijacking - T1185)",
+            "node_type": "AND",
+            "children": [
+                233
+            ],
+            "parents": [
+                215
+            ],
+            "host_name": "dataHistorian_7",
+            "description1": null,
+            "network_zone": "internal",
+            "depth": 2,
+            "riskValue": 0.332348833435115,
+            "riskValue2": 0.332348833435115,
+            "init_rank_common": 0.007896655330493338,
+            "init_rank_expert": 0.007896655330493338
+        },
+        "239": {
+            "node_id": 239,
+            "description": "RULE 13 (Network Boundary Bridging - Network Address Translation Traversal - T1599.001)",
+            "node_type": "AND",
+            "children": [
+                299,
+                296,
+                351,
+                361,
+                414
+            ],
+            "parents": [
+                35
+            ],
+            "host_name": "fileServer_1",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.4060608000000001,
+            "riskValue2": 0.4060608000000001,
+            "init_rank_common": 0.010502140283866394,
+            "init_rank_expert": 0.010502140283866394
+        },
+        "243": {
+            "node_id": 243,
+            "description": "RULE 13 (Network Boundary Bridging - Network Address Translation Traversal - T1599.001)",
+            "node_type": "AND",
+            "children": [
+                318,
+                315,
+                372,
+                382,
+                426
+            ],
+            "parents": [
+                39
+            ],
+            "host_name": "fileServer_2",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.4060608000000001,
+            "riskValue2": 0.4060608000000001,
+            "init_rank_common": 0.01050212819201881,
+            "init_rank_expert": 0.01050212819201881
+        },
+        "247": {
+            "node_id": 247,
+            "description": "RULE 13 (Network Boundary Bridging - Network Address Translation Traversal - T1599.001)",
+            "node_type": "AND",
+            "children": [
+                337,
+                334,
+                393,
+                403,
+                438
+            ],
+            "parents": [
+                43
+            ],
+            "host_name": "fileServer_3",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.4060608000000001,
+            "riskValue2": 0.4060608000000001,
+            "init_rank_common": 0.010502143163542779,
+            "init_rank_expert": 0.010502143163542779
+        },
+        "251": {
+            "node_id": 251,
+            "description": "RULE 21 (Command and Scripting Interpreter - T1623)",
+            "node_type": "AND",
+            "children": [
+                451
+            ],
+            "parents": [
+                93
+            ],
+            "host_name": "fileServer_4",
+            "description1": null,
+            "network_zone": "internal",
+            "depth": 3,
+            "riskValue": 0.23418890135404302,
+            "riskValue2": 0.23418890135404302,
+            "init_rank_common": 0.005959425037896231,
+            "init_rank_expert": 0.005959425037896231
+        },
+        "255": {
+            "node_id": 255,
+            "description": "RULE 34 (Remote Service Session SSH Hijacking - T1563.001)",
+            "node_type": "AND",
+            "children": [
+                451
+            ],
+            "parents": [
+                88,
+                91,
+                110
+            ],
+            "host_name": "fileServer_4",
+            "description1": null,
+            "network_zone": "internal",
+            "depth": 4,
+            "riskValue": 0.17655468674201472,
+            "riskValue2": 0.17655468674201472,
+            "init_rank_common": 0.006357234502101431,
+            "init_rank_expert": 0.006357234502101431
+        },
+        "260": {
+            "node_id": 260,
+            "description": "RULE 21 (Command and Scripting Interpreter - T1623)",
+            "node_type": "AND",
+            "children": [
+                464
+            ],
+            "parents": [
+                123
+            ],
+            "host_name": "fileServer_5",
+            "description1": null,
+            "network_zone": "internal",
+            "depth": 3,
+            "riskValue": 0.23418890135404302,
+            "riskValue2": 0.23418890135404302,
+            "init_rank_common": 0.005959421421369845,
+            "init_rank_expert": 0.005959421421369845
+        },
+        "264": {
+            "node_id": 264,
+            "description": "RULE 34 (Remote Service Session SSH Hijacking - T1563.001)",
+            "node_type": "AND",
+            "children": [
+                464
+            ],
+            "parents": [
+                118,
+                121,
+                140
+            ],
+            "host_name": "fileServer_5",
+            "description1": null,
+            "network_zone": "internal",
+            "depth": 4,
+            "riskValue": 0.17655468674201472,
+            "riskValue2": 0.17655468674201472,
+            "init_rank_common": 0.006357234203309802,
+            "init_rank_expert": 0.006357234203309802
+        },
+        "269": {
+            "node_id": 269,
+            "description": "RULE 21 (Command and Scripting Interpreter - T1623)",
+            "node_type": "AND",
+            "children": [
+                477
+            ],
+            "parents": [
+                153
+            ],
+            "host_name": "fileServer_6",
+            "description1": null,
+            "network_zone": "internal",
+            "depth": 3,
+            "riskValue": 0.23418890135404302,
+            "riskValue2": 0.23418890135404302,
+            "init_rank_common": 0.005959429409421483,
+            "init_rank_expert": 0.005959429409421483
+        },
+        "273": {
+            "node_id": 273,
+            "description": "RULE 34 (Remote Service Session SSH Hijacking - T1563.001)",
+            "node_type": "AND",
+            "children": [
+                477
+            ],
+            "parents": [
+                148,
+                151,
+                170
+            ],
+            "host_name": "fileServer_6",
+            "description1": null,
+            "network_zone": "internal",
+            "depth": 4,
+            "riskValue": 0.17655468674201472,
+            "riskValue2": 0.17655468674201472,
+            "init_rank_common": 0.006357233130000245,
+            "init_rank_expert": 0.006357233130000245
+        },
+        "278": {
+            "node_id": 278,
+            "description": "RULE 21 (Command and Scripting Interpreter - T1623)",
+            "node_type": "AND",
+            "children": [
+                490
+            ],
+            "parents": [
+                183
+            ],
+            "host_name": "fileServer_7",
+            "description1": null,
+            "network_zone": "internal",
+            "depth": 3,
+            "riskValue": 0.23418890135404302,
+            "riskValue2": 0.23418890135404302,
+            "init_rank_common": 0.005959426388228094,
+            "init_rank_expert": 0.005959426388228094
+        },
+        "282": {
+            "node_id": 282,
+            "description": "RULE 34 (Remote Service Session SSH Hijacking - T1563.001)",
+            "node_type": "AND",
+            "children": [
+                490
+            ],
+            "parents": [
+                178,
+                181,
+                200
+            ],
+            "host_name": "fileServer_7",
+            "description1": null,
+            "network_zone": "internal",
+            "depth": 4,
+            "riskValue": 0.17655468674201472,
+            "riskValue2": 0.17655468674201472,
+            "init_rank_common": 0.006357233637817116,
+            "init_rank_expert": 0.006357233637817116
+        },
+        "287": {
+            "node_id": 287,
+            "description": "RULE 26 (Remote Services - SMB Windows Admin Shares - T1021.002)",
+            "node_type": "AND",
+            "children": [
+                286
+            ],
+            "parents": [
+                290
+            ],
+            "host_name": "mailServer_1",
+            "description1": null,
+            "network_zone": "internal",
+            "depth": 2,
+            "riskValue": 0.4022631085210197,
+            "riskValue2": 0.4022631085210197,
+            "init_rank_common": 0.006957171727239469,
+            "init_rank_expert": 0.006957171727239469
+        },
+        "290": {
+            "node_id": 290,
+            "description": "RULE 9 (DDOS-Application or System Exploitation - T1499.004)",
+            "node_type": "AND",
+            "children": [
+                287
+            ],
+            "parents": [
+                71
+            ],
+            "host_name": "webServer_1",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.479024,
+            "riskValue2": 0.479024,
+            "init_rank_common": 0.006305910374802786,
+            "init_rank_expert": 0.006305910374802786
+        },
+        "296": {
+            "node_id": 296,
+            "description": "RULE 30 (Use Alternate Authentication Material - Pass the Hash - T1550.002)",
+            "node_type": "AND",
+            "children": [
+                286
+            ],
+            "parents": [
+                239,
+                299
+            ],
+            "host_name": "mailServer_1",
+            "description1": null,
+            "network_zone": "internal",
+            "depth": 2,
+            "riskValue": 0.3217036140096819,
+            "riskValue2": 0.3217036140096819,
+            "init_rank_common": 0.006002254320944778,
+            "init_rank_expert": 0.006002254320944778
+        },
+        "299": {
+            "node_id": 299,
+            "description": "RULE 5 (OS Credential Dumping LSASS Memory - T1003.001)",
+            "node_type": "AND",
+            "children": [
+                296,
+                347,
+                351,
+                361
+            ],
+            "parents": [
+                239
+            ],
+            "host_name": "fileServer_1",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.429824,
+            "riskValue2": 0.429824,
+            "init_rank_common": 0.007350552642832789,
+            "init_rank_expert": 0.007350552642832789
+        },
+        "306": {
+            "node_id": 306,
+            "description": "RULE 26 (Remote Services - SMB Windows Admin Shares - T1021.002)",
+            "node_type": "AND",
+            "children": [
+                305
+            ],
+            "parents": [
+                309
+            ],
+            "host_name": "mailServer_2",
+            "description1": null,
+            "network_zone": "internal",
+            "depth": 2,
+            "riskValue": 0.4022631085210197,
+            "riskValue2": 0.4022631085210197,
+            "init_rank_common": 0.006957166192682604,
+            "init_rank_expert": 0.006957166192682604
+        },
+        "309": {
+            "node_id": 309,
+            "description": "RULE 9 (DDOS-Application or System Exploitation - T1499.004)",
+            "node_type": "AND",
+            "children": [
+                306
+            ],
+            "parents": [
+                75
+            ],
+            "host_name": "webServer_2",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.479024,
+            "riskValue2": 0.479024,
+            "init_rank_common": 0.006305906749650897,
+            "init_rank_expert": 0.006305906749650897
+        },
+        "315": {
+            "node_id": 315,
+            "description": "RULE 30 (Use Alternate Authentication Material - Pass the Hash - T1550.002)",
+            "node_type": "AND",
+            "children": [
+                305
+            ],
+            "parents": [
+                243,
+                318
+            ],
+            "host_name": "mailServer_2",
+            "description1": null,
+            "network_zone": "internal",
+            "depth": 2,
+            "riskValue": 0.3217036140096819,
+            "riskValue2": 0.3217036140096819,
+            "init_rank_common": 0.006002250945913186,
+            "init_rank_expert": 0.006002250945913186
+        },
+        "318": {
+            "node_id": 318,
+            "description": "RULE 5 (OS Credential Dumping LSASS Memory - T1003.001)",
+            "node_type": "AND",
+            "children": [
+                315,
+                368,
+                372,
+                382
+            ],
+            "parents": [
+                243
+            ],
+            "host_name": "fileServer_2",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.429824,
+            "riskValue2": 0.429824,
+            "init_rank_common": 0.007350547775593086,
+            "init_rank_expert": 0.007350547775593086
+        },
+        "325": {
+            "node_id": 325,
+            "description": "RULE 26 (Remote Services - SMB Windows Admin Shares - T1021.002)",
+            "node_type": "AND",
+            "children": [
+                324
+            ],
+            "parents": [
+                328
+            ],
+            "host_name": "mailServer_3",
+            "description1": null,
+            "network_zone": "internal",
+            "depth": 2,
+            "riskValue": 0.4022631085210197,
+            "riskValue2": 0.4022631085210197,
+            "init_rank_common": 0.006957174108157932,
+            "init_rank_expert": 0.006957174108157932
+        },
+        "328": {
+            "node_id": 328,
+            "description": "RULE 9 (DDOS-Application or System Exploitation - T1499.004)",
+            "node_type": "AND",
+            "children": [
+                325
+            ],
+            "parents": [
+                79
+            ],
+            "host_name": "webServer_3",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.479024,
+            "riskValue2": 0.479024,
+            "init_rank_common": 0.006305910921683448,
+            "init_rank_expert": 0.006305910921683448
+        },
+        "334": {
+            "node_id": 334,
+            "description": "RULE 30 (Use Alternate Authentication Material - Pass the Hash - T1550.002)",
+            "node_type": "AND",
+            "children": [
+                324
+            ],
+            "parents": [
+                247,
+                337
+            ],
+            "host_name": "mailServer_3",
+            "description1": null,
+            "network_zone": "internal",
+            "depth": 2,
+            "riskValue": 0.3217036140096819,
+            "riskValue2": 0.3217036140096819,
+            "init_rank_common": 0.006002255836259579,
+            "init_rank_expert": 0.006002255836259579
+        },
+        "337": {
+            "node_id": 337,
+            "description": "RULE 5 (OS Credential Dumping LSASS Memory - T1003.001)",
+            "node_type": "AND",
+            "children": [
+                334,
+                389,
+                393,
+                403
+            ],
+            "parents": [
+                247
+            ],
+            "host_name": "fileServer_3",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.429824,
+            "riskValue2": 0.429824,
+            "init_rank_common": 0.007350554445581808,
+            "init_rank_expert": 0.007350554445581808
+        },
+        "344": {
+            "node_id": 344,
+            "description": "RULE 24 (Command and Scripting Interpreter - Visual Basic - T1059.005)",
+            "node_type": "AND",
+            "children": [
+                343
+            ],
+            "parents": [
+                47
+            ],
+            "host_name": "subnet_1_1",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.6729984000000001,
+            "riskValue2": 0.6729984000000001,
+            "init_rank_common": 0.00610062039894447,
+            "init_rank_expert": 0.00610062039894447
+        },
+        "347": {
+            "node_id": 347,
+            "description": "RULE 28 (Remote Services - Windows Remote Management - T1021.006)",
+            "node_type": "AND",
+            "children": [
+                343
+            ],
+            "parents": [
+                299,
+                351,
+                356
+            ],
+            "host_name": "subnet_1_1",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 3,
+            "riskValue": 0.29800384030043864,
+            "riskValue2": 0.29800384030043864,
+            "init_rank_common": 0.007803685532965808,
+            "init_rank_expert": 0.007803685532965808
+        },
+        "351": {
+            "node_id": 351,
+            "description": "RULE 28 (Remote Services - Windows Remote Management - T1021.006)",
+            "node_type": "AND",
+            "children": [
+                347
+            ],
+            "parents": [
+                239,
+                299
+            ],
+            "host_name": "subnet_1_2",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 2,
+            "riskValue": 0.4022631085210197,
+            "riskValue2": 0.4022631085210197,
+            "init_rank_common": 0.005425206355889817,
+            "init_rank_expert": 0.005425206355889817
+        },
+        "356": {
+            "node_id": 356,
+            "description": "RULE 8 (Exploitation for Client Execution internet - T1203)",
+            "node_type": "AND",
+            "children": [
+                347
+            ],
+            "parents": [
+                51
+            ],
+            "host_name": "subnet_1_2",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.45793827400000003,
+            "riskValue2": 0.45793827400000003,
+            "init_rank_common": 0.005074985147033924,
+            "init_rank_expert": 0.005074985147033924
+        },
+        "361": {
+            "node_id": 361,
+            "description": "RULE 31 (Remote Service Session RDP Hijacking - T1563.002)",
+            "node_type": "AND",
+            "children": [
+                343
+            ],
+            "parents": [
+                239,
+                299
+            ],
+            "host_name": "subnet_1_1",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 2,
+            "riskValue": 0.3217036140096819,
+            "riskValue2": 0.3217036140096819,
+            "init_rank_common": 0.005577218471017586,
+            "init_rank_expert": 0.005577218471017586
+        },
+        "365": {
+            "node_id": 365,
+            "description": "RULE 24 (Command and Scripting Interpreter - Visual Basic - T1059.005)",
+            "node_type": "AND",
+            "children": [
+                364
+            ],
+            "parents": [
+                55
+            ],
+            "host_name": "subnet_2_1",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.6729984000000001,
+            "riskValue2": 0.6729984000000001,
+            "init_rank_common": 0.006100617405836731,
+            "init_rank_expert": 0.006100617405836731
+        },
+        "368": {
+            "node_id": 368,
+            "description": "RULE 28 (Remote Services - Windows Remote Management - T1021.006)",
+            "node_type": "AND",
+            "children": [
+                364
+            ],
+            "parents": [
+                318,
+                372,
+                377
+            ],
+            "host_name": "subnet_2_1",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 3,
+            "riskValue": 0.29800384030043864,
+            "riskValue2": 0.29800384030043864,
+            "init_rank_common": 0.007803681093328297,
+            "init_rank_expert": 0.007803681093328297
+        },
+        "372": {
+            "node_id": 372,
+            "description": "RULE 28 (Remote Services - Windows Remote Management - T1021.006)",
+            "node_type": "AND",
+            "children": [
+                368
+            ],
+            "parents": [
+                243,
+                318
+            ],
+            "host_name": "subnet_2_2",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 2,
+            "riskValue": 0.4022631085210197,
+            "riskValue2": 0.4022631085210197,
+            "init_rank_common": 0.0054252037978305,
+            "init_rank_expert": 0.0054252037978305
+        },
+        "377": {
+            "node_id": 377,
+            "description": "RULE 8 (Exploitation for Client Execution internet - T1203)",
+            "node_type": "AND",
+            "children": [
+                368
+            ],
+            "parents": [
+                59
+            ],
+            "host_name": "subnet_2_2",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.45793827400000003,
+            "riskValue2": 0.45793827400000003,
+            "init_rank_common": 0.005074983928136403,
+            "init_rank_expert": 0.005074983928136403
+        },
+        "382": {
+            "node_id": 382,
+            "description": "RULE 31 (Remote Service Session RDP Hijacking - T1563.002)",
+            "node_type": "AND",
+            "children": [
+                364
+            ],
+            "parents": [
+                243,
+                318
+            ],
+            "host_name": "subnet_2_1",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 2,
+            "riskValue": 0.3217036140096819,
+            "riskValue2": 0.3217036140096819,
+            "init_rank_common": 0.005577215692979952,
+            "init_rank_expert": 0.005577215692979952
+        },
+        "386": {
+            "node_id": 386,
+            "description": "RULE 24 (Command and Scripting Interpreter - Visual Basic - T1059.005)",
+            "node_type": "AND",
+            "children": [
+                385
+            ],
+            "parents": [
+                63
+            ],
+            "host_name": "subnet_3_1",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.6729984000000001,
+            "riskValue2": 0.6729984000000001,
+            "init_rank_common": 0.006100621366646944,
+            "init_rank_expert": 0.006100621366646944
+        },
+        "389": {
+            "node_id": 389,
+            "description": "RULE 28 (Remote Services - Windows Remote Management - T1021.006)",
+            "node_type": "AND",
+            "children": [
+                385
+            ],
+            "parents": [
+                337,
+                393,
+                398
+            ],
+            "host_name": "subnet_3_1",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 3,
+            "riskValue": 0.29800384030043864,
+            "riskValue2": 0.29800384030043864,
+            "init_rank_common": 0.007803686804251854,
+            "init_rank_expert": 0.007803686804251854
+        },
+        "393": {
+            "node_id": 393,
+            "description": "RULE 28 (Remote Services - Windows Remote Management - T1021.006)",
+            "node_type": "AND",
+            "children": [
+                389
+            ],
+            "parents": [
+                247,
+                337
+            ],
+            "host_name": "subnet_3_2",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 2,
+            "riskValue": 0.4022631085210197,
+            "riskValue2": 0.4022631085210197,
+            "init_rank_common": 0.00542520759047146,
+            "init_rank_expert": 0.00542520759047146
+        },
+        "398": {
+            "node_id": 398,
+            "description": "RULE 8 (Exploitation for Client Execution internet - T1203)",
+            "node_type": "AND",
+            "children": [
+                389
+            ],
+            "parents": [
+                67
+            ],
+            "host_name": "subnet_3_2",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.45793827400000003,
+            "riskValue2": 0.45793827400000003,
+            "init_rank_common": 0.005074985931941371,
+            "init_rank_expert": 0.005074985931941371
+        },
+        "403": {
+            "node_id": 403,
+            "description": "RULE 31 (Remote Service Session RDP Hijacking - T1563.002)",
+            "node_type": "AND",
+            "children": [
+                385
+            ],
+            "parents": [
+                247,
+                337
+            ],
+            "host_name": "subnet_3_1",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 2,
+            "riskValue": 0.3217036140096819,
+            "riskValue2": 0.3217036140096819,
+            "init_rank_common": 0.005577219615379903,
+            "init_rank_expert": 0.005577219615379903
+        },
+        "407": {
+            "node_id": 407,
+            "description": "RULE 14 (Process Injection - T1055)",
+            "node_type": "AND",
+            "children": [
+                406
+            ],
+            "parents": [
+                409
+            ],
+            "host_name": "workStation_1",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.5073632,
+            "riskValue2": 0.5073632,
+            "init_rank_common": 0.006642081368328876,
+            "init_rank_expert": 0.006642081368328876
+        },
+        "409": {
+            "node_id": 409,
+            "description": "RULE 2 (Valid Accounts - T1078)",
+            "node_type": "AND",
+            "children": [
+                407
+            ],
+            "parents": [
+                5
+            ],
+            "host_name": "workStation_1",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.5681632,
+            "riskValue2": 0.5681632,
+            "init_rank_common": 0.0057695394498087655,
+            "init_rank_expert": 0.0057695394498087655
+        },
+        "414": {
+            "node_id": 414,
+            "description": "RULE 23 (Command and Scripting Interpreter - Visual Basic - T1059.005)",
+            "node_type": "AND",
+            "children": [
+                406
+            ],
+            "parents": [
+                239
+            ],
+            "host_name": "workStation_1",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 2,
+            "riskValue": 0.4985694772096431,
+            "riskValue2": 0.4985694772096431,
+            "init_rank_common": 0.005619400443998245,
+            "init_rank_expert": 0.005619400443998245
+        },
+        "419": {
+            "node_id": 419,
+            "description": "RULE 14 (Process Injection - T1055)",
+            "node_type": "AND",
+            "children": [
+                418
+            ],
+            "parents": [
+                421
+            ],
+            "host_name": "workStation_2",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.5073632,
+            "riskValue2": 0.5073632,
+            "init_rank_common": 0.006642081393201708,
+            "init_rank_expert": 0.006642081393201708
+        },
+        "421": {
+            "node_id": 421,
+            "description": "RULE 2 (Valid Accounts - T1078)",
+            "node_type": "AND",
+            "children": [
+                419
+            ],
+            "parents": [
+                5
+            ],
+            "host_name": "workStation_2",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.5681632,
+            "riskValue2": 0.5681632,
+            "init_rank_common": 0.005769538315694985,
+            "init_rank_expert": 0.005769538315694985
+        },
+        "426": {
+            "node_id": 426,
+            "description": "RULE 23 (Command and Scripting Interpreter - Visual Basic - T1059.005)",
+            "node_type": "AND",
+            "children": [
+                418
+            ],
+            "parents": [
+                243
+            ],
+            "host_name": "workStation_2",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 2,
+            "riskValue": 0.4985694772096431,
+            "riskValue2": 0.4985694772096431,
+            "init_rank_common": 0.0056193992470781155,
+            "init_rank_expert": 0.0056193992470781155
+        },
+        "431": {
+            "node_id": 431,
+            "description": "RULE 14 (Process Injection - T1055)",
+            "node_type": "AND",
+            "children": [
+                430
+            ],
+            "parents": [
+                433
+            ],
+            "host_name": "workStation_3",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.5073632,
+            "riskValue2": 0.5073632,
+            "init_rank_common": 0.006642082126556661,
+            "init_rank_expert": 0.006642082126556661
+        },
+        "433": {
+            "node_id": 433,
+            "description": "RULE 2 (Valid Accounts - T1078)",
+            "node_type": "AND",
+            "children": [
+                431
+            ],
+            "parents": [
+                5
+            ],
+            "host_name": "workStation_3",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 1,
+            "riskValue": 0.5681632,
+            "riskValue2": 0.5681632,
+            "init_rank_common": 0.005769539306157331,
+            "init_rank_expert": 0.005769539306157331
+        },
+        "438": {
+            "node_id": 438,
+            "description": "RULE 23 (Command and Scripting Interpreter - Visual Basic - T1059.005)",
+            "node_type": "AND",
+            "children": [
+                430
+            ],
+            "parents": [
+                247
+            ],
+            "host_name": "workStation_3",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 2,
+            "riskValue": 0.4985694772096431,
+            "riskValue2": 0.4985694772096431,
+            "init_rank_common": 0.0056194014000986985,
+            "init_rank_expert": 0.0056194014000986985
+        },
+        "443": {
+            "node_id": 443,
+            "description": "RULE 16 (Scheduled Task Job At - T1053.002)",
+            "node_type": "AND",
+            "children": [
+                442
+            ],
+            "parents": [
+                445
+            ],
+            "host_name": "workStation_4",
+            "description1": null,
+            "network_zone": "internal",
+            "depth": 4,
+            "riskValue": 0.18937949699571552,
+            "riskValue2": 0.18937949699571552,
+            "init_rank_common": 0.00751924312087588,
+            "init_rank_expert": 0.00751924312087588
+        },
+        "445": {
+            "node_id": 445,
+            "description": "RULE 33 (Exploitation of Remote Services - T1210)",
+            "node_type": "AND",
+            "children": [
+                443
+            ],
+            "parents": [
+                88,
+                91,
+                110
+            ],
+            "host_name": "workStation_4",
+            "description1": null,
+            "network_zone": "internal",
+            "depth": 4,
+            "riskValue": 0.16918722509025408,
+            "riskValue2": 0.16918722509025408,
+            "init_rank_common": 0.007440255276323358,
+            "init_rank_expert": 0.007440255276323358
+        },
+        "451": {
+            "node_id": 451,
+            "description": "RULE 32 (Exploitation of Remote Services - T1210)",
+            "node_type": "AND",
+            "children": [
+                442
+            ],
+            "parents": [
+                251,
+                255
+            ],
+            "host_name": "workStation_4",
+            "description1": null,
+            "network_zone": "internal",
+            "depth": 5,
+            "riskValue": 0.12533697905343932,
+            "riskValue2": 0.12533697905343932,
+            "init_rank_common": 0.00823686738256995,
+            "init_rank_expert": 0.00823686738256995
+        },
+        "456": {
+            "node_id": 456,
+            "description": "RULE 16 (Scheduled Task Job At - T1053.002)",
+            "node_type": "AND",
+            "children": [
+                455
+            ],
+            "parents": [
+                458
+            ],
+            "host_name": "workStation_5",
+            "description1": null,
+            "network_zone": "internal",
+            "depth": 4,
+            "riskValue": 0.18937949699571552,
+            "riskValue2": 0.18937949699571552,
+            "init_rank_common": 0.007519241560983204,
+            "init_rank_expert": 0.007519241560983204
+        },
+        "458": {
+            "node_id": 458,
+            "description": "RULE 33 (Exploitation of Remote Services - T1210)",
+            "node_type": "AND",
+            "children": [
+                456
+            ],
+            "parents": [
+                118,
+                121,
+                140
+            ],
+            "host_name": "workStation_5",
+            "description1": null,
+            "network_zone": "internal",
+            "depth": 4,
+            "riskValue": 0.16918722509025408,
+            "riskValue2": 0.16918722509025408,
+            "init_rank_common": 0.0074402547149221305,
+            "init_rank_expert": 0.0074402547149221305
+        },
+        "464": {
+            "node_id": 464,
+            "description": "RULE 32 (Exploitation of Remote Services - T1210)",
+            "node_type": "AND",
+            "children": [
+                455
+            ],
+            "parents": [
+                260,
+                264
+            ],
+            "host_name": "workStation_5",
+            "description1": null,
+            "network_zone": "internal",
+            "depth": 5,
+            "riskValue": 0.12533697905343932,
+            "riskValue2": 0.12533697905343932,
+            "init_rank_common": 0.008236867213082326,
+            "init_rank_expert": 0.008236867213082326
+        },
+        "469": {
+            "node_id": 469,
+            "description": "RULE 16 (Scheduled Task Job At - T1053.002)",
+            "node_type": "AND",
+            "children": [
+                468
+            ],
+            "parents": [
+                471
+            ],
+            "host_name": "workStation_6",
+            "description1": null,
+            "network_zone": "internal",
+            "depth": 4,
+            "riskValue": 0.18937949699571552,
+            "riskValue2": 0.18937949699571552,
+            "init_rank_common": 0.007519246418527789,
+            "init_rank_expert": 0.007519246418527789
+        },
+        "471": {
+            "node_id": 471,
+            "description": "RULE 33 (Exploitation of Remote Services - T1210)",
+            "node_type": "AND",
+            "children": [
+                469
+            ],
+            "parents": [
+                148,
+                151,
+                170
+            ],
+            "host_name": "workStation_6",
+            "description1": null,
+            "network_zone": "internal",
+            "depth": 4,
+            "riskValue": 0.16918722509025408,
+            "riskValue2": 0.16918722509025408,
+            "init_rank_common": 0.007440251948306878,
+            "init_rank_expert": 0.007440251948306878
+        },
+        "477": {
+            "node_id": 477,
+            "description": "RULE 32 (Exploitation of Remote Services - T1210)",
+            "node_type": "AND",
+            "children": [
+                468
+            ],
+            "parents": [
+                269,
+                273
+            ],
+            "host_name": "workStation_6",
+            "description1": null,
+            "network_zone": "internal",
+            "depth": 5,
+            "riskValue": 0.12533697905343932,
+            "riskValue2": 0.12533697905343932,
+            "init_rank_common": 0.008236868681054256,
+            "init_rank_expert": 0.008236868681054256
+        },
+        "482": {
+            "node_id": 482,
+            "description": "RULE 16 (Scheduled Task Job At - T1053.002)",
+            "node_type": "AND",
+            "children": [
+                481
+            ],
+            "parents": [
+                484
+            ],
+            "host_name": "workStation_7",
+            "description1": null,
+            "network_zone": "internal",
+            "depth": 4,
+            "riskValue": 0.18937949699571552,
+            "riskValue2": 0.18937949699571552,
+            "init_rank_common": 0.007519244536586797,
+            "init_rank_expert": 0.007519244536586797
+        },
+        "484": {
+            "node_id": 484,
+            "description": "RULE 33 (Exploitation of Remote Services - T1210)",
+            "node_type": "AND",
+            "children": [
+                482
+            ],
+            "parents": [
+                178,
+                181,
+                200
+            ],
+            "host_name": "workStation_7",
+            "description1": null,
+            "network_zone": "internal",
+            "depth": 4,
+            "riskValue": 0.16918722509025408,
+            "riskValue2": 0.16918722509025408,
+            "init_rank_common": 0.007440253110802042,
+            "init_rank_expert": 0.007440253110802042
+        },
+        "490": {
+            "node_id": 490,
+            "description": "RULE 32 (Exploitation of Remote Services - T1210)",
+            "node_type": "AND",
+            "children": [
+                481
+            ],
+            "parents": [
+                278,
+                282
+            ],
+            "host_name": "workStation_7",
+            "description1": null,
+            "network_zone": "internal",
+            "depth": 5,
+            "riskValue": 0.12533697905343932,
+            "riskValue2": 0.12533697905343932,
+            "init_rank_common": 0.00823686817918892,
+            "init_rank_expert": 0.00823686817918892
+        },
+        "5": {
+            "node_id": 5,
+            "description": "attackerLocated(internet)",
+            "node_type": "LEAF",
+            "children": [
+                2,
+                7,
+                11,
+                15,
+                19,
+                23,
+                27,
+                31,
+                35,
+                39,
+                43,
+                47,
+                51,
+                55,
+                59,
+                63,
+                67,
+                71,
+                75,
+                79,
+                88,
+                101,
+                118,
+                131,
+                148,
+                161,
+                178,
+                191,
+                409,
+                421,
+                433
+            ],
+            "parents": [],
+            "host_name": "internet",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 0,
+            "riskValue": 0.5,
+            "riskValue2": 0.5,
+            "init_rank_common": 0.03082446100235952,
+            "init_rank_expert": 0.03082446100235952
+        },
+        "82": {
+            "node_id": 82,
+            "description": "execCode(citrixServer_4,admin)",
+            "node_type": "OR",
+            "children": [],
+            "parents": [
+                83,
+                111
+            ],
+            "host_name": "citrixServer_4",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 4,
+            "riskValue": 0.45793827400000003,
+            "riskValue2": 0.45793827400000003,
+            "init_rank_common": 0.010141215835309303,
+            "init_rank_expert": 0.010141215835309303
+        },
+        "112": {
+            "node_id": 112,
+            "description": "execCode(citrixServer_5,admin)",
+            "node_type": "OR",
+            "children": [],
+            "parents": [
+                113,
+                141
+            ],
+            "host_name": "citrixServer_5",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 4,
+            "riskValue": 0.45793827400000003,
+            "riskValue2": 0.45793827400000003,
+            "init_rank_common": 0.010141213977203165,
+            "init_rank_expert": 0.010141213977203165
+        },
+        "142": {
+            "node_id": 142,
+            "description": "execCode(citrixServer_6,admin)",
+            "node_type": "OR",
+            "children": [],
+            "parents": [
+                143,
+                171
+            ],
+            "host_name": "citrixServer_6",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 4,
+            "riskValue": 0.45793827400000003,
+            "riskValue2": 0.45793827400000003,
+            "init_rank_common": 0.010141219065624709,
+            "init_rank_expert": 0.010141219065624709
+        },
+        "172": {
+            "node_id": 172,
+            "description": "execCode(citrixServer_7,admin)",
+            "node_type": "OR",
+            "children": [],
+            "parents": [
+                173,
+                201
+            ],
+            "host_name": "citrixServer_7",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 4,
+            "riskValue": 0.45793827400000003,
+            "riskValue2": 0.45793827400000003,
+            "init_rank_common": 0.010141217543528248,
+            "init_rank_expert": 0.010141217543528248
+        },
+        "218": {
+            "node_id": 218,
+            "description": "execCode(dataHistorian_4,root)",
+            "node_type": "OR",
+            "children": [],
+            "parents": [
+                219
+            ],
+            "host_name": "dataHistorian_4",
+            "description1": null,
+            "network_zone": "internal",
+            "depth": 2,
+            "riskValue": 0.332348833435115,
+            "riskValue2": 0.332348833435115,
+            "init_rank_common": 0.008868661545464614,
+            "init_rank_expert": 0.008868661545464614
+        },
+        "223": {
+            "node_id": 223,
+            "description": "execCode(dataHistorian_5,root)",
+            "node_type": "OR",
+            "children": [],
+            "parents": [
+                224
+            ],
+            "host_name": "dataHistorian_5",
+            "description1": null,
+            "network_zone": "internal",
+            "depth": 2,
+            "riskValue": 0.332348833435115,
+            "riskValue2": 0.332348833435115,
+            "init_rank_common": 0.008868655450744183,
+            "init_rank_expert": 0.008868655450744183
+        },
+        "228": {
+            "node_id": 228,
+            "description": "execCode(dataHistorian_6,root)",
+            "node_type": "OR",
+            "children": [],
+            "parents": [
+                229
+            ],
+            "host_name": "dataHistorian_6",
+            "description1": null,
+            "network_zone": "internal",
+            "depth": 2,
+            "riskValue": 0.332348833435115,
+            "riskValue2": 0.332348833435115,
+            "init_rank_common": 0.00886866738751853,
+            "init_rank_expert": 0.00886866738751853
+        },
+        "233": {
+            "node_id": 233,
+            "description": "execCode(dataHistorian_7,root)",
+            "node_type": "OR",
+            "children": [],
+            "parents": [
+                234
+            ],
+            "host_name": "dataHistorian_7",
+            "description1": null,
+            "network_zone": "internal",
+            "depth": 2,
+            "riskValue": 0.332348833435115,
+            "riskValue2": 0.332348833435115,
+            "init_rank_common": 0.008868663736690093,
+            "init_rank_expert": 0.008868663736690093
+        },
+        "286": {
+            "node_id": 286,
+            "description": "execCode(mailServer_1,root)",
+            "node_type": "OR",
+            "children": [],
+            "parents": [
+                287,
+                296
+            ],
+            "host_name": "mailServer_1",
+            "description1": null,
+            "network_zone": "internal",
+            "depth": 2,
+            "riskValue": 0.4022631085210197,
+            "riskValue2": 0.4022631085210197,
+            "init_rank_common": 0.01024677537414231,
+            "init_rank_expert": 0.01024677537414231
+        },
+        "305": {
+            "node_id": 305,
+            "description": "execCode(mailServer_2,root)",
+            "node_type": "OR",
+            "children": [],
+            "parents": [
+                306,
+                315
+            ],
+            "host_name": "mailServer_2",
+            "description1": null,
+            "network_zone": "internal",
+            "depth": 2,
+            "riskValue": 0.4022631085210197,
+            "riskValue2": 0.4022631085210197,
+            "init_rank_common": 0.010246770997854211,
+            "init_rank_expert": 0.010246770997854211
+        },
+        "324": {
+            "node_id": 324,
+            "description": "execCode(mailServer_3,root)",
+            "node_type": "OR",
+            "children": [],
+            "parents": [
+                325,
+                334
+            ],
+            "host_name": "mailServer_3",
+            "description1": null,
+            "network_zone": "internal",
+            "depth": 2,
+            "riskValue": 0.4022631085210197,
+            "riskValue2": 0.4022631085210197,
+            "init_rank_common": 0.010246776190037273,
+            "init_rank_expert": 0.010246776190037273
+        },
+        "343": {
+            "node_id": 343,
+            "description": "execCode(subnet_1_1,admin)",
+            "node_type": "OR",
+            "children": [],
+            "parents": [
+                344,
+                347,
+                361
+            ],
+            "host_name": "subnet_1_1",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 3,
+            "riskValue": 0.6729984000000001,
+            "riskValue2": 0.6729984000000001,
+            "init_rank_common": 0.01202213105396234,
+            "init_rank_expert": 0.01202213105396234
+        },
+        "364": {
+            "node_id": 364,
+            "description": "execCode(subnet_2_1,admin)",
+            "node_type": "OR",
+            "children": [],
+            "parents": [
+                365,
+                368,
+                382
+            ],
+            "host_name": "subnet_2_1",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 3,
+            "riskValue": 0.6729984000000001,
+            "riskValue2": 0.6729984000000001,
+            "init_rank_common": 0.012022125188972855,
+            "init_rank_expert": 0.012022125188972855
+        },
+        "385": {
+            "node_id": 385,
+            "description": "execCode(subnet_3_1,admin)",
+            "node_type": "OR",
+            "children": [],
+            "parents": [
+                386,
+                389,
+                403
+            ],
+            "host_name": "subnet_3_1",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 3,
+            "riskValue": 0.6729984000000001,
+            "riskValue2": 0.6729984000000001,
+            "init_rank_common": 0.012022133935668464,
+            "init_rank_expert": 0.012022133935668464
+        },
+        "406": {
+            "node_id": 406,
+            "description": "execCode(workStation_1,admin)",
+            "node_type": "OR",
+            "children": [],
+            "parents": [
+                407,
+                414
+            ],
+            "host_name": "workStation_1",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 2,
+            "riskValue": 0.5073632,
+            "riskValue2": 0.5073632,
+            "init_rank_common": 0.010056796521910986,
+            "init_rank_expert": 0.010056796521910986
+        },
+        "418": {
+            "node_id": 418,
+            "description": "execCode(workStation_2,admin)",
+            "node_type": "OR",
+            "children": [],
+            "parents": [
+                419,
+                426
+            ],
+            "host_name": "workStation_2",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 2,
+            "riskValue": 0.5073632,
+            "riskValue2": 0.5073632,
+            "init_rank_common": 0.010056793876843103,
+            "init_rank_expert": 0.010056793876843103
+        },
+        "430": {
+            "node_id": 430,
+            "description": "execCode(workStation_3,admin)",
+            "node_type": "OR",
+            "children": [],
+            "parents": [
+                431,
+                438
+            ],
+            "host_name": "workStation_3",
+            "description1": null,
+            "network_zone": "external",
+            "depth": 2,
+            "riskValue": 0.5073632,
+            "riskValue2": 0.5073632,
+            "init_rank_common": 0.010056796513705954,
+            "init_rank_expert": 0.010056796513705954
+        },
+        "442": {
+            "node_id": 442,
+            "description": "execCode(workStation_4,admin)",
+            "node_type": "OR",
+            "children": [],
+            "parents": [
+                443,
+                451
+            ],
+            "host_name": "workStation_4",
+            "description1": null,
+            "network_zone": "internal",
+            "depth": 5,
+            "riskValue": 0.18937949699571552,
+            "riskValue2": 0.18937949699571552,
+            "init_rank_common": 0.011008047461736413,
+            "init_rank_expert": 0.011008047461736413
+        },
+        "455": {
+            "node_id": 455,
+            "description": "execCode(workStation_5,admin)",
+            "node_type": "OR",
+            "children": [],
+            "parents": [
+                456,
+                464
+            ],
+            "host_name": "workStation_5",
+            "description1": null,
+            "network_zone": "internal",
+            "depth": 5,
+            "riskValue": 0.18937949699571552,
+            "riskValue2": 0.18937949699571552,
+            "init_rank_common": 0.011008044607676957,
+            "init_rank_expert": 0.011008044607676957
+        },
+        "468": {
+            "node_id": 468,
+            "description": "execCode(workStation_6,admin)",
+            "node_type": "OR",
+            "children": [],
+            "parents": [
+                469,
+                477
+            ],
+            "host_name": "workStation_6",
+            "description1": null,
+            "network_zone": "internal",
+            "depth": 5,
+            "riskValue": 0.18937949699571552,
+            "riskValue2": 0.18937949699571552,
+            "init_rank_common": 0.011008046192690421,
+            "init_rank_expert": 0.011008046192690421
+        },
+        "481": {
+            "node_id": 481,
+            "description": "execCode(workStation_7,admin)",
+            "node_type": "OR",
+            "children": [],
+            "parents": [
+                482,
+                490
+            ],
+            "host_name": "workStation_7",
+            "description1": null,
+            "network_zone": "internal",
+            "depth": 5,
+            "riskValue": 0.18937949699571552,
+            "riskValue2": 0.18937949699571552,
+            "init_rank_common": 0.011008045623402013,
+            "init_rank_expert": 0.011008045623402013
+        }
+    },
+    "edges": [
+        {
+            "source": 2,
+            "destination": 111,
+            "type": "and_to_and",
+            "original_path": "2 -> 1 -> 111"
+        },
+        {
+            "source": 7,
+            "destination": 141,
+            "type": "and_to_and",
+            "original_path": "7 -> 6 -> 141"
+        },
+        {
+            "source": 11,
+            "destination": 171,
+            "type": "and_to_and",
+            "original_path": "11 -> 10 -> 171"
+        },
+        {
+            "source": 15,
+            "destination": 201,
+            "type": "and_to_and",
+            "original_path": "15 -> 14 -> 201"
+        },
+        {
+            "source": 19,
+            "destination": 203,
+            "type": "and_to_and",
+            "original_path": "19 -> 18 -> 203"
+        },
+        {
+            "source": 23,
+            "destination": 207,
+            "type": "and_to_and",
+            "original_path": "23 -> 22 -> 207"
+        },
+        {
+            "source": 27,
+            "destination": 211,
+            "type": "and_to_and",
+            "original_path": "27 -> 26 -> 211"
+        },
+        {
+            "source": 31,
+            "destination": 215,
+            "type": "and_to_and",
+            "original_path": "31 -> 30 -> 215"
+        },
+        {
+            "source": 35,
+            "destination": 239,
+            "type": "and_to_and",
+            "original_path": "35 -> 34 -> 239"
+        },
+        {
+            "source": 39,
+            "destination": 243,
+            "type": "and_to_and",
+            "original_path": "39 -> 38 -> 243"
+        },
+        {
+            "source": 43,
+            "destination": 247,
+            "type": "and_to_and",
+            "original_path": "43 -> 42 -> 247"
+        },
+        {
+            "source": 47,
+            "destination": 344,
+            "type": "and_to_and",
+            "original_path": "47 -> 46 -> 344"
+        },
+        {
+            "source": 51,
+            "destination": 356,
+            "type": "and_to_and",
+            "original_path": "51 -> 50 -> 356"
+        },
+        {
+            "source": 55,
+            "destination": 365,
+            "type": "and_to_and",
+            "original_path": "55 -> 54 -> 365"
+        },
+        {
+            "source": 59,
+            "destination": 377,
+            "type": "and_to_and",
+            "original_path": "59 -> 58 -> 377"
+        },
+        {
+            "source": 63,
+            "destination": 386,
+            "type": "and_to_and",
+            "original_path": "63 -> 62 -> 386"
+        },
+        {
+            "source": 67,
+            "destination": 398,
+            "type": "and_to_and",
+            "original_path": "67 -> 66 -> 398"
+        },
+        {
+            "source": 71,
+            "destination": 290,
+            "type": "and_to_and",
+            "original_path": "71 -> 70 -> 290"
+        },
+        {
+            "source": 75,
+            "destination": 309,
+            "type": "and_to_and",
+            "original_path": "75 -> 74 -> 309"
+        },
+        {
+            "source": 79,
+            "destination": 328,
+            "type": "and_to_and",
+            "original_path": "79 -> 78 -> 328"
+        },
+        {
+            "source": 88,
+            "destination": 83,
+            "type": "and_to_and",
+            "original_path": "88 -> 87 -> 83"
+        },
+        {
+            "source": 88,
+            "destination": 255,
+            "type": "and_to_and",
+            "original_path": "88 -> 87 -> 255"
+        },
+        {
+            "source": 88,
+            "destination": 445,
+            "type": "and_to_and",
+            "original_path": "88 -> 87 -> 445"
+        },
+        {
+            "source": 91,
+            "destination": 83,
+            "type": "and_to_and",
+            "original_path": "91 -> 87 -> 83"
+        },
+        {
+            "source": 91,
+            "destination": 255,
+            "type": "and_to_and",
+            "original_path": "91 -> 87 -> 255"
+        },
+        {
+            "source": 91,
+            "destination": 445,
+            "type": "and_to_and",
+            "original_path": "91 -> 87 -> 445"
+        },
+        {
+            "source": 93,
+            "destination": 91,
+            "type": "and_to_and",
+            "original_path": "93 -> 92 -> 91"
+        },
+        {
+            "source": 93,
+            "destination": 110,
+            "type": "and_to_and",
+            "original_path": "93 -> 92 -> 110"
+        },
+        {
+            "source": 93,
+            "destination": 251,
+            "type": "and_to_and",
+            "original_path": "93 -> 92 -> 251"
+        },
+        {
+            "source": 97,
+            "destination": 93,
+            "type": "and_to_and",
+            "original_path": "97 -> 96 -> 93"
+        },
+        {
+            "source": 99,
+            "destination": 97,
+            "type": "and_to_and",
+            "original_path": "99 -> 98 -> 97"
+        },
+        {
+            "source": 101,
+            "destination": 99,
+            "type": "and_to_and",
+            "original_path": "101 -> 100 -> 99"
+        },
+        {
+            "source": 110,
+            "destination": 83,
+            "type": "and_to_and",
+            "original_path": "110 -> 87 -> 83"
+        },
+        {
+            "source": 110,
+            "destination": 255,
+            "type": "and_to_and",
+            "original_path": "110 -> 87 -> 255"
+        },
+        {
+            "source": 110,
+            "destination": 445,
+            "type": "and_to_and",
+            "original_path": "110 -> 87 -> 445"
+        },
+        {
+            "source": 118,
+            "destination": 113,
+            "type": "and_to_and",
+            "original_path": "118 -> 117 -> 113"
+        },
+        {
+            "source": 118,
+            "destination": 264,
+            "type": "and_to_and",
+            "original_path": "118 -> 117 -> 264"
+        },
+        {
+            "source": 118,
+            "destination": 458,
+            "type": "and_to_and",
+            "original_path": "118 -> 117 -> 458"
+        },
+        {
+            "source": 121,
+            "destination": 113,
+            "type": "and_to_and",
+            "original_path": "121 -> 117 -> 113"
+        },
+        {
+            "source": 121,
+            "destination": 264,
+            "type": "and_to_and",
+            "original_path": "121 -> 117 -> 264"
+        },
+        {
+            "source": 121,
+            "destination": 458,
+            "type": "and_to_and",
+            "original_path": "121 -> 117 -> 458"
+        },
+        {
+            "source": 123,
+            "destination": 121,
+            "type": "and_to_and",
+            "original_path": "123 -> 122 -> 121"
+        },
+        {
+            "source": 123,
+            "destination": 140,
+            "type": "and_to_and",
+            "original_path": "123 -> 122 -> 140"
+        },
+        {
+            "source": 123,
+            "destination": 260,
+            "type": "and_to_and",
+            "original_path": "123 -> 122 -> 260"
+        },
+        {
+            "source": 127,
+            "destination": 123,
+            "type": "and_to_and",
+            "original_path": "127 -> 126 -> 123"
+        },
+        {
+            "source": 129,
+            "destination": 127,
+            "type": "and_to_and",
+            "original_path": "129 -> 128 -> 127"
+        },
+        {
+            "source": 131,
+            "destination": 129,
+            "type": "and_to_and",
+            "original_path": "131 -> 130 -> 129"
+        },
+        {
+            "source": 140,
+            "destination": 113,
+            "type": "and_to_and",
+            "original_path": "140 -> 117 -> 113"
+        },
+        {
+            "source": 140,
+            "destination": 264,
+            "type": "and_to_and",
+            "original_path": "140 -> 117 -> 264"
+        },
+        {
+            "source": 140,
+            "destination": 458,
+            "type": "and_to_and",
+            "original_path": "140 -> 117 -> 458"
+        },
+        {
+            "source": 148,
+            "destination": 143,
+            "type": "and_to_and",
+            "original_path": "148 -> 147 -> 143"
+        },
+        {
+            "source": 148,
+            "destination": 273,
+            "type": "and_to_and",
+            "original_path": "148 -> 147 -> 273"
+        },
+        {
+            "source": 148,
+            "destination": 471,
+            "type": "and_to_and",
+            "original_path": "148 -> 147 -> 471"
+        },
+        {
+            "source": 151,
+            "destination": 143,
+            "type": "and_to_and",
+            "original_path": "151 -> 147 -> 143"
+        },
+        {
+            "source": 151,
+            "destination": 273,
+            "type": "and_to_and",
+            "original_path": "151 -> 147 -> 273"
+        },
+        {
+            "source": 151,
+            "destination": 471,
+            "type": "and_to_and",
+            "original_path": "151 -> 147 -> 471"
+        },
+        {
+            "source": 153,
+            "destination": 151,
+            "type": "and_to_and",
+            "original_path": "153 -> 152 -> 151"
+        },
+        {
+            "source": 153,
+            "destination": 170,
+            "type": "and_to_and",
+            "original_path": "153 -> 152 -> 170"
+        },
+        {
+            "source": 153,
+            "destination": 269,
+            "type": "and_to_and",
+            "original_path": "153 -> 152 -> 269"
+        },
+        {
+            "source": 157,
+            "destination": 153,
+            "type": "and_to_and",
+            "original_path": "157 -> 156 -> 153"
+        },
+        {
+            "source": 159,
+            "destination": 157,
+            "type": "and_to_and",
+            "original_path": "159 -> 158 -> 157"
+        },
+        {
+            "source": 161,
+            "destination": 159,
+            "type": "and_to_and",
+            "original_path": "161 -> 160 -> 159"
+        },
+        {
+            "source": 170,
+            "destination": 143,
+            "type": "and_to_and",
+            "original_path": "170 -> 147 -> 143"
+        },
+        {
+            "source": 170,
+            "destination": 273,
+            "type": "and_to_and",
+            "original_path": "170 -> 147 -> 273"
+        },
+        {
+            "source": 170,
+            "destination": 471,
+            "type": "and_to_and",
+            "original_path": "170 -> 147 -> 471"
+        },
+        {
+            "source": 178,
+            "destination": 173,
+            "type": "and_to_and",
+            "original_path": "178 -> 177 -> 173"
+        },
+        {
+            "source": 178,
+            "destination": 282,
+            "type": "and_to_and",
+            "original_path": "178 -> 177 -> 282"
+        },
+        {
+            "source": 178,
+            "destination": 484,
+            "type": "and_to_and",
+            "original_path": "178 -> 177 -> 484"
+        },
+        {
+            "source": 181,
+            "destination": 173,
+            "type": "and_to_and",
+            "original_path": "181 -> 177 -> 173"
+        },
+        {
+            "source": 181,
+            "destination": 282,
+            "type": "and_to_and",
+            "original_path": "181 -> 177 -> 282"
+        },
+        {
+            "source": 181,
+            "destination": 484,
+            "type": "and_to_and",
+            "original_path": "181 -> 177 -> 484"
+        },
+        {
+            "source": 183,
+            "destination": 181,
+            "type": "and_to_and",
+            "original_path": "183 -> 182 -> 181"
+        },
+        {
+            "source": 183,
+            "destination": 200,
+            "type": "and_to_and",
+            "original_path": "183 -> 182 -> 200"
+        },
+        {
+            "source": 183,
+            "destination": 278,
+            "type": "and_to_and",
+            "original_path": "183 -> 182 -> 278"
+        },
+        {
+            "source": 187,
+            "destination": 183,
+            "type": "and_to_and",
+            "original_path": "187 -> 186 -> 183"
+        },
+        {
+            "source": 189,
+            "destination": 187,
+            "type": "and_to_and",
+            "original_path": "189 -> 188 -> 187"
+        },
+        {
+            "source": 191,
+            "destination": 189,
+            "type": "and_to_and",
+            "original_path": "191 -> 190 -> 189"
+        },
+        {
+            "source": 200,
+            "destination": 173,
+            "type": "and_to_and",
+            "original_path": "200 -> 177 -> 173"
+        },
+        {
+            "source": 200,
+            "destination": 282,
+            "type": "and_to_and",
+            "original_path": "200 -> 177 -> 282"
+        },
+        {
+            "source": 200,
+            "destination": 484,
+            "type": "and_to_and",
+            "original_path": "200 -> 177 -> 484"
+        },
+        {
+            "source": 203,
+            "destination": 219,
+            "type": "and_to_and",
+            "original_path": "203 -> 202 -> 219"
+        },
+        {
+            "source": 207,
+            "destination": 224,
+            "type": "and_to_and",
+            "original_path": "207 -> 206 -> 224"
+        },
+        {
+            "source": 211,
+            "destination": 229,
+            "type": "and_to_and",
+            "original_path": "211 -> 210 -> 229"
+        },
+        {
+            "source": 215,
+            "destination": 234,
+            "type": "and_to_and",
+            "original_path": "215 -> 214 -> 234"
+        },
+        {
+            "source": 239,
+            "destination": 299,
+            "type": "and_to_and",
+            "original_path": "239 -> 238 -> 299"
+        },
+        {
+            "source": 239,
+            "destination": 296,
+            "type": "and_to_and",
+            "original_path": "239 -> 238 -> 296"
+        },
+        {
+            "source": 239,
+            "destination": 351,
+            "type": "and_to_and",
+            "original_path": "239 -> 238 -> 351"
+        },
+        {
+            "source": 239,
+            "destination": 361,
+            "type": "and_to_and",
+            "original_path": "239 -> 238 -> 361"
+        },
+        {
+            "source": 239,
+            "destination": 414,
+            "type": "and_to_and",
+            "original_path": "239 -> 238 -> 414"
+        },
+        {
+            "source": 243,
+            "destination": 318,
+            "type": "and_to_and",
+            "original_path": "243 -> 242 -> 318"
+        },
+        {
+            "source": 243,
+            "destination": 315,
+            "type": "and_to_and",
+            "original_path": "243 -> 242 -> 315"
+        },
+        {
+            "source": 243,
+            "destination": 372,
+            "type": "and_to_and",
+            "original_path": "243 -> 242 -> 372"
+        },
+        {
+            "source": 243,
+            "destination": 382,
+            "type": "and_to_and",
+            "original_path": "243 -> 242 -> 382"
+        },
+        {
+            "source": 243,
+            "destination": 426,
+            "type": "and_to_and",
+            "original_path": "243 -> 242 -> 426"
+        },
+        {
+            "source": 247,
+            "destination": 337,
+            "type": "and_to_and",
+            "original_path": "247 -> 246 -> 337"
+        },
+        {
+            "source": 247,
+            "destination": 334,
+            "type": "and_to_and",
+            "original_path": "247 -> 246 -> 334"
+        },
+        {
+            "source": 247,
+            "destination": 393,
+            "type": "and_to_and",
+            "original_path": "247 -> 246 -> 393"
+        },
+        {
+            "source": 247,
+            "destination": 403,
+            "type": "and_to_and",
+            "original_path": "247 -> 246 -> 403"
+        },
+        {
+            "source": 247,
+            "destination": 438,
+            "type": "and_to_and",
+            "original_path": "247 -> 246 -> 438"
+        },
+        {
+            "source": 251,
+            "destination": 451,
+            "type": "and_to_and",
+            "original_path": "251 -> 250 -> 451"
+        },
+        {
+            "source": 255,
+            "destination": 451,
+            "type": "and_to_and",
+            "original_path": "255 -> 250 -> 451"
+        },
+        {
+            "source": 260,
+            "destination": 464,
+            "type": "and_to_and",
+            "original_path": "260 -> 259 -> 464"
+        },
+        {
+            "source": 264,
+            "destination": 464,
+            "type": "and_to_and",
+            "original_path": "264 -> 259 -> 464"
+        },
+        {
+            "source": 269,
+            "destination": 477,
+            "type": "and_to_and",
+            "original_path": "269 -> 268 -> 477"
+        },
+        {
+            "source": 273,
+            "destination": 477,
+            "type": "and_to_and",
+            "original_path": "273 -> 268 -> 477"
+        },
+        {
+            "source": 278,
+            "destination": 490,
+            "type": "and_to_and",
+            "original_path": "278 -> 277 -> 490"
+        },
+        {
+            "source": 282,
+            "destination": 490,
+            "type": "and_to_and",
+            "original_path": "282 -> 277 -> 490"
+        },
+        {
+            "source": 290,
+            "destination": 287,
+            "type": "and_to_and",
+            "original_path": "290 -> 289 -> 287"
+        },
+        {
+            "source": 299,
+            "destination": 296,
+            "type": "and_to_and",
+            "original_path": "299 -> 298 -> 296"
+        },
+        {
+            "source": 299,
+            "destination": 347,
+            "type": "and_to_and",
+            "original_path": "299 -> 298 -> 347"
+        },
+        {
+            "source": 299,
+            "destination": 351,
+            "type": "and_to_and",
+            "original_path": "299 -> 298 -> 351"
+        },
+        {
+            "source": 299,
+            "destination": 361,
+            "type": "and_to_and",
+            "original_path": "299 -> 298 -> 361"
+        },
+        {
+            "source": 309,
+            "destination": 306,
+            "type": "and_to_and",
+            "original_path": "309 -> 308 -> 306"
+        },
+        {
+            "source": 318,
+            "destination": 315,
+            "type": "and_to_and",
+            "original_path": "318 -> 317 -> 315"
+        },
+        {
+            "source": 318,
+            "destination": 368,
+            "type": "and_to_and",
+            "original_path": "318 -> 317 -> 368"
+        },
+        {
+            "source": 318,
+            "destination": 372,
+            "type": "and_to_and",
+            "original_path": "318 -> 317 -> 372"
+        },
+        {
+            "source": 318,
+            "destination": 382,
+            "type": "and_to_and",
+            "original_path": "318 -> 317 -> 382"
+        },
+        {
+            "source": 328,
+            "destination": 325,
+            "type": "and_to_and",
+            "original_path": "328 -> 327 -> 325"
+        },
+        {
+            "source": 337,
+            "destination": 334,
+            "type": "and_to_and",
+            "original_path": "337 -> 336 -> 334"
+        },
+        {
+            "source": 337,
+            "destination": 389,
+            "type": "and_to_and",
+            "original_path": "337 -> 336 -> 389"
+        },
+        {
+            "source": 337,
+            "destination": 393,
+            "type": "and_to_and",
+            "original_path": "337 -> 336 -> 393"
+        },
+        {
+            "source": 337,
+            "destination": 403,
+            "type": "and_to_and",
+            "original_path": "337 -> 336 -> 403"
+        },
+        {
+            "source": 351,
+            "destination": 347,
+            "type": "and_to_and",
+            "original_path": "351 -> 350 -> 347"
+        },
+        {
+            "source": 356,
+            "destination": 347,
+            "type": "and_to_and",
+            "original_path": "356 -> 350 -> 347"
+        },
+        {
+            "source": 372,
+            "destination": 368,
+            "type": "and_to_and",
+            "original_path": "372 -> 371 -> 368"
+        },
+        {
+            "source": 377,
+            "destination": 368,
+            "type": "and_to_and",
+            "original_path": "377 -> 371 -> 368"
+        },
+        {
+            "source": 393,
+            "destination": 389,
+            "type": "and_to_and",
+            "original_path": "393 -> 392 -> 389"
+        },
+        {
+            "source": 398,
+            "destination": 389,
+            "type": "and_to_and",
+            "original_path": "398 -> 392 -> 389"
+        },
+        {
+            "source": 409,
+            "destination": 407,
+            "type": "and_to_and",
+            "original_path": "409 -> 408 -> 407"
+        },
+        {
+            "source": 421,
+            "destination": 419,
+            "type": "and_to_and",
+            "original_path": "421 -> 420 -> 419"
+        },
+        {
+            "source": 433,
+            "destination": 431,
+            "type": "and_to_and",
+            "original_path": "433 -> 432 -> 431"
+        },
+        {
+            "source": 445,
+            "destination": 443,
+            "type": "and_to_and",
+            "original_path": "445 -> 444 -> 443"
+        },
+        {
+            "source": 458,
+            "destination": 456,
+            "type": "and_to_and",
+            "original_path": "458 -> 457 -> 456"
+        },
+        {
+            "source": 471,
+            "destination": 469,
+            "type": "and_to_and",
+            "original_path": "471 -> 470 -> 469"
+        },
+        {
+            "source": 484,
+            "destination": 482,
+            "type": "and_to_and",
+            "original_path": "484 -> 483 -> 482"
+        },
+        {
+            "source": 5,
+            "destination": 2,
+            "type": "attacker_to_and"
+        },
+        {
+            "source": 5,
+            "destination": 7,
+            "type": "attacker_to_and"
+        },
+        {
+            "source": 5,
+            "destination": 11,
+            "type": "attacker_to_and"
+        },
+        {
+            "source": 5,
+            "destination": 15,
+            "type": "attacker_to_and"
+        },
+        {
+            "source": 5,
+            "destination": 19,
+            "type": "attacker_to_and"
+        },
+        {
+            "source": 5,
+            "destination": 23,
+            "type": "attacker_to_and"
+        },
+        {
+            "source": 5,
+            "destination": 27,
+            "type": "attacker_to_and"
+        },
+        {
+            "source": 5,
+            "destination": 31,
+            "type": "attacker_to_and"
+        },
+        {
+            "source": 5,
+            "destination": 35,
+            "type": "attacker_to_and"
+        },
+        {
+            "source": 5,
+            "destination": 39,
+            "type": "attacker_to_and"
+        },
+        {
+            "source": 5,
+            "destination": 43,
+            "type": "attacker_to_and"
+        },
+        {
+            "source": 5,
+            "destination": 47,
+            "type": "attacker_to_and"
+        },
+        {
+            "source": 5,
+            "destination": 51,
+            "type": "attacker_to_and"
+        },
+        {
+            "source": 5,
+            "destination": 55,
+            "type": "attacker_to_and"
+        },
+        {
+            "source": 5,
+            "destination": 59,
+            "type": "attacker_to_and"
+        },
+        {
+            "source": 5,
+            "destination": 63,
+            "type": "attacker_to_and"
+        },
+        {
+            "source": 5,
+            "destination": 67,
+            "type": "attacker_to_and"
+        },
+        {
+            "source": 5,
+            "destination": 71,
+            "type": "attacker_to_and"
+        },
+        {
+            "source": 5,
+            "destination": 75,
+            "type": "attacker_to_and"
+        },
+        {
+            "source": 5,
+            "destination": 79,
+            "type": "attacker_to_and"
+        },
+        {
+            "source": 5,
+            "destination": 88,
+            "type": "attacker_to_and"
+        },
+        {
+            "source": 5,
+            "destination": 101,
+            "type": "attacker_to_and"
+        },
+        {
+            "source": 5,
+            "destination": 118,
+            "type": "attacker_to_and"
+        },
+        {
+            "source": 5,
+            "destination": 131,
+            "type": "attacker_to_and"
+        },
+        {
+            "source": 5,
+            "destination": 148,
+            "type": "attacker_to_and"
+        },
+        {
+            "source": 5,
+            "destination": 161,
+            "type": "attacker_to_and"
+        },
+        {
+            "source": 5,
+            "destination": 178,
+            "type": "attacker_to_and"
+        },
+        {
+            "source": 5,
+            "destination": 191,
+            "type": "attacker_to_and"
+        },
+        {
+            "source": 5,
+            "destination": 409,
+            "type": "attacker_to_and"
+        },
+        {
+            "source": 5,
+            "destination": 421,
+            "type": "attacker_to_and"
+        },
+        {
+            "source": 5,
+            "destination": 433,
+            "type": "attacker_to_and"
+        },
+        {
+            "source": 83,
+            "destination": 82,
+            "type": "and_to_leaf_or"
+        },
+        {
+            "source": 111,
+            "destination": 82,
+            "type": "and_to_leaf_or"
+        },
+        {
+            "source": 113,
+            "destination": 112,
+            "type": "and_to_leaf_or"
+        },
+        {
+            "source": 141,
+            "destination": 112,
+            "type": "and_to_leaf_or"
+        },
+        {
+            "source": 143,
+            "destination": 142,
+            "type": "and_to_leaf_or"
+        },
+        {
+            "source": 171,
+            "destination": 142,
+            "type": "and_to_leaf_or"
+        },
+        {
+            "source": 173,
+            "destination": 172,
+            "type": "and_to_leaf_or"
+        },
+        {
+            "source": 201,
+            "destination": 172,
+            "type": "and_to_leaf_or"
+        },
+        {
+            "source": 219,
+            "destination": 218,
+            "type": "and_to_leaf_or"
+        },
+        {
+            "source": 224,
+            "destination": 223,
+            "type": "and_to_leaf_or"
+        },
+        {
+            "source": 229,
+            "destination": 228,
+            "type": "and_to_leaf_or"
+        },
+        {
+            "source": 234,
+            "destination": 233,
+            "type": "and_to_leaf_or"
+        },
+        {
+            "source": 287,
+            "destination": 286,
+            "type": "and_to_leaf_or"
+        },
+        {
+            "source": 296,
+            "destination": 286,
+            "type": "and_to_leaf_or"
+        },
+        {
+            "source": 306,
+            "destination": 305,
+            "type": "and_to_leaf_or"
+        },
+        {
+            "source": 315,
+            "destination": 305,
+            "type": "and_to_leaf_or"
+        },
+        {
+            "source": 325,
+            "destination": 324,
+            "type": "and_to_leaf_or"
+        },
+        {
+            "source": 334,
+            "destination": 324,
+            "type": "and_to_leaf_or"
+        },
+        {
+            "source": 344,
+            "destination": 343,
+            "type": "and_to_leaf_or"
+        },
+        {
+            "source": 347,
+            "destination": 343,
+            "type": "and_to_leaf_or"
+        },
+        {
+            "source": 361,
+            "destination": 343,
+            "type": "and_to_leaf_or"
+        },
+        {
+            "source": 365,
+            "destination": 364,
+            "type": "and_to_leaf_or"
+        },
+        {
+            "source": 368,
+            "destination": 364,
+            "type": "and_to_leaf_or"
+        },
+        {
+            "source": 382,
+            "destination": 364,
+            "type": "and_to_leaf_or"
+        },
+        {
+            "source": 386,
+            "destination": 385,
+            "type": "and_to_leaf_or"
+        },
+        {
+            "source": 389,
+            "destination": 385,
+            "type": "and_to_leaf_or"
+        },
+        {
+            "source": 403,
+            "destination": 385,
+            "type": "and_to_leaf_or"
+        },
+        {
+            "source": 407,
+            "destination": 406,
+            "type": "and_to_leaf_or"
+        },
+        {
+            "source": 414,
+            "destination": 406,
+            "type": "and_to_leaf_or"
+        },
+        {
+            "source": 419,
+            "destination": 418,
+            "type": "and_to_leaf_or"
+        },
+        {
+            "source": 426,
+            "destination": 418,
+            "type": "and_to_leaf_or"
+        },
+        {
+            "source": 431,
+            "destination": 430,
+            "type": "and_to_leaf_or"
+        },
+        {
+            "source": 438,
+            "destination": 430,
+            "type": "and_to_leaf_or"
+        },
+        {
+            "source": 443,
+            "destination": 442,
+            "type": "and_to_leaf_or"
+        },
+        {
+            "source": 451,
+            "destination": 442,
+            "type": "and_to_leaf_or"
+        },
+        {
+            "source": 456,
+            "destination": 455,
+            "type": "and_to_leaf_or"
+        },
+        {
+            "source": 464,
+            "destination": 455,
+            "type": "and_to_leaf_or"
+        },
+        {
+            "source": 469,
+            "destination": 468,
+            "type": "and_to_leaf_or"
+        },
+        {
+            "source": 477,
+            "destination": 468,
+            "type": "and_to_leaf_or"
+        },
+        {
+            "source": 482,
+            "destination": 481,
+            "type": "and_to_leaf_or"
+        },
+        {
+            "source": 490,
+            "destination": 481,
+            "type": "and_to_leaf_or"
+        }
+    ]
+}

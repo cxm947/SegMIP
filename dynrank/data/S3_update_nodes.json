@@ -1,0 +1,88 @@
+{
+  "nodes": {
+    "20001": {
+        "node_id": 20001,
+        "description": "RULE 32 (Exploitation of Remote Services - T1210)",
+        "node_type": "AND",
+        "children": [
+            43
+        ],
+        "parents": [
+            32
+        ],
+        "host_name": "webServer_2",
+        "description1": null,
+        "depth": 1,
+        "riskValue": 0.9156608,
+        "riskValue2": 0.9156608,
+        "network_zone": "external"
+    },
+    "20002": {
+        "node_id": 20002,
+        "description": "RULE 4 (Exploit Public-Facing Application - T1190)",
+        "node_type": "AND",
+        "children": [
+            88
+        ],
+        "parents": [
+            61
+        ],
+        "host_name": "dataHistorian",
+        "description1": null,
+        "depth": 2,
+        "riskValue": 0.8729984,
+        "riskValue2": 0.8729984,
+        "network_zone": "internal"
+    },
+    "20003": {
+        "node_id": 20003,
+        "description": "RULE 32 (Exploitation of Remote Services - T1210)",
+        "node_type": "AND",
+        "children": [
+            91
+        ],
+        "parents": [
+            119
+        ],
+        "host_name": "workStation_1",
+        "description1": null,
+        "depth": 1,
+        "riskValue": 1.0,
+        "riskValue2": 1.0,
+        "network_zone": "external"
+        }
+  },
+  "edges": [
+    {
+      "source": 20001,
+      "destination": 32,
+      "type": "and_to_and"
+    },
+    {
+      "source": 43,
+      "destination": 20001,
+      "type": "and_to_and"
+    },
+    {
+      "source": 20002,
+      "destination": 88,
+      "type": "and_to_and"
+    },
+    {
+      "source": 61,
+      "destination": 20002,
+      "type": "and_to_and"
+    },
+    {
+      "source": 20003,
+      "destination": 91,
+      "type": "and_to_and"
+    },
+    {
+      "source": 119,
+      "destination": 20003,
+      "type": "and_to_and"
+    }
+
+  ]
+}

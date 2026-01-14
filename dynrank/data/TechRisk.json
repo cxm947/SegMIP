@@ -1,0 +1,794 @@
+{
+  "T1059": {
+    "PTE": 0.523,
+    "PR": "Low",
+    "UI": "None",
+    "confidentiality": "high",
+    "integrity": "high",
+    "availability": "medium"
+  },
+  "T1027": {
+    "PTE": 0.465,
+    "PR": "None",
+    "UI": "None",
+    "confidentiality": "medium",
+    "integrity": "medium",
+    "availability": "low"
+  },
+  "T1562": {
+    "PTE": 0.54,
+    "PR": "High",
+    "UI": "None",
+    "confidentiality": "medium",
+    "integrity": "high",
+    "availability": "medium"
+  },
+  "T1083": {
+    "PTE": 0.386,
+    "PR": "Low",
+    "UI": "None",
+    "confidentiality": "high",
+    "integrity": "medium",
+    "availability": "low"
+  },
+  "T1557": {
+    "PTE": 0.62,
+    "PR": "Low",
+    "UI": "None",
+    "confidentiality": "high",
+    "integrity": "high",
+    "availability": "medium"
+  },
+  "T1021": {
+    "PTE": 0.373,
+    "PR": "High",
+    "UI": "None",
+    "confidentiality": "high",
+    "integrity": "high",
+    "availability": "medium"
+  },
+  "T1082": {
+    "PTE": 0.371,
+    "PR": "Low",
+    "UI": "None",
+    "confidentiality": "medium",
+    "integrity": "low",
+    "availability": "low"
+  },
+  "T1070": {
+    "PTE": 0.351,
+    "PR": "Low",
+    "UI": "None",
+    "confidentiality": "low",
+    "integrity": "medium",
+    "availability": "medium"
+  },
+  "T1071": {
+    "PTE": 0.34,
+    "PR": "None",
+    "UI": "None",
+    "confidentiality": "medium",
+    "integrity": "medium",
+    "availability": "medium"
+  },
+  "T1033": {
+    "PTE": 0.317,
+    "PR": "Low",
+    "UI": "None",
+    "confidentiality": "medium",
+    "integrity": "low",
+    "availability": "low"
+  },
+  "T1140": {
+    "PTE": 0.315,
+    "PR": "None",
+    "UI": "None",
+    "confidentiality": "high",
+    "integrity": "medium",
+    "availability": "low"
+  },
+  "T1190": {
+    "PTE": 0.287,
+    "PR": "None",
+    "UI": "None",
+    "confidentiality": "high",
+    "integrity": "high",
+    "availability": "high"
+  },
+  "T1015": {
+    "PTE": 0.281,
+    "PR": "High",
+    "UI": "Required",
+    "confidentiality": "medium",
+    "integrity": "medium",
+    "availability": "medium"
+  },
+  "T1112": {
+    "PTE": 0.265,
+    "PR": "Low",
+    "UI": "None",
+    "confidentiality": "medium",
+    "integrity": "high",
+    "availability": "high"
+  },
+  "T1486": {
+    "PTE": 0.255,
+    "PR": "High",
+    "UI": "None",
+    "confidentiality": "high",
+    "integrity": "high",
+    "availability": "high"
+  },
+  "T1055": {
+    "PTE": 0.251,
+    "PR": "High",
+    "UI": "None",
+    "confidentiality": "high",
+    "integrity": "high",
+    "availability": "high"
+  },
+  "T1012": {
+    "PTE": 0.248,
+    "PR": "Low",
+    "UI": "None",
+    "confidentiality": "medium",
+    "integrity": "low",
+    "availability": "low"
+  },
+  "T1016": {
+    "PTE": 0.235,
+    "PR": "Low",
+    "UI": "None",
+    "confidentiality": "medium",
+    "integrity": "low",
+    "availability": "low"
+  },
+  "T1133": {
+    "PTE": 0.203,
+    "PR": "High",
+    "UI": "None",
+    "confidentiality": "high",
+    "integrity": "high",
+    "availability": "medium"
+  },
+  "T1057": {
+    "PTE": 0.189,
+    "PR": "Low",
+    "UI": "None",
+    "confidentiality": "medium",
+    "integrity": "low",
+    "availability": "low"
+  },
+  "T1098": {
+    "PTE": 0.186,
+    "PR": "High",
+    "UI": "None",
+    "confidentiality": "high",
+    "integrity": "high",
+    "availability": "high"
+  },
+  "T1087": {
+    "PTE": 0.183,
+    "PR": "Low",
+    "UI": "None",
+    "confidentiality": "medium",
+    "integrity": "low",
+    "availability": "low"
+  },
+  "T1053": {
+    "PTE": 0.18,
+    "PR": "High",
+    "UI": "None",
+    "confidentiality": "medium",
+    "integrity": "high",
+    "availability": "high"
+  },
+  "T1003": {
+    "PTE": 0.169,
+    "PR": "High",
+    "UI": "None",
+    "confidentiality": "high",
+    "integrity": "medium",
+    "availability": "low"
+  },
+  "T1213": {
+    "PTE": 0.167,
+    "PR": "Low",
+    "UI": "None",
+    "confidentiality": "high",
+    "integrity": "medium",
+    "availability": "low"
+  },
+  "T1218": {
+    "PTE": 0.161,
+    "PR": "High",
+    "UI": "None",
+    "confidentiality": "medium",
+    "integrity": "high",
+    "availability": "high"
+  },
+  "T1489": {
+    "PTE": 0.159,
+    "PR": "High",
+    "UI": "None",
+    "confidentiality": "low",
+    "integrity": "medium",
+    "availability": "high"
+  },
+  "T1069": {
+    "PTE": 0.148,
+    "PR": "Low",
+    "UI": "None",
+    "confidentiality": "medium",
+    "integrity": "low",
+    "availability": "low"
+  },
+  "T1134": {
+    "PTE": 0.137,
+    "PR": "High",
+    "UI": "None",
+    "confidentiality": "high",
+    "integrity": "high",
+    "availability": "medium"
+  },
+  "T1482": {
+    "PTE": 0.126,
+    "PR": "Low",
+    "UI": "None",
+    "confidentiality": "high",
+    "integrity": "low",
+    "availability": "low"
+  },
+  "T1497": {
+    "PTE": 0.122,
+    "PR": "None",
+    "UI": "None",
+    "confidentiality": "medium",
+    "integrity": "medium",
+    "availability": "medium"
+  },
+  "T1136": {
+    "PTE": 0.118,
+    "PR": "High",
+    "UI": "None",
+    "confidentiality": "high",
+    "integrity": "high",
+    "availability": "medium"
+  },
+  "T1007": {
+    "PTE": 0.114,
+    "PR": "Low",
+    "UI": "None",
+    "confidentiality": "medium",
+    "integrity": "low",
+    "availability": "low"
+  },
+  "T1078": {
+    "PTE": 0.113,
+    "PR": "None",
+    "UI": "None",
+    "confidentiality": "high",
+    "integrity": "high",
+    "availability": "high"
+  },
+  "T1037": {
+    "PTE": 0.09,
+    "PR": "High",
+    "UI": "None",
+    "confidentiality": "medium",
+    "integrity": "high",
+    "availability": "high"
+  },
+  "T1202": {
+    "PTE": 0.086,
+    "PR": "High",
+    "UI": "None",
+    "confidentiality": "medium",
+    "integrity": "high",
+    "availability": "high"
+  },
+  "T1056": {
+    "PTE": 0.081,
+    "PR": "Low",
+    "UI": "None",
+    "confidentiality": "high",
+    "integrity": "low",
+    "availability": "low"
+  },
+  "T1049": {
+    "PTE": 0.081,
+    "PR": "Low",
+    "UI": "None",
+    "confidentiality": "medium",
+    "integrity": "low",
+    "availability": "low"
+  },
+  "T1222": {
+    "PTE": 0.079,
+    "PR": "High",
+    "UI": "None",
+    "confidentiality": "high",
+    "integrity": "high",
+    "availability": "high"
+  },
+  "T1110": {
+    "PTE": 0.073,
+    "PR": "None",
+    "UI": "None",
+    "confidentiality": "high",
+    "integrity": "medium",
+    "availability": "medium"
+  },
+  "T1010": {
+    "PTE": 0.071,
+    "PR": "Low",
+    "UI": "None",
+    "confidentiality": "medium",
+    "integrity": "low",
+    "availability": "low"
+  },
+  "T1135": {
+    "PTE": 0.068,
+    "PR": "Low",
+    "UI": "None",
+    "confidentiality": "high",
+    "integrity": "medium",
+    "availability": "low"
+  },
+  "T1490": {
+    "PTE": 0.058,
+    "PR": "High",
+    "UI": "None",
+    "confidentiality": "medium",
+    "integrity": "high",
+    "availability": "high"
+  },
+  "T1074": {
+    "PTE": 0.054,
+    "PR": "Low",
+    "UI": "None",
+    "confidentiality": "high",
+    "integrity": "medium",
+    "availability": "low"
+  },
+  "T1115": {
+    "PTE": 0.053,
+    "PR": "Low",
+    "UI": "None",
+    "confidentiality": "high",
+    "integrity": "low",
+    "availability": "low"
+  },
+  "T1113": {
+    "PTE": 0.047,
+    "PR": "Low",
+    "UI": "None",
+    "confidentiality": "high",
+    "integrity": "low",
+    "availability": "low"
+  },
+  "T1125": {
+    "PTE": 0.039,
+    "PR": "Low",
+    "UI": "None",
+    "confidentiality": "high",
+    "integrity": "low",
+    "availability": "low"
+  },
+  "T1041": {
+    "PTE": 0.036,
+    "PR": "None",
+    "UI": "None",
+    "confidentiality": "high",
+    "integrity": "medium",
+    "availability": "low"
+  },
+  "T1189": {
+    "PTE": 0.034,
+    "PR": "None",
+    "UI": "Required",
+    "confidentiality": "high",
+    "integrity": "high",
+    "availability": "high"
+  },
+  "T1046": {
+    "PTE": 0.034,
+    "PR": "Low",
+    "UI": "None",
+    "confidentiality": "medium",
+    "integrity": "low",
+    "availability": "low"
+  },
+  "T1111": {
+    "PTE": 0.032,
+    "PR": "None",
+    "UI": "Required",
+    "confidentiality": "high",
+    "integrity": "medium",
+    "availability": "medium"
+  },
+  "T1485": {
+    "PTE": 0.028,
+    "PR": "High",
+    "UI": "None",
+    "confidentiality": "medium",
+    "integrity": "high",
+    "availability": "high"
+  },
+  "T1018": {
+    "PTE": 0.028,
+    "PR": "Low",
+    "UI": "None",
+    "confidentiality": "medium",
+    "integrity": "low",
+    "availability": "low"
+  },
+  "T1114": {
+    "PTE": 0.024,
+    "PR": "Low",
+    "UI": "None",
+    "confidentiality": "high",
+    "integrity": "low",
+    "availability": "low"
+  },
+  "T1496": {
+    "PTE": 0.023,
+    "PR": "Low",
+    "UI": "None",
+    "confidentiality": "medium",
+    "integrity": "medium",
+    "availability": "high"
+  },
+  "T1039": {
+    "PTE": 0.017,
+    "PR": "Low",
+    "UI": "None",
+    "confidentiality": "high",
+    "integrity": "medium",
+    "availability": "low"
+  },
+  "T1484": {
+    "PTE": 0.015,
+    "PR": "High",
+    "UI": "None",
+    "confidentiality": "high",
+    "integrity": "high",
+    "availability": "high"
+  },
+  "T1124": {
+    "PTE": 0.013,
+    "PR": "Low",
+    "UI": "None",
+    "confidentiality": "low",
+    "integrity": "low",
+    "availability": "low"
+  },
+  "T1020": {
+    "PTE": 0.011,
+    "PR": "None",
+    "UI": "None",
+    "confidentiality": "high",
+    "integrity": "medium",
+    "availability": "low"
+  },
+  "T1491": {
+    "PTE": 0.011,
+    "PR": "High",
+    "UI": "None",
+    "confidentiality": "low",
+    "integrity": "high",
+    "availability": "medium"
+  },
+  "T1005": {
+    "PTE": 0.008,
+    "PR": "Low",
+    "UI": "None",
+    "confidentiality": "high",
+    "integrity": "medium",
+    "availability": "low"
+  },
+  "T1006": {
+    "PTE": 0.008,
+    "PR": "High",
+    "UI": "None",
+    "confidentiality": "high",
+    "integrity": "high",
+    "availability": "high"
+  },
+  "T1187": {
+    "PTE": 0.008,
+    "PR": "None",
+    "UI": "Required",
+    "confidentiality": "high",
+    "integrity": "medium",
+    "availability": "medium"
+  },
+  "T1040": {
+    "PTE": 0.008,
+    "PR": "None",
+    "UI": "None",
+    "confidentiality": "high",
+    "integrity": "low",
+    "availability": "low"
+  },
+  "T1195": {
+    "PTE": 0.008,
+    "PR": "None",
+    "UI": "Required",
+    "confidentiality": "high",
+    "integrity": "high",
+    "availability": "high"
+  },
+  "T1199": {
+    "PTE": 0.008,
+    "PR": "None",
+    "UI": "None",
+    "confidentiality": "high",
+    "integrity": "high",
+    "availability": "medium"
+  },
+  "T1068": {
+    "PTE": 0.006,
+    "PR": "High",
+    "UI": "None",
+    "confidentiality": "high",
+    "integrity": "high",
+    "availability": "high"
+  },
+  "T1091": {
+    "PTE": 0.006,
+    "PR": "Low",
+    "UI": "Required",
+    "confidentiality": "high",
+    "integrity": "medium",
+    "availability": "medium"
+  },
+  "T1207": {
+    "PTE": 0.004,
+    "PR": "High",
+    "UI": "None",
+    "confidentiality": "high",
+    "integrity": "high",
+    "availability": "high"
+  },
+  "T1201": {
+    "PTE": 0.004,
+    "PR": "Low",
+    "UI": "None",
+    "confidentiality": "medium",
+    "integrity": "low",
+    "availability": "low"
+  },
+  "T1120": {
+    "PTE": 0.004,
+    "PR": "Low",
+    "UI": "None",
+    "confidentiality": "medium",
+    "integrity": "low",
+    "availability": "low"
+  },
+  "T1014": {
+    "PTE": 0.004,
+    "PR": "High",
+    "UI": "None",
+    "confidentiality": "high",
+    "integrity": "high",
+    "availability": "high"
+  },
+  "T1123": {
+    "PTE": 0.002,
+    "PR": "Low",
+    "UI": "None",
+    "confidentiality": "high",
+    "integrity": "low",
+    "availability": "low"
+  },
+  "T1119": {
+    "PTE": 0.002,
+    "PR": "Low",
+    "UI": "None",
+    "confidentiality": "high",
+    "integrity": "medium",
+    "availability": "low"
+  },
+  "T1217": {
+    "PTE": 0.002,
+    "PR": "Low",
+    "UI": "None",
+    "confidentiality": "medium",
+    "integrity": "low",
+    "availability": "low"
+  },
+  "T1499": {
+    "PTE": 0.002,
+    "PR": "None",
+    "UI": "None",
+    "confidentiality": "low",
+    "integrity": "medium",
+    "availability": "high"
+  },
+  "T1480": {
+    "PTE": 0.002,
+    "PR": "Low",
+    "UI": "None",
+    "confidentiality": "medium",
+    "integrity": "medium",
+    "availability": "medium"
+  },
+  "T1052": {
+    "PTE": 0.002,
+    "PR": "Low",
+    "UI": "None",
+    "confidentiality": "high",
+    "integrity": "medium",
+    "availability": "low"
+  },
+  "T1200": {
+    "PTE": 0.002,
+    "PR": "None",
+    "UI": "Required",
+    "confidentiality": "high",
+    "integrity": "high",
+    "availability": "high"
+  },
+  "T1498": {
+    "PTE": 0.002,
+    "PR": "None",
+    "UI": "None",
+    "confidentiality": "low",
+    "integrity": "medium",
+    "availability": "high"
+  },
+  "T1080": {
+    "PTE": 0.002,
+    "PR": "Low",
+    "UI": "None",
+    "confidentiality": "medium",
+    "integrity": "high",
+    "availability": "medium"
+  },
+  "T1072": {
+    "PTE": 0.002,
+    "PR": "High",
+    "UI": "None",
+    "confidentiality": "high",
+    "integrity": "high",
+    "availability": "high"
+  },
+  "T1127": {
+    "PTE": 0.002,
+    "PR": "High",
+    "UI": "None",
+    "confidentiality": "high",
+    "integrity": "high",
+    "availability": "high"
+  },
+  "T1220": {
+    "PTE": 0.002,
+    "PR": "High",
+    "UI": "None",
+    "confidentiality": "high",
+    "integrity": "high",
+    "availability": "medium"
+  },
+  "T1176": {
+    "PTE": 0.002,
+    "PR": "None",
+    "UI": "Required",
+    "confidentiality": "high",
+    "integrity": "high",
+    "availability": "medium"
+  },
+  "T1030": {
+    "PTE": 0.002,
+    "PR": "Low",
+    "UI": "None",
+    "confidentiality": "medium",
+    "integrity": "medium",
+    "availability": "medium"
+  },
+  "T1137": {
+    "PTE": 0.002,
+    "PR": "High",
+    "UI": "None",
+    "confidentiality": "high",
+    "integrity": "high",
+    "availability": "medium"
+  },
+  "T1186": {
+    "PTE": 0.002,
+    "PR": "High",
+    "UI": "None",
+    "confidentiality": "high",
+    "integrity": "high",
+    "availability": "high"
+  },
+  "T1518": {
+    "PTE": 0.163,
+    "PR": "Low",
+    "UI": "None",
+    "confidentiality": "medium",
+    "integrity": "medium",
+    "availability": "medium"
+  },
+  "T1543": {
+    "PTE": 0.283,
+    "PR": "None",
+    "UI": "None",
+    "confidentiality": "high",
+    "integrity": "high",
+    "availability": "high"
+  },
+  "T1550": {
+    "PTE": 0.005076142,
+    "PR": "Low",
+    "UI": "None",
+    "confidentiality": "high",
+    "integrity": "medium",
+    "availability": "low"
+  },
+  "T1210": {
+    "PTE": 0.055837563,
+    "PR": "High",
+    "UI": "None",
+    "confidentiality": "high",
+    "integrity": "high",
+    "availability": "medium"
+  },
+  "T1574": {
+    "PTE": 0.010152284,
+    "PR": "High",
+    "UI": "None",
+    "confidentiality": "high",
+    "integrity": "high",
+    "availability": "medium"
+  },
+  "T1563": {
+    "PTE": 0.005076142,
+    "PR": "Low",
+    "UI": "None",
+    "confidentiality": "high",
+    "integrity": "medium",
+    "availability": "low"
+  },
+  "T1623": {
+    "PTE": 0.01,
+    "PR": "Low",
+    "UI": "None",
+    "confidentiality": "high",
+    "integrity": "low",
+    "availability": "low"
+  },
+  "T1203": {
+    "PTE": 0.203045685,
+    "PR": "Low",
+    "UI": "Required",
+    "confidentiality": "high",
+    "integrity": "low",
+    "availability": "low"
+  },
+  "T1185": {
+    "PTE": 0.156,
+    "PR": "Low",
+    "UI": "Required",
+    "confidentiality": "high",
+    "integrity": "medium",
+    "availability": "low"
+  },
+  "T1599": {
+    "PTE": 0.089,
+    "PR": "High",
+    "UI": "None",
+    "confidentiality": "medium",
+    "integrity": "high",
+    "availability": "medium"
+  },
+  "T1036": {
+    "PTE": 0.298,
+    "PR": "Low",
+    "UI": "None",
+    "confidentiality": "medium",
+    "integrity": "high",
+    "availability": "low"
+  }
+}

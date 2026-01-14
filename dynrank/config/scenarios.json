@@ -1,0 +1,131 @@
+{
+  "global": {
+    "version": "1.0.0",
+    "description": "PageRank ????????",
+    "log_level": "INFO",
+    "algorithm": {
+      "damping_factor": 0.95,
+      "max_iterations": 100,
+      "convergence_threshold": 1e-06
+    },
+    "paths": {
+      "data_dir": "data",
+      "output_dir": "output",
+      "config_dir": "config"
+    },
+    "honeypot_escape": {
+      "common": 0.1,
+      "expert": 0.3
+    },
+    "file_templates": {
+      "tech_risk_data": "data/TechRisk.json"
+    }
+  },
+  "scenarios": {
+    "S1": {
+      "metadata": {
+        "created_at": "2024-01-01",
+        "author": "System",
+        "tags": [
+          "baseline",
+          "no-updates"
+        ]
+      },
+      "description": "鍩虹鍦烘櫙 - 鏃犳柊澧炶妭鐐?,",
+      "input_file": "data/S1.txt",
+      "graph_file": "data/S1_graph.json",
+      "and_topology_file": "data/S1_and_topology.json",
+      "update_nodes_file": "data/S1_update_nodes.json"
+    },
+    "S2": {
+      "metadata": {
+        "created_at": "2024-01-01",
+        "author": "System",
+        "tags": [
+          "small-scale",
+          "incremental"
+        ]
+      },
+      "description": "灏忚妯℃洿鏂板満鏅?- 2涓柊鑺傜偣",
+      "input_file": "data/S2.txt",
+      "graph_file": "data/S2_graph.json",
+      "and_topology_file": "data/S2_and_topology.json",
+      "update_nodes_file": "data/S2_update_nodes.json"
+    },
+    "S3": {
+      "metadata": {
+        "created_at": "2024-01-01",
+        "author": "System",
+        "tags": [
+          "medium-scale",
+          "incremental"
+        ]
+      },
+      "description": "涓瓑瑙勬ā鏇存柊鍦烘櫙 - 5涓柊鑺傜偣",
+      "input_file": "data/S3.txt",
+      "graph_file": "data/S3_graph.json",
+      "and_topology_file": "data/S3_and_topology.json",
+      "update_nodes_file": "data/S3_update_nodes.json"
+    },
+    "S300": {
+      "metadata": {
+        "created_at": "2024-01-01",
+        "author": "System",
+        "tags": [
+          "medium-scale",
+          "incremental"
+        ]
+      },
+      "description": "澶ц妯℃洿鏂板満鏅?- 300鑺傜偣",
+      "input_file": "data/S300.txt",
+      "graph_file": "data/S300_graph.json",
+      "and_topology_file": "data/S300_and_topology.json",
+      "update_nodes_file": "data/S300_update_nodes.json"
+    },
+    "S500": {
+      "metadata": {
+        "created_at": "2024-01-01",
+        "author": "System",
+        "tags": [
+          "medium-scale",
+          "incremental"
+        ]
+      },
+      "description": "澶ц妯℃洿鏂板満鏅?- 500鑺傜偣",
+      "input_file": "data/S500.txt",
+      "graph_file": "data/S500_graph.json",
+      "and_topology_file": "data/S500_and_topology.json",
+      "update_nodes_file": "data/S500_update_nodes.json"
+    },
+    "S1000": {
+      "metadata": {
+        "created_at": "2024-01-01",
+        "author": "System",
+        "tags": [
+          "medium-scale",
+          "incremental"
+        ]
+      },
+      "description": "澶ц妯℃洿鏂板満鏅?- 1000鑺傜偣",
+      "input_file": "data/S1000.txt",
+      "graph_file": "data/S1000_graph.json",
+      "and_topology_file": "data/S1000_and_topology.json",
+      "update_nodes_file": "data/S1000_update_nodes.json"
+    },
+    "S3000": {
+      "metadata": {
+        "created_at": "2024-01-01",
+        "author": "System",
+        "tags": [
+          "medium-scale",
+          "incremental"
+        ]
+      },
+      "description": "澶ц妯℃洿鏂板満鏅?- 3000鑺傜偣",
+      "input_file": "data/S3000.txt",
+      "graph_file": "data/S3000_graph.json",
+      "and_topology_file": "data/S3000_and_topology.json",
+      "update_nodes_file": "data/S3000_update_nodes.json"
+    }
+  }
+}

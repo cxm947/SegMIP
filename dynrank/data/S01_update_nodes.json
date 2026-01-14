@@ -1,0 +1,1244 @@
+{
+  "nodes": {
+    "20001": {
+      "node_id": 20001,
+      "description": "RULE 10 (Remote Services - Windows Remote Management - T1021.006)",
+      "node_type": "AND",
+      "children": [
+        20002
+      ],
+      "parents": [
+        20025,
+        266,
+        319,
+        321,
+        323,
+        325,
+        327,
+        329,
+        331,
+        333
+      ],
+      "host_name": "1921688130",
+      "description1": null,
+      "network_zone": "internal",
+      "depth": 2,
+      "riskValue": 0.4022631085210197,
+      "riskValue2": 0.4022631085210197
+    },
+    "20002": {
+      "node_id": 20002,
+      "description": "execCode(1921688130,admin)",
+      "node_type": "OR",
+      "children": [],
+      "parents": [
+        20001
+      ],
+      "host_name": "1921688130",
+      "description1": null,
+      "network_zone": "internal",
+      "depth": 2,
+      "riskValue": 0.4022631085210197,
+      "riskValue2": 0.4022631085210197
+    },
+    "20003": {
+      "node_id": 20003,
+      "description": "RULE 10 (Remote Services - Windows Remote Management - T1021.006)",
+      "node_type": "AND",
+      "children": [
+        20004
+      ],
+      "parents": [
+        20025,
+        266,
+        319,
+        321,
+        323,
+        325,
+        327,
+        329,
+        331,
+        333
+      ],
+      "host_name": "192168818",
+      "description1": null,
+      "network_zone": "internal",
+      "depth": 2,
+      "riskValue": 0.4022631085210197,
+      "riskValue2": 0.4022631085210197
+    },
+    "20004": {
+      "node_id": 20004,
+      "description": "execCode(192168818,admin)",
+      "node_type": "OR",
+      "children": [],
+      "parents": [
+        20003
+      ],
+      "host_name": "192168818",
+      "description1": null,
+      "network_zone": "internal",
+      "depth": 2,
+      "riskValue": 0.4022631085210197,
+      "riskValue2": 0.4022631085210197
+    },
+    "20005": {
+      "node_id": 20005,
+      "description": "RULE 10 (Remote Services - Windows Remote Management - T1021.006)",
+      "node_type": "AND",
+      "children": [
+        20006
+      ],
+      "parents": [
+        20025,
+        266,
+        319,
+        321,
+        323,
+        325,
+        327,
+        329,
+        331,
+        333
+      ],
+      "host_name": "19216810050",
+      "description1": null,
+      "network_zone": "internal",
+      "depth": 2,
+      "riskValue": 0.4022631085210197,
+      "riskValue2": 0.4022631085210197
+    },
+    "20006": {
+      "node_id": 20006,
+      "description": "execCode(19216810050,admin)",
+      "node_type": "OR",
+      "children": [],
+      "parents": [
+        20005
+      ],
+      "host_name": "19216810050",
+      "description1": null,
+      "network_zone": "internal",
+      "depth": 2,
+      "riskValue": 0.4022631085210197,
+      "riskValue2": 0.4022631085210197
+    },
+    "20007": {
+      "node_id": 20007,
+      "description": "RULE 10 (Remote Services - Windows Remote Management - T1021.006)",
+      "node_type": "AND",
+      "children": [
+        20008
+      ],
+      "parents": [
+        20025,
+        266,
+        319,
+        321,
+        323,
+        325,
+        327,
+        329,
+        331,
+        333
+      ],
+      "host_name": "1921688129",
+      "description1": null,
+      "network_zone": "internal",
+      "depth": 2,
+      "riskValue": 0.4022631085210197,
+      "riskValue2": 0.4022631085210197
+    },
+    "20008": {
+      "node_id": 20008,
+      "description": "execCode(1921688129,admin)",
+      "node_type": "OR",
+      "children": [],
+      "parents": [
+        20007
+      ],
+      "host_name": "1921688129",
+      "description1": null,
+      "network_zone": "internal",
+      "depth": 2,
+      "riskValue": 0.4022631085210197,
+      "riskValue2": 0.4022631085210197
+    },
+    "20009": {
+      "node_id": 20009,
+      "description": "RULE 10 (Remote Services - Windows Remote Management - T1021.006)",
+      "node_type": "AND",
+      "children": [
+        20010
+      ],
+      "parents": [
+        20025,
+        266,
+        319,
+        321,
+        323,
+        325,
+        327,
+        329,
+        331,
+        333
+      ],
+      "host_name": "1921688230",
+      "description1": null,
+      "network_zone": "internal",
+      "depth": 2,
+      "riskValue": 0.4022631085210197,
+      "riskValue2": 0.4022631085210197
+    },
+    "20010": {
+      "node_id": 20010,
+      "description": "execCode(1921688230,admin)",
+      "node_type": "OR",
+      "children": [],
+      "parents": [
+        20009
+      ],
+      "host_name": "1921688230",
+      "description1": null,
+      "network_zone": "internal",
+      "depth": 2,
+      "riskValue": 0.4022631085210197,
+      "riskValue2": 0.4022631085210197
+    },
+    "20011": {
+      "node_id": 20011,
+      "description": "RULE 10 (Remote Services - Windows Remote Management - T1021.006)",
+      "node_type": "AND",
+      "children": [
+        20012
+      ],
+      "parents": [
+        20025,
+        266,
+        319,
+        321,
+        323,
+        325,
+        327,
+        329,
+        331,
+        333
+      ],
+      "host_name": "1921688229",
+      "description1": null,
+      "network_zone": "internal",
+      "depth": 2,
+      "riskValue": 0.4022631085210197,
+      "riskValue2": 0.4022631085210197
+    },
+    "20012": {
+      "node_id": 20012,
+      "description": "execCode(1921688229,admin)",
+      "node_type": "OR",
+      "children": [],
+      "parents": [
+        20011
+      ],
+      "host_name": "1921688229",
+      "description1": null,
+      "network_zone": "internal",
+      "depth": 2,
+      "riskValue": 0.4022631085210197,
+      "riskValue2": 0.4022631085210197
+    },
+    "20013": {
+      "node_id": 20013,
+      "description": "RULE 10 (Remote Services - Windows Remote Management - T1021.006)",
+      "node_type": "AND",
+      "children": [
+        20014
+      ],
+      "parents": [
+        20025,
+        266,
+        319,
+        321,
+        323,
+        325,
+        327,
+        329,
+        331,
+        333
+      ],
+      "host_name": "19216886",
+      "description1": null,
+      "network_zone": "internal",
+      "depth": 2,
+      "riskValue": 0.4022631085210197,
+      "riskValue2": 0.4022631085210197
+    },
+    "20014": {
+      "node_id": 20014,
+      "description": "execCode(19216886,admin)",
+      "node_type": "OR",
+      "children": [],
+      "parents": [
+        20013
+      ],
+      "host_name": "19216886",
+      "description1": null,
+      "network_zone": "internal",
+      "depth": 2,
+      "riskValue": 0.4022631085210197,
+      "riskValue2": 0.4022631085210197
+    },
+    "20015": {
+      "node_id": 20015,
+      "description": "RULE 10 (Remote Services - Windows Remote Management - T1021.006)",
+      "node_type": "AND",
+      "children": [
+        20016
+      ],
+      "parents": [
+        20025,
+        266,
+        319,
+        321,
+        323,
+        325,
+        327,
+        329,
+        331,
+        333
+      ],
+      "host_name": "17230025",
+      "description1": null,
+      "network_zone": "internal",
+      "depth": 2,
+      "riskValue": 0.4022631085210197,
+      "riskValue2": 0.4022631085210197
+    },
+    "20016": {
+      "node_id": 20016,
+      "description": "execCode(17230025,admin)",
+      "node_type": "OR",
+      "children": [],
+      "parents": [
+        20015
+      ],
+      "host_name": "17230025",
+      "description1": null,
+      "network_zone": "internal",
+      "depth": 2,
+      "riskValue": 0.4022631085210197,
+      "riskValue2": 0.4022631085210197
+    },
+    "20017": {
+      "node_id": 20017,
+      "description": "RULE 10 (Remote Services - Windows Remote Management - T1021.006)",
+      "node_type": "AND",
+      "children": [
+        20018
+      ],
+      "parents": [
+        20025,
+        266,
+        319,
+        321,
+        323,
+        325,
+        327,
+        329,
+        331,
+        333
+      ],
+      "host_name": "1723010176",
+      "description1": null,
+      "network_zone": "internal",
+      "depth": 2,
+      "riskValue": 0.4022631085210197,
+      "riskValue2": 0.4022631085210197
+    },
+    "20018": {
+      "node_id": 20018,
+      "description": "execCode(1723010176,admin)",
+      "node_type": "OR",
+      "children": [],
+      "parents": [
+        20017
+      ],
+      "host_name": "1723010176",
+      "description1": null,
+      "network_zone": "internal",
+      "depth": 2,
+      "riskValue": 0.4022631085210197,
+      "riskValue2": 0.4022631085210197
+    },
+    "20019": {
+      "node_id": 20019,
+      "description": "RULE 10 (Remote Services - Windows Remote Management - T1021.006)",
+      "node_type": "AND",
+      "children": [
+        20020
+      ],
+      "parents": [
+        20025,
+        266,
+        319,
+        321,
+        323,
+        325,
+        327,
+        329,
+        331,
+        333
+      ],
+      "host_name": "1921688228",
+      "description1": null,
+      "network_zone": "internal",
+      "depth": 2,
+      "riskValue": 0.4022631085210197,
+      "riskValue2": 0.4022631085210197
+    },
+    "20020": {
+      "node_id": 20020,
+      "description": "execCode(1921688228,admin)",
+      "node_type": "OR",
+      "children": [],
+      "parents": [
+        20019
+      ],
+      "host_name": "1921688228",
+      "description1": null,
+      "network_zone": "internal",
+      "depth": 2,
+      "riskValue": 0.4022631085210197,
+      "riskValue2": 0.4022631085210197
+    },
+    "20021": {
+      "node_id": 20021,
+      "description": "RULE 10 (Remote Services - Windows Remote Management - T1021.006)",
+      "node_type": "AND",
+      "children": [
+        20022
+      ],
+      "parents": [
+        20025,
+        266,
+        319,
+        321,
+        323,
+        325,
+        327,
+        329,
+        331,
+        333
+      ],
+      "host_name": "1921688231",
+      "description1": null,
+      "network_zone": "internal",
+      "depth": 2,
+      "riskValue": 0.4022631085210197,
+      "riskValue2": 0.4022631085210197
+    },
+    "20022": {
+      "node_id": 20022,
+      "description": "execCode(1921688231,admin)",
+      "node_type": "OR",
+      "children": [],
+      "parents": [
+        20021
+      ],
+      "host_name": "1921688231",
+      "description1": null,
+      "network_zone": "internal",
+      "depth": 2,
+      "riskValue": 0.4022631085210197,
+      "riskValue2": 0.4022631085210197
+    },
+    "20023": {
+      "node_id": 20023,
+      "description": "RULE 10 (Remote Services - Windows Remote Management - T1021.006)",
+      "node_type": "AND",
+      "children": [
+        20024
+      ],
+      "parents": [
+        20025,
+        266,
+        319,
+        321,
+        323,
+        325,
+        327,
+        329,
+        331,
+        333
+      ],
+      "host_name": "192168817",
+      "description1": null,
+      "network_zone": "internal",
+      "depth": 2,
+      "riskValue": 0.4022631085210197,
+      "riskValue2": 0.4022631085210197
+    },
+    "20024": {
+      "node_id": 20024,
+      "description": "execCode(192168817,admin)",
+      "node_type": "OR",
+      "children": [],
+      "parents": [
+        20023
+      ],
+      "host_name": "192168817",
+      "description1": null,
+      "network_zone": "internal",
+      "depth": 2,
+      "riskValue": 0.4022631085210197,
+      "riskValue2": 0.4022631085210197
+    },
+    "20025": {
+      "node_id": 20025,
+      "description": "RULE 8 (OS Credential Dumping LSASS Memory - T1003.001)",
+      "node_type": "AND",
+      "children": [
+        20001,
+        20003,
+        20005,
+        20007,
+        20009,
+        20011,
+        20013,
+        20015,
+        20017,
+        20019,
+        20021,
+        20023
+      ],
+      "parents": [
+        266,
+        319,
+        321,
+        323,
+        325,
+        327,
+        329,
+        331,
+        333
+      ],
+      "host_name": "4792152215",
+      "description1": null,
+      "network_zone": "external",
+      "depth": 1,
+      "riskValue": 0.829824,
+      "riskValue2": 0.829824
+    }
+  },
+  "edges": [
+    {
+      "source": 266,
+      "destination": 20001,
+      "type": "and_to_and"
+    },
+    {
+      "source": 319,
+      "destination": 20001,
+      "type": "and_to_and"
+    },
+    {
+      "source": 321,
+      "destination": 20001,
+      "type": "and_to_and"
+    },
+    {
+      "source": 323,
+      "destination": 20001,
+      "type": "and_to_and"
+    },
+    {
+      "source": 325,
+      "destination": 20001,
+      "type": "and_to_and"
+    },
+    {
+      "source": 327,
+      "destination": 20001,
+      "type": "and_to_and"
+    },
+    {
+      "source": 329,
+      "destination": 20001,
+      "type": "and_to_and"
+    },
+    {
+      "source": 331,
+      "destination": 20001,
+      "type": "and_to_and"
+    },
+    {
+      "source": 333,
+      "destination": 20001,
+      "type": "and_to_and"
+    },
+    {
+      "source": 266,
+      "destination": 20003,
+      "type": "and_to_and"
+    },
+    {
+      "source": 319,
+      "destination": 20003,
+      "type": "and_to_and"
+    },
+    {
+      "source": 321,
+      "destination": 20003,
+      "type": "and_to_and"
+    },
+    {
+      "source": 323,
+      "destination": 20003,
+      "type": "and_to_and"
+    },
+    {
+      "source": 325,
+      "destination": 20003,
+      "type": "and_to_and"
+    },
+    {
+      "source": 327,
+      "destination": 20003,
+      "type": "and_to_and"
+    },
+    {
+      "source": 329,
+      "destination": 20003,
+      "type": "and_to_and"
+    },
+    {
+      "source": 331,
+      "destination": 20003,
+      "type": "and_to_and"
+    },
+    {
+      "source": 333,
+      "destination": 20003,
+      "type": "and_to_and"
+    },
+    {
+      "source": 266,
+      "destination": 20005,
+      "type": "and_to_and"
+    },
+    {
+      "source": 319,
+      "destination": 20005,
+      "type": "and_to_and"
+    },
+    {
+      "source": 321,
+      "destination": 20005,
+      "type": "and_to_and"
+    },
+    {
+      "source": 323,
+      "destination": 20005,
+      "type": "and_to_and"
+    },
+    {
+      "source": 325,
+      "destination": 20005,
+      "type": "and_to_and"
+    },
+    {
+      "source": 327,
+      "destination": 20005,
+      "type": "and_to_and"
+    },
+    {
+      "source": 329,
+      "destination": 20005,
+      "type": "and_to_and"
+    },
+    {
+      "source": 331,
+      "destination": 20005,
+      "type": "and_to_and"
+    },
+    {
+      "source": 333,
+      "destination": 20005,
+      "type": "and_to_and"
+    },
+    {
+      "source": 266,
+      "destination": 20007,
+      "type": "and_to_and"
+    },
+    {
+      "source": 319,
+      "destination": 20007,
+      "type": "and_to_and"
+    },
+    {
+      "source": 321,
+      "destination": 20007,
+      "type": "and_to_and"
+    },
+    {
+      "source": 323,
+      "destination": 20007,
+      "type": "and_to_and"
+    },
+    {
+      "source": 325,
+      "destination": 20007,
+      "type": "and_to_and"
+    },
+    {
+      "source": 327,
+      "destination": 20007,
+      "type": "and_to_and"
+    },
+    {
+      "source": 329,
+      "destination": 20007,
+      "type": "and_to_and"
+    },
+    {
+      "source": 331,
+      "destination": 20007,
+      "type": "and_to_and"
+    },
+    {
+      "source": 333,
+      "destination": 20007,
+      "type": "and_to_and"
+    },
+    {
+      "source": 266,
+      "destination": 20009,
+      "type": "and_to_and"
+    },
+    {
+      "source": 319,
+      "destination": 20009,
+      "type": "and_to_and"
+    },
+    {
+      "source": 321,
+      "destination": 20009,
+      "type": "and_to_and"
+    },
+    {
+      "source": 323,
+      "destination": 20009,
+      "type": "and_to_and"
+    },
+    {
+      "source": 325,
+      "destination": 20009,
+      "type": "and_to_and"
+    },
+    {
+      "source": 327,
+      "destination": 20009,
+      "type": "and_to_and"
+    },
+    {
+      "source": 329,
+      "destination": 20009,
+      "type": "and_to_and"
+    },
+    {
+      "source": 331,
+      "destination": 20009,
+      "type": "and_to_and"
+    },
+    {
+      "source": 333,
+      "destination": 20009,
+      "type": "and_to_and"
+    },
+    {
+      "source": 266,
+      "destination": 20011,
+      "type": "and_to_and"
+    },
+    {
+      "source": 319,
+      "destination": 20011,
+      "type": "and_to_and"
+    },
+    {
+      "source": 321,
+      "destination": 20011,
+      "type": "and_to_and"
+    },
+    {
+      "source": 323,
+      "destination": 20011,
+      "type": "and_to_and"
+    },
+    {
+      "source": 325,
+      "destination": 20011,
+      "type": "and_to_and"
+    },
+    {
+      "source": 327,
+      "destination": 20011,
+      "type": "and_to_and"
+    },
+    {
+      "source": 329,
+      "destination": 20011,
+      "type": "and_to_and"
+    },
+    {
+      "source": 331,
+      "destination": 20011,
+      "type": "and_to_and"
+    },
+    {
+      "source": 333,
+      "destination": 20011,
+      "type": "and_to_and"
+    },
+    {
+      "source": 266,
+      "destination": 20013,
+      "type": "and_to_and"
+    },
+    {
+      "source": 319,
+      "destination": 20013,
+      "type": "and_to_and"
+    },
+    {
+      "source": 321,
+      "destination": 20013,
+      "type": "and_to_and"
+    },
+    {
+      "source": 323,
+      "destination": 20013,
+      "type": "and_to_and"
+    },
+    {
+      "source": 325,
+      "destination": 20013,
+      "type": "and_to_and"
+    },
+    {
+      "source": 327,
+      "destination": 20013,
+      "type": "and_to_and"
+    },
+    {
+      "source": 329,
+      "destination": 20013,
+      "type": "and_to_and"
+    },
+    {
+      "source": 331,
+      "destination": 20013,
+      "type": "and_to_and"
+    },
+    {
+      "source": 333,
+      "destination": 20013,
+      "type": "and_to_and"
+    },
+    {
+      "source": 266,
+      "destination": 20015,
+      "type": "and_to_and"
+    },
+    {
+      "source": 319,
+      "destination": 20015,
+      "type": "and_to_and"
+    },
+    {
+      "source": 321,
+      "destination": 20015,
+      "type": "and_to_and"
+    },
+    {
+      "source": 323,
+      "destination": 20015,
+      "type": "and_to_and"
+    },
+    {
+      "source": 325,
+      "destination": 20015,
+      "type": "and_to_and"
+    },
+    {
+      "source": 327,
+      "destination": 20015,
+      "type": "and_to_and"
+    },
+    {
+      "source": 329,
+      "destination": 20015,
+      "type": "and_to_and"
+    },
+    {
+      "source": 331,
+      "destination": 20015,
+      "type": "and_to_and"
+    },
+    {
+      "source": 333,
+      "destination": 20015,
+      "type": "and_to_and"
+    },
+    {
+      "source": 266,
+      "destination": 20017,
+      "type": "and_to_and"
+    },
+    {
+      "source": 319,
+      "destination": 20017,
+      "type": "and_to_and"
+    },
+    {
+      "source": 321,
+      "destination": 20017,
+      "type": "and_to_and"
+    },
+    {
+      "source": 323,
+      "destination": 20017,
+      "type": "and_to_and"
+    },
+    {
+      "source": 325,
+      "destination": 20017,
+      "type": "and_to_and"
+    },
+    {
+      "source": 327,
+      "destination": 20017,
+      "type": "and_to_and"
+    },
+    {
+      "source": 329,
+      "destination": 20017,
+      "type": "and_to_and"
+    },
+    {
+      "source": 331,
+      "destination": 20017,
+      "type": "and_to_and"
+    },
+    {
+      "source": 333,
+      "destination": 20017,
+      "type": "and_to_and"
+    },
+    {
+      "source": 266,
+      "destination": 20019,
+      "type": "and_to_and"
+    },
+    {
+      "source": 319,
+      "destination": 20019,
+      "type": "and_to_and"
+    },
+    {
+      "source": 321,
+      "destination": 20019,
+      "type": "and_to_and"
+    },
+    {
+      "source": 323,
+      "destination": 20019,
+      "type": "and_to_and"
+    },
+    {
+      "source": 325,
+      "destination": 20019,
+      "type": "and_to_and"
+    },
+    {
+      "source": 327,
+      "destination": 20019,
+      "type": "and_to_and"
+    },
+    {
+      "source": 329,
+      "destination": 20019,
+      "type": "and_to_and"
+    },
+    {
+      "source": 331,
+      "destination": 20019,
+      "type": "and_to_and"
+    },
+    {
+      "source": 333,
+      "destination": 20019,
+      "type": "and_to_and"
+    },
+    {
+      "source": 266,
+      "destination": 20021,
+      "type": "and_to_and"
+    },
+    {
+      "source": 319,
+      "destination": 20021,
+      "type": "and_to_and"
+    },
+    {
+      "source": 321,
+      "destination": 20021,
+      "type": "and_to_and"
+    },
+    {
+      "source": 323,
+      "destination": 20021,
+      "type": "and_to_and"
+    },
+    {
+      "source": 325,
+      "destination": 20021,
+      "type": "and_to_and"
+    },
+    {
+      "source": 327,
+      "destination": 20021,
+      "type": "and_to_and"
+    },
+    {
+      "source": 329,
+      "destination": 20021,
+      "type": "and_to_and"
+    },
+    {
+      "source": 331,
+      "destination": 20021,
+      "type": "and_to_and"
+    },
+    {
+      "source": 333,
+      "destination": 20021,
+      "type": "and_to_and"
+    },
+    {
+      "source": 266,
+      "destination": 20023,
+      "type": "and_to_and"
+    },
+    {
+      "source": 319,
+      "destination": 20023,
+      "type": "and_to_and"
+    },
+    {
+      "source": 321,
+      "destination": 20023,
+      "type": "and_to_and"
+    },
+    {
+      "source": 323,
+      "destination": 20023,
+      "type": "and_to_and"
+    },
+    {
+      "source": 325,
+      "destination": 20023,
+      "type": "and_to_and"
+    },
+    {
+      "source": 327,
+      "destination": 20023,
+      "type": "and_to_and"
+    },
+    {
+      "source": 329,
+      "destination": 20023,
+      "type": "and_to_and"
+    },
+    {
+      "source": 331,
+      "destination": 20023,
+      "type": "and_to_and"
+    },
+    {
+      "source": 333,
+      "destination": 20023,
+      "type": "and_to_and"
+    },
+    {
+      "source": 266,
+      "destination": 20025,
+      "type": "and_to_and"
+    },
+    {
+      "source": 319,
+      "destination": 20025,
+      "type": "and_to_and"
+    },
+    {
+      "source": 321,
+      "destination": 20025,
+      "type": "and_to_and"
+    },
+    {
+      "source": 323,
+      "destination": 20025,
+      "type": "and_to_and"
+    },
+    {
+      "source": 325,
+      "destination": 20025,
+      "type": "and_to_and"
+    },
+    {
+      "source": 327,
+      "destination": 20025,
+      "type": "and_to_and"
+    },
+    {
+      "source": 329,
+      "destination": 20025,
+      "type": "and_to_and"
+    },
+    {
+      "source": 331,
+      "destination": 20025,
+      "type": "and_to_and"
+    },
+    {
+      "source": 333,
+      "destination": 20025,
+      "type": "and_to_and"
+    },
+    {
+      "source": 20025,
+      "destination": 20001,
+      "type": "and_to_and"
+    },
+    {
+      "source": 20025,
+      "destination": 20001,
+      "type": "and_to_and"
+    },
+    {
+      "source": 20025,
+      "destination": 20003,
+      "type": "and_to_and"
+    },
+    {
+      "source": 20025,
+      "destination": 20005,
+      "type": "and_to_and"
+    },
+    {
+      "source": 20025,
+      "destination": 20007,
+      "type": "and_to_and"
+    },
+    {
+      "source": 20025,
+      "destination": 20009,
+      "type": "and_to_and"
+    },
+    {
+      "source": 20025,
+      "destination": 20011,
+      "type": "and_to_and"
+    },
+    {
+      "source": 20025,
+      "destination": 20013,
+      "type": "and_to_and"
+    },
+    {
+      "source": 20025,
+      "destination": 20015,
+      "type": "and_to_and"
+    },
+    {
+      "source": 20025,
+      "destination": 20017,
+      "type": "and_to_and"
+    },
+    {
+      "source": 20025,
+      "destination": 20019,
+      "type": "and_to_and"
+    },
+    {
+      "source": 20025,
+      "destination": 20021,
+      "type": "and_to_and"
+    },
+    {
+      "source": 20025,
+      "destination": 20023,
+      "type": "and_to_and"
+    },
+    {
+      "source": 20001,
+      "destination": 20002,
+      "type": "and_to_leaf_or"
+    },
+    {
+      "source": 20003,
+      "destination": 20004,
+      "type": "and_to_leaf_or"
+    },
+    {
+      "source": 20005,
+      "destination": 20006,
+      "type": "and_to_leaf_or"
+    },
+    {
+      "source": 20007,
+      "destination": 20008,
+      "type": "and_to_leaf_or"
+    },
+    {
+      "source": 20009,
+      "destination": 20010,
+      "type": "and_to_leaf_or"
+    },
+    {
+      "source": 20011,
+      "destination": 20012,
+      "type": "and_to_leaf_or"
+    },
+    {
+      "source": 20013,
+      "destination": 20014,
+      "type": "and_to_leaf_or"
+    },
+    {
+      "source": 20015,
+      "destination": 20016,
+      "type": "and_to_leaf_or"
+    },
+    {
+      "source": 20017,
+      "destination": 20018,
+      "type": "and_to_leaf_or"
+    },
+    {
+      "source": 20019,
+      "destination": 20020,
+      "type": "and_to_leaf_or"
+    },
+    {
+      "source": 20021,
+      "destination": 20022,
+      "type": "and_to_leaf_or"
+    },
+    {
+      "source": 20023,
+      "destination": 20024,
+      "type": "and_to_leaf_or"
+    }
+  ]
+}
